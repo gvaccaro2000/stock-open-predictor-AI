@@ -1,513 +1,564 @@
 {
- "updated_at": "2026-11-28T03:58-05:00",
+ "updated_at": "2026-11-30T16:36-05:00",
  "lists": [
   {
-   "as_of_date": "2026-11-27",
-   "days": 1,
-   "n": 8,
-   "avg_return_pct": 0.0,
-   "spy_return_pct": 0.0,
-   "beat_spy": false,
-   "winners": 0,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "VC",
-     "name": "Visteon Corporation",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "DIOD",
-     "name": "Diodes Incorporated",
-     "return_pct": -0.0
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-26",
+   "as_of_date": "2026-11-28",
    "days": 2,
    "n": 8,
-   "avg_return_pct": 1.71,
-   "spy_return_pct": 1.62,
-   "beat_spy": true,
-   "winners": 6,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 2.2
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 3.5
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 5.35
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": 0.81
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 0.86
-    },
-    {
-     "ticker": "AMTM",
-     "name": "Amentum Holdings, Inc.",
-     "return_pct": -0.6
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": -0.58
-    },
-    {
-     "ticker": "GPI",
-     "name": "Group 1 Automotive, Inc.",
-     "return_pct": 2.12
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-25",
-   "days": 3,
-   "n": 8,
-   "avg_return_pct": 1.58,
-   "spy_return_pct": 1.62,
-   "beat_spy": false,
-   "winners": 6,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 2.2
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 3.5
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 5.35
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 0.86
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": 0.81
-    },
-    {
-     "ticker": "PSN",
-     "name": "Parsons Corporation",
-     "return_pct": 1.13
-    },
-    {
-     "ticker": "AMTM",
-     "name": "Amentum Holdings, Inc.",
-     "return_pct": -0.6
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": -0.58
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-24",
-   "days": 4,
-   "n": 8,
-   "avg_return_pct": 2.46,
-   "spy_return_pct": 1.33,
-   "beat_spy": true,
-   "winners": 7,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 5.58
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 3.89
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 4.75
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": 0.91
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 2.77
-    },
-    {
-     "ticker": "AMTM",
-     "name": "Amentum Holdings, Inc.",
-     "return_pct": -0.36
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": 0.71
-    },
-    {
-     "ticker": "AKAM",
-     "name": "Akamai Technologies, Inc.",
-     "return_pct": 1.46
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-23",
-   "days": 5,
-   "n": 8,
-   "avg_return_pct": 3.14,
-   "spy_return_pct": 0.83,
+   "avg_return_pct": 0.78,
+   "spy_return_pct": 0.63,
    "beat_spy": true,
    "winners": 4,
    "picks": [
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": 3.88
+     "return_pct": 0.02
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": -2.58
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 5.14
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 6.76
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": -1.53
-    },
-    {
-     "ticker": "CSGP",
-     "name": "CoStar Group, Inc.",
-     "return_pct": 15.63
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -0.81
+     "return_pct": 2.16
     },
     {
      "ticker": "VC",
      "name": "Visteon Corporation",
-     "return_pct": -1.41
+     "return_pct": -1.0
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 2.43
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -0.5
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -1.26
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": -0.03
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": 4.4
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-27",
+   "days": 3,
+   "n": 8,
+   "avg_return_pct": 0.78,
+   "spy_return_pct": 0.63,
+   "beat_spy": true,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 0.02
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": 2.16
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": -1.0
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 2.43
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -0.5
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -1.26
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": -0.03
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": 4.4
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-26",
+   "days": 4,
+   "n": 8,
+   "avg_return_pct": 0.51,
+   "spy_return_pct": 2.26,
+   "beat_spy": false,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 2.22
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -2.49
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 7.9
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": 0.31
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -0.41
+    },
+    {
+     "ticker": "AMTM",
+     "name": "Amentum Holdings, Inc.",
+     "return_pct": -3.78
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": -0.61
+    },
+    {
+     "ticker": "GPI",
+     "name": "Group 1 Automotive, Inc.",
+     "return_pct": 0.97
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-25",
+   "days": 5,
+   "n": 8,
+   "avg_return_pct": 0.62,
+   "spy_return_pct": 2.26,
+   "beat_spy": false,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 2.22
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -2.49
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 7.9
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -0.41
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": 0.31
+    },
+    {
+     "ticker": "PSN",
+     "name": "Parsons Corporation",
+     "return_pct": 1.78
+    },
+    {
+     "ticker": "AMTM",
+     "name": "Amentum Holdings, Inc.",
+     "return_pct": -3.78
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": -0.61
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-24",
+   "days": 6,
+   "n": 8,
+   "avg_return_pct": 1.89,
+   "spy_return_pct": 1.97,
+   "beat_spy": false,
+   "winners": 6,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 5.6
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -2.12
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 7.29
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": 0.41
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": 1.48
+    },
+    {
+     "ticker": "AMTM",
+     "name": "Amentum Holdings, Inc.",
+     "return_pct": -3.55
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": 0.68
+    },
+    {
+     "ticker": "AKAM",
+     "name": "Akamai Technologies, Inc.",
+     "return_pct": 5.35
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-23",
+   "days": 7,
+   "n": 8,
+   "avg_return_pct": 1.97,
+   "spy_return_pct": 1.47,
+   "beat_spy": true,
+   "winners": 3,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 3.9
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": -0.48
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -0.95
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 9.35
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -2.77
+    },
+    {
+     "ticker": "CSGP",
+     "name": "CoStar Group, Inc.",
+     "return_pct": 10.4
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -1.31
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": -2.4
     }
    ]
   },
   {
    "as_of_date": "2026-11-21",
-   "days": 7,
+   "days": 9,
    "n": 8,
-   "avg_return_pct": 7.63,
-   "spy_return_pct": 5.58,
+   "avg_return_pct": 7.19,
+   "spy_return_pct": 6.25,
    "beat_spy": true,
-   "winners": 7,
+   "winners": 6,
    "picks": [
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 14.62
+     "return_pct": 17.4
     },
     {
      "ticker": "LVS",
      "name": "Las Vegas Sands Corp.",
-     "return_pct": 5.92
+     "return_pct": -0.21
     },
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -0.73
+     "return_pct": -1.22
     },
     {
      "ticker": "PATK",
      "name": "Patrick Industries, Inc.",
-     "return_pct": 7.7
+     "return_pct": 6.16
     },
     {
      "ticker": "GNRC",
      "name": "Generac Holdings Inc.",
-     "return_pct": 13.43
+     "return_pct": 13.59
     },
     {
      "ticker": "WING",
      "name": "Wingstop Inc.",
-     "return_pct": 3.44
+     "return_pct": 7.53
     },
     {
      "ticker": "UFPI",
      "name": "UFP Industries, Inc.",
-     "return_pct": 9.07
+     "return_pct": 5.94
     },
     {
      "ticker": "PSN",
      "name": "Parsons Corporation",
-     "return_pct": 7.61
+     "return_pct": 8.31
     }
    ]
   },
   {
    "as_of_date": "2026-11-19",
-   "days": 9,
+   "days": 11,
    "n": 8,
    "avg_return_pct": 2.08,
-   "spy_return_pct": 1.74,
+   "spy_return_pct": 2.38,
+   "beat_spy": false,
+   "winners": 6,
+   "picks": [
+    {
+     "ticker": "CELH",
+     "name": "Celsius Holdings, Inc.",
+     "return_pct": 4.69
+    },
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 3.63
+    },
+    {
+     "ticker": "LKQ",
+     "name": "LKQ Corporation",
+     "return_pct": 5.79
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -1.42
+    },
+    {
+     "ticker": "PATK",
+     "name": "Patrick Industries, Inc.",
+     "return_pct": 5.4
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -6.99
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": 0.96
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 4.6
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-18",
+   "days": 12,
+   "n": 8,
+   "avg_return_pct": 1.91,
+   "spy_return_pct": 0.37,
+   "beat_spy": true,
+   "winners": 5,
+   "picks": [
+    {
+     "ticker": "CELH",
+     "name": "Celsius Holdings, Inc.",
+     "return_pct": -1.8
+    },
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -1.27
+    },
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 3.63
+    },
+    {
+     "ticker": "LKQ",
+     "name": "LKQ Corporation",
+     "return_pct": 4.19
+    },
+    {
+     "ticker": "PATK",
+     "name": "Patrick Industries, Inc.",
+     "return_pct": 3.91
+    },
+    {
+     "ticker": "DECK",
+     "name": "Deckers Outdoor Corporation",
+     "return_pct": -0.22
+    },
+    {
+     "ticker": "WYNN",
+     "name": "Wynn Resorts, Limited",
+     "return_pct": 4.77
+    },
+    {
+     "ticker": "MZTI",
+     "name": "The Marzetti Company",
+     "return_pct": 2.05
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-17",
+   "days": 13,
+   "n": 8,
+   "avg_return_pct": 2.33,
+   "spy_return_pct": 0.07,
+   "beat_spy": true,
+   "winners": 6,
+   "picks": [
+    {
+     "ticker": "LVS",
+     "name": "Las Vegas Sands Corp.",
+     "return_pct": -1.4
+    },
+    {
+     "ticker": "CELH",
+     "name": "Celsius Holdings, Inc.",
+     "return_pct": 3.14
+    },
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": 3.8
+    },
+    {
+     "ticker": "PATK",
+     "name": "Patrick Industries, Inc.",
+     "return_pct": 6.66
+    },
+    {
+     "ticker": "RRX",
+     "name": "Regal Rexnord Corporation",
+     "return_pct": 0.74
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -4.82
+    },
+    {
+     "ticker": "WYNN",
+     "name": "Wynn Resorts, Limited",
+     "return_pct": 6.72
+    },
+    {
+     "ticker": "MZTI",
+     "name": "The Marzetti Company",
+     "return_pct": 3.83
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-16",
+   "days": 14,
+   "n": 8,
+   "avg_return_pct": 2.36,
+   "spy_return_pct": -0.95,
    "beat_spy": true,
    "winners": 6,
    "picks": [
     {
      "ticker": "CELH",
      "name": "Celsius Holdings, Inc.",
-     "return_pct": -1.66
-    },
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 3.6
-    },
-    {
-     "ticker": "LKQ",
-     "name": "LKQ Corporation",
-     "return_pct": 5.58
+     "return_pct": 1.87
     },
     {
      "ticker": "LVS",
      "name": "Las Vegas Sands Corp.",
-     "return_pct": 4.63
-    },
-    {
-     "ticker": "PATK",
-     "name": "Patrick Industries, Inc.",
-     "return_pct": 6.93
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -6.52
-    },
-    {
-     "ticker": "VC",
-     "name": "Visteon Corporation",
-     "return_pct": 1.98
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 2.12
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-18",
-   "days": 10,
-   "n": 8,
-   "avg_return_pct": 3.17,
-   "spy_return_pct": -0.26,
-   "beat_spy": true,
-   "winners": 7,
-   "picks": [
-    {
-     "ticker": "CELH",
-     "name": "Celsius Holdings, Inc.",
-     "return_pct": -7.76
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 4.79
+     "return_pct": -2.64
     },
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": 3.6
+     "return_pct": 3.55
     },
     {
      "ticker": "LKQ",
      "name": "LKQ Corporation",
-     "return_pct": 3.98
+     "return_pct": 3.27
     },
     {
      "ticker": "PATK",
      "name": "Patrick Industries, Inc.",
-     "return_pct": 5.42
+     "return_pct": 4.62
     },
     {
      "ticker": "DECK",
      "name": "Deckers Outdoor Corporation",
-     "return_pct": 4.0
-    },
-    {
-     "ticker": "WYNN",
-     "name": "Wynn Resorts, Limited",
-     "return_pct": 7.44
-    },
-    {
-     "ticker": "MZTI",
-     "name": "The Marzetti Company",
-     "return_pct": 3.87
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-17",
-   "days": 11,
-   "n": 8,
-   "avg_return_pct": 2.77,
-   "spy_return_pct": -0.56,
-   "beat_spy": true,
-   "winners": 5,
-   "picks": [
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 4.65
-    },
-    {
-     "ticker": "CELH",
-     "name": "Celsius Holdings, Inc.",
-     "return_pct": -3.11
-    },
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 3.77
-    },
-    {
-     "ticker": "PATK",
-     "name": "Patrick Industries, Inc.",
-     "return_pct": 8.21
-    },
-    {
-     "ticker": "RRX",
-     "name": "Regal Rexnord Corporation",
-     "return_pct": -2.1
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -4.35
-    },
-    {
-     "ticker": "WYNN",
-     "name": "Wynn Resorts, Limited",
-     "return_pct": 9.44
-    },
-    {
-     "ticker": "MZTI",
-     "name": "The Marzetti Company",
-     "return_pct": 5.68
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-16",
-   "days": 12,
-   "n": 8,
-   "avg_return_pct": 2.65,
-   "spy_return_pct": -1.57,
-   "beat_spy": true,
-   "winners": 7,
-   "picks": [
-    {
-     "ticker": "CELH",
-     "name": "Celsius Holdings, Inc.",
-     "return_pct": -4.31
-    },
-    {
-     "ticker": "LVS",
-     "name": "Las Vegas Sands Corp.",
-     "return_pct": 3.34
-    },
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": 3.52
-    },
-    {
-     "ticker": "LKQ",
-     "name": "LKQ Corporation",
-     "return_pct": 3.06
-    },
-    {
-     "ticker": "PATK",
-     "name": "Patrick Industries, Inc.",
-     "return_pct": 6.14
-    },
-    {
-     "ticker": "DECK",
-     "name": "Deckers Outdoor Corporation",
-     "return_pct": 4.17
+     "return_pct": -0.05
     },
     {
      "ticker": "WING",
      "name": "Wingstop Inc.",
-     "return_pct": 3.31
+     "return_pct": 7.39
     },
     {
      "ticker": "GPI",
      "name": "Group 1 Automotive, Inc.",
-     "return_pct": 2.01
+     "return_pct": 0.87
     }
    ]
   }

@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-11-30",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 281.88
+  },
+  {
+   "rank": 2,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 198.45
+  },
+  {
+   "rank": 3,
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1153.02
+  },
+  {
+   "rank": 4,
+   "ticker": "ESAB",
+   "name": "ESAB Corporation",
+   "price": 81.96
+  },
+  {
+   "rank": 5,
+   "ticker": "CELH",
+   "name": "Celsius Holdings, Inc.",
+   "price": 32.16
+  },
+  {
+   "rank": 6,
+   "ticker": "VC",
+   "name": "Visteon Corporation",
+   "price": 82.08
+  },
+  {
+   "rank": 7,
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 295.28
+  },
+  {
+   "rank": 8,
+   "ticker": "ONTO",
+   "name": "Onto Innovation Inc.",
+   "price": 189.46
+  }
+ ]
+}
