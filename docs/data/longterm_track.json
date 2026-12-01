@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-01T06:19-05:00",
+ "updated_at": "2026-12-01T12:30-05:00",
  "lists": [
   {
    "as_of_date": "2026-11-29",
    "days": 2,
-   "n": 12,
-   "avg_return_pct": 0.06,
+   "n": 11,
+   "avg_return_pct": 0.18,
    "spy_return_pct": 0.63,
    "beat_spy": false,
    "winners": 4,
@@ -64,11 +64,6 @@
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
      "return_pct": -1.07
-    },
-    {
-     "ticker": "NEM",
-     "name": "Newmont Corporation",
-     "return_pct": -1.23
     }
    ]
   },
@@ -146,8 +141,8 @@
   {
    "as_of_date": "2026-11-16",
    "days": 15,
-   "n": 12,
-   "avg_return_pct": -0.9,
+   "n": 11,
+   "avg_return_pct": -0.38,
    "spy_return_pct": -0.95,
    "beat_spy": true,
    "winners": 4,
@@ -206,11 +201,6 @@
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
      "return_pct": -1.89
-    },
-    {
-     "ticker": "NEM",
-     "name": "Newmont Corporation",
-     "return_pct": -6.7
     }
    ]
   },

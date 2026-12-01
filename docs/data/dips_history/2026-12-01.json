@@ -33,15 +33,15 @@
   },
   {
    "rank": 6,
-   "ticker": "AGX",
-   "name": "Argan, Inc.",
-   "price": 295.28
-  },
-  {
-   "rank": 7,
    "ticker": "ONTO",
    "name": "Onto Innovation Inc.",
    "price": 189.46
+  },
+  {
+   "rank": 7,
+   "ticker": "WYNN",
+   "name": "Wynn Resorts, Limited",
+   "price": 87.17
   },
   {
    "rank": 8,
