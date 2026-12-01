@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:14:50.571062-05:00",
+  "generated_at": "2026-11-30T22:52:36.097515-05:00",
   "trading_date": "2026-11-30",
-  "universe_size": 1184,
+  "universe_size": 1183,
   "has_premarket_data": true,
   "run_window": "overnight",
   "model": "lgbm-v2-news",
@@ -320,7 +320,7 @@
       "ticker": "CWK",
       "name": "Cushman & Wakefield",
       "score": 9,
-      "raw_score": -1.256,
+      "raw_score": -1.255,
       "expected_after_open_pct": 0.43,
       "model_pct": 0.564,
       "adjust_pct": -0.129,
@@ -1962,7 +1962,7 @@
         "score": 0.03,
         "importance": "low",
         "event": "macro_or_sector",
-        "summary": "Stock had its best month since 2020 and drew retail buyer interest ahead of an upcoming dividend date.",
+        "summary": "Stock had its best month since 2020 and drew retail buying ahead of an upcoming dividend date.",
         "items": [
           {
             "title": "WEN Stock Posts Best Month Since 2020, Breaks Past $9: Retail Interest Surges Ahead Of Dividend Date",
@@ -1979,7 +1979,7 @@
       "rank": 7,
       "ticker": "BCO",
       "name": "Brink's",
-      "score": 8,
+      "score": 9,
       "raw_score": -1.262,
       "expected_after_open_pct": 0.21,
       "model_pct": 0.227,
@@ -3844,7 +3844,7 @@
       "ticker": "PRLB",
       "name": "Protolabs",
       "score": 2,
-      "raw_score": -1.516,
+      "raw_score": -1.515,
       "expected_after_open_pct": 0.13,
       "model_pct": 0.133,
       "adjust_pct": 0.0,
@@ -4115,7 +4115,7 @@
       "ticker": "VRSK",
       "name": "Verisk Analytics",
       "score": 68,
-      "raw_score": 0.221,
+      "raw_score": 0.222,
       "expected_after_open_pct": 0.13,
       "model_pct": 0.126,
       "adjust_pct": 0.0,
@@ -4898,7 +4898,7 @@
       "ticker": "CPB",
       "name": "The Campbell's Company",
       "score": 2,
-      "raw_score": -1.502,
+      "raw_score": -1.501,
       "expected_after_open_pct": 0.11,
       "model_pct": 0.114,
       "adjust_pct": 0.0,
@@ -5400,7 +5400,7 @@
       "ticker": "RTX",
       "name": "RTX Corporation",
       "score": 2,
-      "raw_score": -1.506,
+      "raw_score": -1.507,
       "expected_after_open_pct": 0.11,
       "model_pct": 0.11,
       "adjust_pct": 0.0,
@@ -5902,7 +5902,7 @@
       "ticker": "STZ",
       "name": "Constellation Brands",
       "score": 1,
-      "raw_score": -1.586,
+      "raw_score": -1.587,
       "expected_after_open_pct": 0.11,
       "model_pct": 0.105,
       "adjust_pct": 0.0,
@@ -6162,7 +6162,7 @@
         {
           "kind": "news",
           "pct": 0.03,
-          "text": "Agreed to be bought by Targa Resources for about $13.3B in cash and stock; shares already jumped on the news."
+          "text": "Agreed to be bought by Targa Resources for about $13.3 billion in cash and stock; shares already jumped."
         }
       ],
       "prev_close": 56.38,
@@ -6389,8 +6389,8 @@
         "high_20d": 60.36,
         "low_20d": 47.94
       },
-      "summary": "Doing worse than its sector before the open: historically a good sign for the rest of the day. Fell 5.7% yesterday: historically a good sign for the rest of the day. Agreed to be bought by Targa Resources for about $13.3B in cash and stock; shares already jumped on the news. Caution: traded 7.6x its normal volume yesterday: historically a bad sign for the rest of the day.",
-      "why_short": "Agreed to be bought by Targa Resources for about $13.3B in cash and stock; shares already jumped on the news. Doing worse than its sector before the open. Caution: traded 7.6x its normal volume yesterday.",
+      "summary": "Doing worse than its sector before the open: historically a good sign for the rest of the day. Fell 5.7% yesterday: historically a good sign for the rest of the day. Agreed to be bought by Targa Resources for about $13.3 billion in cash and stock; shares already jumped. Caution: traded 7.6x its normal volume yesterday: historically a bad sign for the rest of the day.",
+      "why_short": "Agreed to be bought by Targa Resources for about $13.3 billion in cash and stock; shares already jumped. Doing worse than its sector before the open. Caution: traded 7.6x its normal volume yesterday.",
       "reasons": [
         {
           "text": "Doing worse than its sector before the open: historically a good sign for the rest of the day",
@@ -6408,7 +6408,7 @@
           "kind": "model"
         },
         {
-          "text": "Agreed to be bought by Targa Resources for about $13.3B in cash and stock; shares already jumped on the news.",
+          "text": "Agreed to be bought by Targa Resources for about $13.3 billion in cash and stock; shares already jumped.",
           "impact": "positive",
           "kind": "news"
         },
@@ -6428,7 +6428,7 @@
         "score": 0.1,
         "importance": "high",
         "event": "merger_acquisition",
-        "summary": "Agreed to be bought by Targa Resources for about $13.3B in cash and stock; shares already jumped on the news.",
+        "summary": "Agreed to be bought by Targa Resources for about $13.3 billion in cash and stock; shares already jumped.",
         "items": [
           {
             "title": "Kinetik Holdings (KNTK) Stock May Be Above Fair Value On Earnings",
