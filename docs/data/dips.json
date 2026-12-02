@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:51-05:00",
+ "generated_at": "2026-12-02T12:55-05:00",
  "as_of_date": "2026-12-02",
  "checked": 1475,
  "big_drops": 100,
@@ -7,7 +7,7 @@
  "excluded_lasting_damage": [
   {
    "ticker": "FICO",
-   "why_fell": "Shares fell about 62% from the December high in a series of sharp drops. Headlines point to US mortgage regulators opening home-loan scoring to rival VantageScore, plus a BofA downgrade over a new mortgage scoring structure."
+   "why_fell": "Shares fell in steps as US mortgage regulators opened home-loan scoring to rival VantageScore, and BofA downgraded the stock on a new \"grid\" pricing structure. The biggest one-day drop was -26.5% on 2026-09-29; July also saw the worst fall in 6 years."
   }
  ],
  "criteria": {
@@ -30,7 +30,7 @@
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
    "price": 210.44,
-   "market_cap_bn": 14.3,
+   "market_cap_bn": 14.4,
    "composite": 67.0,
    "scores": {
     "value": 79.0,
@@ -66,9 +66,9 @@
     "rsi14": 49.0
    },
    "metrics": {
-    "forward_pe": 10.72,
+    "forward_pe": 10.81,
     "ev_ebitda": 14.07,
-    "fcf_yield": 3.65,
+    "fcf_yield": 3.62,
     "rev_growth": 43.0,
     "earn_growth": 196.5,
     "fwd_eps_growth": 133.29,
@@ -88,19 +88,19 @@
     "rating": 1.64,
     "consensus": "buy",
     "target_mean": 332.71,
-    "upside_pct": 57.4
+    "upside_pct": 56.1
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The shares fell about 53% from their June high through several 10%+ one-day drops. The headlines point to a broad semiconductor shift and worries about a cyclical peak in chip equipment, not to company-specific damage.",
-    "why_recover": "The business looks healthy: sales are up 43%, profit is up 196.5%, and the operating margin of 18.9% beats the sector's 15.3%. The stock trades at 10.7 times expected earnings against a sector median of 16.2, so it looks cheap. 14 analysts rate it a buy with an average target of $332.71, about 57% above the price. An Investor Day on December 14 could give a clearer growth outlook. A recovery mostly depends on chip-equipment demand holding up and on the expected earnings growth actually arriving.",
+    "why_fell": "The headlines give no company-specific bad news. The three biggest one-day falls (about -10% to -11%) came while chip-equipment peers were hitting records. One headline says MKS \"Declined Amid Broad Semiconductor Shift\", which suggests a sector rotation. The shares are now 52.6% below the June high.",
+    "why_recover": "The business looks healthy: sales are up 43%, profit is up 196.5%, and the operating margin of 18.9% beats the sector's 15.3%. The shares trade at a forward P/E of 10.8 against a sector median of 16.2, which is cheap. 14 analysts rate it a consensus buy with an average target of $332.71, about 56% above the price. Expected EPS growth is 133%. A recovery mostly depends on chip-equipment spending staying strong and on investors returning to the sector. The Dec 14 Investor Day could help.",
     "risks": [
-     "Chip equipment is cyclical, and the sell-off may reflect a real peak in demand",
-     "Debt/equity of 122% and a current ratio of 1.19 leave less room for error",
-     "Headlines mention margin pressure, and the forecast of 133% EPS growth may be missed"
+     "Debt/equity of 122% and a current ratio of 1.19 leave less room for error if demand weakens",
+     "Chip-equipment spending is cyclical; one headline mentions margin pressure and a possible cyclical peak",
+     "The cause of the drop isn't confirmed, and the shares could stay weak if the sector sell-off continues"
     ],
     "conviction": "medium",
-    "one_liner": "Strong growth, cheap vs sector; drop looks like a chip-cycle sell-off, not damage"
+    "one_liner": "Strong growth and a cheap P/E after a sector-driven 53% slide; cyclical and debt risks remain."
    },
    "news": [
     {
@@ -915,7 +915,7 @@
    "sector": "Industrials",
    "industry": "Metal Fabrication",
    "price": 83.05,
-   "market_cap_bn": 5.1,
+   "market_cap_bn": 5.2,
    "composite": 66.0,
    "scores": {
     "value": 74.0,
@@ -951,9 +951,9 @@
     "rsi14": 42.0
    },
    "metrics": {
-    "forward_pe": 13.22,
+    "forward_pe": 13.25,
     "ev_ebitda": 13.26,
-    "fcf_yield": 4.02,
+    "fcf_yield": 4.01,
     "rev_growth": 13.3,
     "earn_growth": -35.6,
     "fwd_eps_growth": 121.79,
@@ -973,19 +973,19 @@
     "rating": 1.27,
     "consensus": "strong_buy",
     "target_mean": 116.73,
-    "upside_pct": 41.2
+    "upside_pct": 40.8
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell in steps after analysts trimmed price targets and Q2 earnings missed: sales rose but profit fell. Headlines point to margin pressure, a pricing mismatch against costs, and acquisition (Eddyfi) integration costs.",
-    "why_recover": "Sales are growing (+13.3%) and the operating margin of 14.8% is above the sector's 13.3%. The shares trade at a forward P/E of 13.2 against a sector median of 18.0. Analysts are strongly positive, with an average target of $116.73 (41% above the price), and expect next-year EPS to rebound sharply. A recovery mainly needs pricing to catch up with costs and the Eddyfi integration to go smoothly, so margins and profit recover.",
+    "why_fell": "Shares fell in steps as analysts trimmed price targets, then dropped again after a Q2 earnings miss: sales rose but profit fell. Headlines point to margin pressure from pricing mismatch, cost headwinds and acquisition (Eddyfi) integration costs.",
+    "why_recover": "Sales are growing 13.3% and the operating margin of 14.8% is above the sector's 13.3%. The shares trade at 13.3x expected earnings against a sector median of 18.0, and analysts expect next-year EPS to rise sharply. All 11 analysts rate it strong buy, with an average target of $116.73, about 41% above the price. The shares are already 28.7% above their recent low. A recovery mostly depends on pricing catching up with costs and the Eddyfi acquisition being absorbed without further margin erosion.",
     "risks": [
-     "Profit fell 35.6% and margins are under pressure; cost headwinds may last longer than hoped",
-     "Acquisition integration could cost more or deliver less; debt/equity is 95%",
-     "Targets are being cut (Evercore to $99-100, in-line rating), and a 121.8% EPS rebound is a big forecast to hit"
+     "Profit growth is -35.6%, and margin pressure could last longer than expected",
+     "Evercore cut its target to $99-100, well below the consensus, so views differ",
+     "Debt/equity of 95% and acquisition integration add financial and execution risk"
     ],
     "conviction": "medium",
-    "one_liner": "Earnings miss and margin squeeze hit a growing business; cheaper than peers, recovery needs margins"
+    "one_liner": "Earnings miss and margin pressure; sales growing, cheaper than sector, analysts bullish"
    },
    "news": [
     {
@@ -1800,7 +1800,7 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "price": 1222.06,
-   "market_cap_bn": 43.6,
+   "market_cap_bn": 44.0,
    "composite": 63.0,
    "scores": {
     "value": 57.0,
@@ -1836,9 +1836,9 @@
     "rsi14": 59.0
    },
    "metrics": {
-    "forward_pe": 18.52,
+    "forward_pe": 18.67,
     "ev_ebitda": 17.97,
-    "fcf_yield": 4.88,
+    "fcf_yield": 4.84,
     "rev_growth": 53.7,
     "earn_growth": 68.6,
     "fwd_eps_growth": 45.34,
@@ -1858,19 +1858,19 @@
     "rating": 1.46,
     "consensus": "strong_buy",
     "target_mean": 1772.27,
-    "upside_pct": 42.2
+    "upside_pct": 41.0
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell about 41% from the June high, with big one-day drops on 23 Oct, 4 Nov and 5 Nov. Headlines point to worries about AI data center policy and spending, and to a wider sell-off in AI-linked building stocks, despite strong quarterly results.",
-    "why_recover": "The business looks healthy: sales grew 53.7% and profit 68.6%. The operating margin of 16.8% beats the sector's 13.3%, and debt is low. The forward P/E of 18.5 is close to the sector's 18.0, even though next-year EPS is expected to grow 45.3%. All 11 analysts are on average at strong buy, with an average target of $1,772, 42% above the price. A recovery mostly depends on AI data center spending staying strong and on the company keeping up its earnings growth.",
+    "why_fell": "Shares fell in sharp one-day drops (-9.3% on Oct 23 after Q3 results, then -15.1% and -11.6% in early November). Headlines point to worries about AI data center policy and spending, not to a problem in the business itself.",
+    "why_recover": "The business looks healthy: sales grew 53.7%, profit grew 68.6%, and margins (16.8%) beat the sector's 13.3%. Debt is low (11% of equity). The forward P/E of 18.7 is close to the sector's 18.0, even though next-year EPS is expected to grow 45.3%. All 11 analysts are positive, with an average target of $1,772 (41% above the price). The shares are already 26.8% above their recent low. A recovery mostly depends on AI data center spending staying strong and the policy worries fading.",
     "risks": [
-     "Much of the growth seems tied to AI data center building; a spending slowdown or policy change would hurt",
-     "EV/EBITDA of 18.0 is above the sector's 14.5, so the shares are not cheap on that measure",
-     "Price swings are large (three drops of 9-15%), and peers like EMCOR and Dycom have also sold off"
+     "Heavy reliance on AI data center demand; a spending slowdown or 'AI bubble' fears could hit growth",
+     "EV/EBITDA of 18.0 is well above the sector's 14.5, so the shares are not cheap on that measure",
+     "Still 40.8% below its high; the price swings widely and could drop further"
     ],
     "conviction": "medium",
-    "one_liner": "Strong growth and margins; AI-spending fears drove a 41% drop, valuation now near sector"
+    "one_liner": "Strong growth and margins; AI spending fears drove the drop, not weak results"
    },
    "news": [
     {
@@ -2690,7 +2690,7 @@
    "scores": {
     "value": 60.0,
     "quality": 83.0,
-    "outlook": 53.0,
+    "outlook": 55.0,
     "stabilising": 30.0,
     "dip": 83.0
    },
@@ -2721,9 +2721,9 @@
     "rsi14": 51.0
    },
    "metrics": {
-    "forward_pe": 19.78,
+    "forward_pe": 19.89,
     "ev_ebitda": 17.94,
-    "fcf_yield": 10.5,
+    "fcf_yield": 10.45,
     "rev_growth": 61.5,
     "earn_growth": 50.4,
     "fwd_eps_growth": 21.24,
@@ -2743,19 +2743,19 @@
     "rating": 1.83,
     "consensus": "buy",
     "target_mean": 530.17,
-    "upside_pct": 67.0
+    "upside_pct": 66.1
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The shares fell sharply after the quarterly results period, with one-day drops of 16.5% and 10.1% on 4-5 Nov. A headline points to a shrinking order backlog. Earlier drops, such as 16 July, have no clear news behind them.",
-    "why_recover": "The business looks healthy. Sales grew 61.5% and profit 50.4%. Margins are above the sector's, debt is almost nil, and free cash flow yield is 10.5%. A headline cites $440M of net liquidity. Analysts expect EPS to grow another 21.2%. The 6 analysts rate it a buy, with an average target of $530, about 67% above the price. Valuation is only a little above the sector's. A recovery mainly depends on Argan replenishing its backlog with new projects and keeping its earnings streak going.",
+    "why_fell": "The shares fell sharply around 4\u20135 November (-16.5% and -10.1%), when a headline pointed to Argan's backlog (its order book of future work) slipping further. Part of the drop may also reflect a pullback from a very high peak, as the shares are still about 61% below the June high.",
+    "why_recover": "The business looks healthy: sales grew 61.5%, profit grew 50.4%, the operating margin of 15.4% beats the sector's 13.3%, and debt is minimal at 2% of equity. A $440M net liquidity cushion could fund new projects. The shares trade at a modest premium to the sector (forward P/E 19.9 vs 18.0), with a 10.4% free-cash-flow yield and expected EPS growth of 21.2%. Six analysts rate it a buy with an average target of $530, about 66% above the price. A recovery mainly depends on Argan winning new contracts and rebuilding its backlog.",
     "risks": [
-     "Backlog is slipping; without new contracts, future revenue and profit growth could fade",
-     "Valuation is above the sector median after huge gains, so there is little room for disappointment",
-     "Earnings depend on a few large power projects, so delays or cost overruns can hit results hard"
+     "Backlog is slipping; without new contract wins, future revenue could fall short of expectations",
+     "Earnings depend on a few large power projects, so timing delays or cost overruns can hit results hard",
+     "Valuation is still above the sector median, and the shares remain volatile after a big drop"
     ],
     "conviction": "medium",
-    "one_liner": "Strong growth and cash, but a shrinking backlog sparked a 61% fall from the high."
+    "one_liner": "Strong growth and cash, debt-free; drop tied to a slipping backlog, not damage to the business"
    },
    "news": [
     {
@@ -2920,7 +2920,7 @@
      654.48,
      668.75,
      671.6,
-     675.52,
+     675.53,
      665.12,
      645.05,
      661.26,
@@ -3570,7 +3570,7 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "price": 118.61,
-   "market_cap_bn": 18.9,
+   "market_cap_bn": 19.1,
    "composite": 58.0,
    "scores": {
     "value": 51.0,
@@ -3606,9 +3606,9 @@
     "rsi14": 56.0
    },
    "metrics": {
-    "forward_pe": 16.67,
+    "forward_pe": 16.79,
     "ev_ebitda": 17.5,
-    "fcf_yield": 2.66,
+    "fcf_yield": 2.64,
     "rev_growth": 43.7,
     "earn_growth": 65.4,
     "fwd_eps_growth": 70.67,
@@ -3628,19 +3628,19 @@
     "rating": 1.25,
     "consensus": "strong_buy",
     "target_mean": 193.0,
-    "upside_pct": 64.7
+    "upside_pct": 63.5
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares dropped about 6% after Q3 results, with several other sharp one-day falls (-12.6% to -12.8%). Headlines also point to an AI-chip selloff that dragged down power and data-center peers.",
-    "why_recover": "The business looks healthy: sales grew 43.7%, profit grew 65.4%, and the operating margin of 17.7% beats the sector's 13.3%. The forward P/E of 16.7 is below the sector median of 18.0, and EPS is expected to grow 70.7% next year. All 18 analysts rate it strong buy, with an average target of $193, and the stock has already bounced 20.6% from its recent low. A recovery mainly depends on AI data-center spending holding up and on nVent turning its cooling and power demand into earnings.",
+    "why_fell": "The shares dropped about 6% after Q3 results, with two ~12.7% one-day falls in early November. A separate AI chip selloff also dragged down data-center power peers. Headlines don't point to lasting damage to the business.",
+    "why_recover": "The business looks healthy: sales grew 43.7%, profit 65.4%, and the operating margin of 17.7% beats the sector's 13.3%. The forward P/E of 16.8 is below the sector median of 18.0, and next-year EPS is expected to grow 70.7%. All 18 analysts rate it strong buy, with an average target of $193 (63.5% above the price). The shares are already 20.6% above their recent low. A recovery mainly depends on AI data-center spending staying strong and on the company delivering the expected earnings growth.",
     "risks": [
-     "Heavy reliance on AI data-center demand; another AI selloff could hit it again",
-     "EV/EBITDA of 17.5 is above the sector's 14.5, and free-cash-flow yield is only 2.7%",
-     "The headlines don't spell out what disappointed in Q3, so the real cause is uncertain"
+     "Stock is tied to AI data-center sentiment; another AI selloff could push it lower",
+     "EV/EBITDA of 17.5 is above sector's 14.5 and free-cash-flow yield is only 2.6%",
+     "Q3 reaction suggests the market doubts near-term results or costs; the exact cause isn't in the headlines"
     ],
     "conviction": "medium",
-    "one_liner": "Strong growth and margins; the drop looks tied to Q3 results and an AI-sector selloff."
+    "one_liner": "Strong growth and margins; fell on Q3 reaction and AI selloff, analysts see big upside."
    },
    "news": [
     {
@@ -4455,10 +4455,10 @@
    "sector": "Consumer Defensive",
    "industry": "Beverages - Non-Alcoholic",
    "price": 32.61,
-   "market_cap_bn": 8.5,
+   "market_cap_bn": 8.6,
    "composite": 57.0,
    "scores": {
-    "value": 46.0,
+    "value": 44.0,
     "quality": 62.0,
     "outlook": 42.0,
     "stabilising": 65.0,
@@ -4491,9 +4491,9 @@
     "rsi14": 49.0
    },
    "metrics": {
-    "forward_pe": 20.29,
+    "forward_pe": 20.41,
     "ev_ebitda": 14.35,
-    "fcf_yield": 3.78,
+    "fcf_yield": 3.76,
     "rev_growth": 16.8,
     "earn_growth": null,
     "fwd_eps_growth": 85.76,
@@ -4513,19 +4513,19 @@
     "rating": 1.72,
     "consensus": "buy",
     "target_mean": 41.59,
-    "upside_pct": 22.6
+    "upside_pct": 21.9
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The biggest drop (-18.5% on 6 Aug) came with headlines about weak core results and an activist push, backed by the Rockstar founder, to oust the CEO. Earlier falls followed a Texas child-safety probe and profit-taking.",
-    "why_recover": "The business looks healthy: sales grew 16.8%, the operating margin is 20.6% (sector 12.2%), debt is low and the company is increasing its buyback by $300 million. Analysts are broadly positive (22 covering, consensus buy, average target $41.59, about 23% above the price), and next-year EPS is expected to grow 85.8%. The shares trade at a premium (forward P/E 20.3 vs 15.8 for the sector), so a recovery needs steadier core results and a resolution of the leadership dispute.",
+    "why_fell": "The shares fell 18.5% on 2026-08-06 after headlines about weak core results and an activist push, backed by the Rockstar founder, to oust the CEO. Earlier drops followed a Texas child-safety probe (June) and profit-taking (March).",
+    "why_recover": "The business looks healthy: sales grew 16.8%, the operating margin is 20.6% (sector 12.2%), debt is low (22% of equity) and the current ratio is 1.97. Analysts rate it a consensus buy with an average target of $41.59, about 22% above the price. Next-year EPS is expected to grow 85.8%, and the board has raised its buyback authorization by $300 million. A recovery depends on results stabilizing and the leadership dispute being settled without hurting execution.",
     "risks": [
-     "Weak core results could continue, and the shares already trade at a premium to the sector (P/E 20.3 vs 15.8)",
-     "CEO fight and activist pressure may cause distraction and strategic uncertainty",
-     "The Texas child-safety probe could lead to regulatory or reputational damage"
+     "Activist fight over the CEO could distract management and cause strategy uncertainty",
+     "Weak core results may continue; the stock trades at 20.4x forward earnings vs sector 15.8x",
+     "Texas child-safety probe could bring regulatory or reputational damage to energy drinks"
     ],
     "conviction": "medium",
-    "one_liner": "Strong margins and buyback, but weak core results and a CEO fight hit the shares"
+    "one_liner": "Healthy margins and growth; fell on weak results and CEO fight, buyback raised."
    },
    "news": [
     {
@@ -5376,7 +5376,7 @@
     "rsi14": 56.0
    },
    "metrics": {
-    "forward_pe": 9.05,
+    "forward_pe": 9.03,
     "ev_ebitda": 6.62,
     "fcf_yield": 1.62,
     "rev_growth": 5.8,
@@ -5398,21 +5398,28 @@
     "rating": 1.92,
     "consensus": "buy",
     "target_mean": 108.82,
-    "upside_pct": 20.9
+    "upside_pct": 21.1
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell in two steps. Sharp one-day drops in late June came with no clear cause in the headlines. On 2026-10-23 they fell 6.5% after Q3 results were hit by warranty charges and cost inflation, though product launches were strong.",
-    "why_recover": "The Q3 problems look like a one-off warranty charge plus cost pressure, and the headlines still describe strong product launches. Sales are growing 5.8%, and next-year EPS is expected to rise 171%. Shares trade at 9.0x forward earnings versus 15.1x for the sector. Analysts rate it a buy, with an average target of $108.82, about 21% above the price. An activist investor, Magnetar, is also pushing the board to fix the underperformance. A recovery mostly depends on margins improving and no further warranty charges.",
+    "why_fell": "Shares slid from the June high after sharp one-day drops in late June and a 6.5% fall on 23 Oct, when Q3 results were hit by warranty charges and cost inflation. Headlines say strong product launches were offset by these costs.",
+    "why_recover": "The Q3 hit looks like costs rather than lost business, and headlines mention strong product launches. The shares trade at 9.0x forward earnings against a sector median of 15.1, and EPS is expected to grow 171% next year. 11 analysts rate it a consensus buy, with an average target of $108.82, about 21% above the price. Activist investor Magnetar has also pressed the board to address the weak share price. A recovery mainly depends on warranty and cost pressures fading so that margins improve.",
     "risks": [
-     "Operating margin of 5.5% is about half the sector's 10.9%; cost inflation could keep it low",
-     "More warranty charges could hurt profits again",
-     "Free-cash-flow yield is only 1.6%, and the EPS rebound forecast may not happen"
+     "Operating margin of 5.5% is about half the sector's 10.9%; more warranty charges would hurt further",
+     "Free-cash-flow yield is only 1.6%, so there's little cash cushion",
+     "Expected 171% EPS rebound is a forecast and may not happen; some analysts have cut targets (UBS to $96)"
     ],
     "conviction": "medium",
-    "one_liner": "Warranty-hit dip; cheap vs sector at 9x earnings, activist pressure, analysts see ~21% upside."
+    "one_liner": "Warranty-hit dip at a cheap valuation; recovery needs costs and charges to fade"
    },
    "news": [
+    {
+     "title": "Why Visteon Corporation Stock Popped Today",
+     "summary": "An activist investor floats a plan to turnaround Visteon stock.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/02/why-visteon-corporation-stock-popped-today/",
+     "published": "2026-12-02T17:02:39+00:00"
+    },
     {
      "title": "MAGNETAR SENDS LETTER AND PRESENTATION TO VISTEON BOARD OF DIRECTORS DETAILING STEPS REQUIRED TO ADDRESS PROLONGED SHARE PRICE UNDERPERFORMANCE",
      "summary": "Magnetar Financial LLC (\"Magnetar\"), one of the largest stakeholders of Visteon Corporation (NASDAQ: VC) (\"Visteon\" or the \"Company\"), today sent a letter and presentation to the Company's Board of Directors (the \"Board\") outlining actionable steps to restore investor confidence and help Visteon realize its full potential. Funds managed by Magnetar collectively hold an approximately 8.3% economic interest in Visteon.",
@@ -5440,13 +5447,6 @@
      "source": "Simply Wall St.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/visteon-vc-stock-still-looks-221014685.html",
      "published": "2026-11-20T22:10:14+00:00"
-    },
-    {
-     "title": "RBC Capital Maintains Outperform on Visteon, Raises Price Target to $102",
-     "summary": "RBC Capital  analyst Tom Narayan   maintains Visteon (NASDAQ:VC) with a Outperform and raises the price target from $100 to $102.",
-     "source": "Benzinga",
-     "url": "https://finnhub.io/api/news?id=306217fedefeeb5e10e65fcbca8aeb3ace50ffe075d949ce9c9fdb385fe5b4a2",
-     "published": "2026-11-13T11:32:09+00:00"
     }
    ],
    "history": {
@@ -6261,9 +6261,9 @@
     "rsi14": 62.0
    },
    "metrics": {
-    "forward_pe": 14.25,
+    "forward_pe": 14.32,
     "ev_ebitda": 25.45,
-    "fcf_yield": 2.08,
+    "fcf_yield": 2.07,
     "rev_growth": 13.7,
     "earn_growth": -27.3,
     "fwd_eps_growth": 254.12,
@@ -6283,19 +6283,19 @@
     "rating": 1.57,
     "consensus": "buy",
     "target_mean": 57.67,
-    "upside_pct": 65.6
+    "upside_pct": 64.8
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell in steps after earnings reports. Headlines point to profit pressure despite record revenue, and analysts trimmed price targets (Needham to $62, JP Morgan to $50). Profit growth is -27.3% while sales grew 13.7%.",
-    "why_recover": "Sales are growing 13.7% and the company reported record revenue and software growth. The balance sheet is strong (debt/equity 3%, current ratio 3.04). Forward P/E of 14.3 is below the sector median of 16.2, and EPS is expected to grow 254.1% next year. All 6 analysts lean buy, with an average target of $57.67. A recovery mainly requires margins (now 5.3% vs sector 15.3%) to improve and earnings to rebound as forecast.",
+    "why_fell": "Shares fell in steps after earnings reports. Headlines point to profit pressure despite record revenue, and analysts trimmed price targets. The biggest one-day drop was 14.0% on 2026-04-22, around the quarterly report and an investor day.",
+    "why_recover": "Sales are still growing (13.7%), and headlines cite record revenue and software growth. The balance sheet is strong, with debt/equity of 3% and a current ratio of 3.04. Forward P/E is 14.3 against a sector median of 16.2. Analysts expect next-year EPS to grow 254.1%, and all 6 analysts have a consensus buy with an average target of $57.67. A recovery mainly needs margins to improve and that profit rebound to actually happen.",
     "risks": [
-     "Operating margin of 5.3% is far below the sector's 15.3%, and profit is shrinking",
-     "EV/EBITDA of 25.5 is above sector's 18.1 and free-cash-flow yield is only 2.1%",
-     "Repeated target cuts and earnings-day drops suggest forecasts may not be met"
+     "Profit growth is -27.3% and operating margin is 5.3% vs the 15.3% sector level; margins may not recover",
+     "EV/EBITDA of 25.5 is above the sector's 18.1, and free-cash-flow yield is only 2.1%",
+     "The expected 254.1% EPS jump is a forecast; analysts have kept cutting price targets"
     ],
     "conviction": "medium",
-    "one_liner": "Record sales but squeezed profits; cheap on forward P/E if earnings rebound as forecast."
+    "one_liner": "Record sales but thin profits drove the drop; a margin rebound is needed to recover."
    },
    "news": [
     {
