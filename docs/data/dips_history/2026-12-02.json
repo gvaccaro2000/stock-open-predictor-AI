@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-02",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 210.44
+  },
+  {
+   "rank": 2,
+   "ticker": "ESAB",
+   "name": "ESAB Corporation",
+   "price": 83.05
+  },
+  {
+   "rank": 3,
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1222.06
+  },
+  {
+   "rank": 4,
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 309.12
+  },
+  {
+   "rank": 5,
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 118.61
+  },
+  {
+   "rank": 6,
+   "ticker": "CELH",
+   "name": "Celsius Holdings, Inc.",
+   "price": 32.61
+  },
+  {
+   "rank": 7,
+   "ticker": "VC",
+   "name": "Visteon Corporation",
+   "price": 83.28
+  },
+  {
+   "rank": 8,
+   "ticker": "CALX",
+   "name": "Calix, Inc.",
+   "price": 34.36
+  }
+ ]
+}
