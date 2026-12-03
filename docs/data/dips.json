@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:36-05:00",
+ "generated_at": "2026-12-03T16:54-05:00",
  "as_of_date": "2026-12-03",
  "checked": 1474,
  "big_drops": 87,
@@ -87,15 +87,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell about 54% in one day on 2026-11-05 after Q3 results showed slower growth in the Decipher prostate test and extra spending. A July drop of 22.5% followed disappointing full-year guidance, and diagnostics stocks were also weak.",
-    "why_recover": "The business is still healthy: sales grew 15.1%, profit grew 58.3%, debt is low (3% of equity) and the current ratio is 5.56. Ten analysts rate it a buy with an average target of $39.30, about 28% above the price. The valuation is now close to the sector (forward P/E 19.7 vs 18.2). New data on UroAmp and Prosigna may support demand. A recovery mostly depends on Decipher growth stabilising and on the extra investment leading to growth again.",
+    "why_fell": "Shares fell about 54% in one day after Q3 results, when the company reported slower growth in its Decipher prostate test and said it would invest more. An earlier 22.5% drop came in July when full-year guidance disappointed. Weak diagnostics stocks added to the pressure.",
+    "why_recover": "Revenue is still growing 15.1% and profit 58.3%. The balance sheet is strong, with debt/equity of 3% and a current ratio of 5.56. Ten analysts rate it a consensus buy, with an average target of $39.30, about 28% above the price. New data on UroAmp and Prosigna may support demand. A recovery likely needs Decipher growth to stabilise and the extra spending to show returns.",
     "risks": [
-     "Decipher, the key prostate test, is slowing, and the cause may last longer than expected",
-     "Expected EPS growth next year is only 1.0%, and several analysts have cut price targets",
-     "Valuation is not cheap versus the sector (EV/EBITDA 19.7 vs 15.8) and the sector sentiment is weak"
+     "Decipher is a key product, and a slowdown there may last longer than the company expects.",
+     "Valuation is not cheap: forward P/E 19.7 vs sector 18.2, and EPS growth next year is only 1.0%.",
+     "Analysts are cutting price targets (Piper Sandler to $30), and diagnostics stocks remain under pressure."
     ],
-    "conviction": "low",
-    "one_liner": "Growth slowdown in key Decipher test caused a crash; finances solid but outlook uncertain"
+    "conviction": "medium",
+    "one_liner": "Halved after Decipher slowdown and added spending; growth and balance sheet remain solid."
    },
    "news": [
     {
@@ -951,7 +951,7 @@
     "fcf_yield": 2.64,
     "rev_growth": 43.7,
     "earn_growth": 65.4,
-    "fwd_eps_growth": 70.69,
+    "fwd_eps_growth": 70.67,
     "op_margin": 17.71,
     "roe": 17.42,
     "debt_to_equity": 57.04,
@@ -972,15 +972,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The shares fell about 36% from their June high, with several 12-13% one-day drops. One headline says the stock dropped 6% after Q3 results. Headlines also show worry across AI data-center stocks, such as Vertiv, and about costs. The exact trigger for the biggest falls isn't clear.",
-    "why_recover": "The business looks healthy. Sales grew 43.7% and profit 65.4%, and the operating margin of 17.7% is above the sector's 13.3%. Analysts expect EPS to grow 70.7% next year. The forward P/E of 16.8 is below the sector median of 18.0. All 18 analysts rate it a strong buy, with an average target of $191.61, about 62% above the price. The shares have already bounced 20% from the recent low. A recovery mainly depends on AI data-center demand holding up and on results meeting those high growth expectations.",
+    "why_fell": "The shares fell about 36% from their June high, with three single-day drops of roughly 13% each (Oct 22, Nov 4, Nov 5). One headline says NVT fell 6% after Q3 results. Peers tied to AI data centers, such as Vertiv, also look weak.",
+    "why_recover": "The business looks healthy: sales are up 43.7%, profit is up 65.4%, and the operating margin of 17.7% beats the sector's 13.3%. The forward P/E of 16.8 is below the sector median of 18.0, even with expected EPS growth of 70.7%. All 18 analysts are positive, with an average target of $191.61. The shares have already bounced 20% from their recent low. A recovery mainly depends on AI data-center demand holding up and on the company meeting growth expectations.",
     "risks": [
-     "Much of the growth story depends on AI data-center spending, which could cool or turn volatile",
-     "EV/EBITDA of 17.2 is above the sector's 14.5, and free-cash-flow yield is only 2.6%",
-     "The cause of the sharpest drops isn't fully explained; analysts have trimmed fair value estimates on costs"
+     "The headlines don't say exactly why the stock fell. The Q3 reaction and the cause of the other big drops are unclear.",
+     "EV/EBITDA of 17.2 is above the sector's 14.5, and the free-cash-flow yield is only 2.6%.",
+     "The stock is tied to AI data-center spending, and a sector sell-off could extend the decline."
     ],
     "conviction": "medium",
-    "one_liner": "Strong growth and analyst support after a 36% fall; hinges on AI data-center demand."
+    "one_liner": "Strong growth and margins; sell-off looks sentiment-driven, but exact trigger is unclear."
    },
    "news": [
     {
@@ -1857,15 +1857,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The shares fell in several sharp steps: AI-disruption fears and a Fed-policy pause hit tech in Jan\u2013Feb, and analysts trimmed price targets in August even after 53% growth. The headlines point to sentiment, not a broken business.",
-    "why_recover": "The business looks healthy: sales grew 55.5%, profit grew 75.5%, and the operating margin is 77.8% against a sector figure of 19.0%. Headlines cite about $1.4B of quarterly free cash flow. The shares are already 75% above their 60-day low of $228.50. Of 32 analysts, the consensus is buy, with an average target of $462 (about 15% above the price), and next-year EPS is expected to grow 41%. A recovery mostly needs growth to hold up and fears about AI disruption and competition to fade.",
+    "why_fell": "The shares fell in sharp steps: a broad \"AI-scare\" tech sell-off and Fed worries in February, fears about Alphabet's Project Genie in January, and analyst price-target cuts in August despite 53% growth and a profit beat.",
+    "why_recover": "The business looks healthy: sales are growing 55.5%, profit 75.5%, and the operating margin is 77.8% against a sector figure of 19.0%. Headlines cite about $1.4B of quarterly free cash flow. The shares have already rebounded 75% from their recent low. 32 analysts rate it a buy, with an average target of $462 (15% above the price). The shares trade at 19.1 times expected earnings, a premium to the sector, so a recovery needs growth to stay strong and the market's AI-disruption fears to ease.",
     "risks": [
-     "Valuation is above the sector (forward P/E 19.1 vs 14.7; EV/EBITDA 23.2 vs 12.6), leaving less room for error",
-     "Large one-day drops (about -20%) show how fast sentiment can turn, and AI-competition fears could return",
-     "Debt/equity of 107% and a 2.8% free-cash-flow yield offer a thin cushion if growth slows"
+     "Valuation is above the sector (forward P/E 19.1 vs 14.7; EV/EBITDA 23.2 vs 12.6), leaving less room for error.",
+     "Fears that AI or big tech rivals (e.g. Alphabet) could disrupt its ad business could return and trigger more sharp falls.",
+     "The shares are very volatile, with three one-day drops of 17-20%, and debt/equity is 107%."
     ],
     "conviction": "medium",
-    "one_liner": "Fundamentals strong; selloff driven by AI fears and target cuts, but valuation is rich"
+    "one_liner": "Sell-offs driven by AI fears and target cuts; growth and margins remain very strong."
    },
    "news": [
     {
@@ -2742,15 +2742,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The biggest drop (-18.5% on 2026-08-06) followed weak core-brand results and an activist push to oust the CEO. Earlier falls came from profit-taking and a Texas child-safety probe. The CFO has also said the core brand won't outgrow its category in 2027.",
-    "why_recover": "The business looks healthy: sales grew 16.8%, operating margin is 20.6% (sector 12.2%), and debt is low (22% of equity). Analysts expect next-year EPS to rise 87.8%. The consensus is buy, with an average target of $41.59 (about 24% above the price). The company also raised its buyback authorization by $300 million. A recovery mainly needs the core Celsius brand to stabilise while Alani Nu keeps growing, and the leadership dispute to be resolved.",
+    "why_fell": "The biggest drop (-18.5% on 2026-08-06) came with headlines about weak core brand results and an activist push to oust the CEO. Earlier falls tied to a Texas child-safety probe and profit-taking. The CFO has also tempered 2027 core brand growth hopes.",
+    "why_recover": "The business looks healthy: sales grew 16.8%, the operating margin of 20.6% is well above the sector's 12.2%, and debt is low (debt/equity 22%). Analysts' average target of $41.59 is about 24% above the price, and 22 analysts have a consensus buy. Expected EPS growth next year is 87.8%, and the company just added $300M to its buyback. A recovery likely needs the core Celsius brand to return to growth while Alani Nu keeps expanding, and the CEO and activist dispute to be settled.",
     "risks": [
-     "Core Celsius brand growth is weak, and the CFO tempered the 2027 outlook",
-     "Activist fight over the CEO could distract management or cause turmoil",
-     "Child-safety probe in Texas could bring legal, reputational or regulatory costs"
+     "CFO said core brand won't outgrow its category in 2027, so growth may stay slow for a while",
+     "Activist fight over the CEO could distract management or lead to unpredictable changes",
+     "Texas child-safety probe could bring regulatory or reputational costs; valuation (P/E 20.1) is above sector's 15.8"
     ],
     "conviction": "medium",
-    "one_liner": "Strong margins and growth, but core brand weakness and an activist CEO fight weigh on the shares."
+    "one_liner": "Strong margins and growth, but core brand weakness and CEO fight weigh on shares"
    },
    "news": [
     {
@@ -3627,15 +3627,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Shares fell in steps after earnings reports: Q4 results (Jan) and Q3 results, which headlines tied to profit pressure, then a 14% drop on 22 April around the quarterly report and analyst target cuts. Revenue is still growing, but profits are shrinking.",
-    "why_recover": "Sales are growing 13.7% and headlines cite record revenue and software growth, so the core business looks intact. The balance sheet is strong, with debt at 3% of equity and a current ratio of 3.0. Forward P/E of 14.3 is below the sector's 16.2, and analysts expect EPS to rise sharply next year. All 6 analysts lean buy, with an average target of $57.67, though targets have been cut. A recovery mainly needs margins and profit to start rebounding as expected.",
+    "why_fell": "Shares fell in steps after earnings reports: Q4 results (Jan) and Q3 results, which headlines said exposed profit pressure, plus a 14% drop on 22 April. Analysts trimmed price targets, but kept Buy ratings.",
+    "why_recover": "Sales are growing 13.7%, and a headline cites record revenue and software growth. Debt is low (3% debt/equity) and cash cover is strong (current ratio 3.04). The forward P/E of 14.3 is below the sector median of 16.2, and EPS is expected to rise sharply next year. Six analysts rate it a buy, with an average target of $57.67. A recovery mostly depends on profit margins improving as revenue grows.",
     "risks": [
-     "Profit growth is -27.3% and operating margin of 5.3% is well below the sector's 15.3%.",
-     "EV/EBITDA of 25.8 vs sector 18.1 and a 2.1% free-cash-flow yield suggest it is not cheap; some headlines call it fully valued.",
-     "Analysts keep cutting price targets; the 254% EPS growth forecast may not materialise."
+     "Profit growth is -27.3% and the operating margin of 5.3% is far below the sector's 15.3%",
+     "EV/EBITDA of 25.8 is above the sector's 18.1, and some headlines call the stock fully valued",
+     "The expected 254% EPS rebound may not happen; more weak results could bring further drops"
     ],
     "conviction": "medium",
-    "one_liner": "Revenue growing and balance sheet solid, but profits are squeezed; recovery needs margin rebound."
+    "one_liner": "Growing sales and a strong balance sheet, but thin margins; the drop looks earnings-driven"
    },
    "news": [
     {
@@ -4491,7 +4491,7 @@
     "fcf_yield": 1.52,
     "rev_growth": 37.0,
     "earn_growth": 422.9,
-    "fwd_eps_growth": 151.33,
+    "fwd_eps_growth": 134.91,
     "op_margin": 14.12,
     "roe": 22.4,
     "debt_to_equity": 107.5,
@@ -4512,15 +4512,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "Ciena fell with a wider sell-off in AI and optical networking stocks, including a 15.2% one-day drop on 2026-11-05 after AI shares were hit following the midterms. It had also risen very fast, so the stock was priced for a lot.",
-    "why_recover": "The business looks healthy: sales grew 37%, profit grew 423%, and analysts expect next-year EPS to rise 151%. Morgan Stanley points to a backlog of over $10 billion, and one headline says Ciena eyes 30% revenue growth in FY27. All 20 analysts average a buy rating, with a $489.74 target about 67% above the price. The shares have already bounced 27% from their low. A recovery mainly needs AI network spending to stay strong and Ciena to turn its backlog into sales.",
+    "why_fell": "Shares are down about 53% from the June high. The biggest drops came during sell-offs in AI and chip-related stocks, including one after the midterms. Headlines also mention worries about Ciena's large order backlog.",
+    "why_recover": "The business looks healthy. Sales are up 37% and profit is up 423%. Next-year EPS is expected to grow 135%, and a Morgan Stanley note cites a backlog of over $10 billion. Ciena is targeting about 30% revenue growth in FY27. All 20 analysts lean positive, with an average target of $489.74. A recovery likely needs AI network spending to stay strong and Ciena to deliver on supply and orders.",
     "risks": [
-     "Still expensive: forward P/E 24.7 vs sector 16.2, EV/EBITDA 40.9 vs 18.1, cash-flow yield only 1.5%",
-     "Supply limits may cap how fast the backlog turns into sales, per Morgan Stanley",
-     "Shares are tied to AI sentiment, so another sell-off in AI stocks could hit them again; debt/equity is 107%"
+     "Still pricey: forward P/E 24.7 vs sector 16.2; EV/EBITDA 40.9 vs 18.1",
+     "Morgan Stanley says supply limits upside, so growth may be capped by what Ciena can build",
+     "AI-linked stocks are volatile; the sell-off could continue. Debt/equity is 107%, and free-cash-flow yield is only 1.5%"
     ],
     "conviction": "medium",
-    "one_liner": "AI-driven sell-off hit a fast-growing, richly valued network firm with a $10B+ backlog"
+    "one_liner": "AI-sector sell-off hit a fast-growing firm; backlog is strong, but valuation is still high"
    },
    "news": [
     {
@@ -5371,12 +5371,12 @@
     "rsi14": 45.0
    },
    "metrics": {
-    "forward_pe": 20.17,
+    "forward_pe": 20.22,
     "ev_ebitda": 23.82,
     "fcf_yield": 2.37,
     "rev_growth": 38.4,
     "earn_growth": 365.0,
-    "fwd_eps_growth": 96.99,
+    "fwd_eps_growth": 96.53,
     "op_margin": 22.02,
     "roe": 15.85,
     "debt_to_equity": 2.35,
@@ -5397,15 +5397,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The shares fell about 46% from the June high, with several sharp one-day drops. Headlines point to broad chip-sector sell-offs and inflation and rate worries, not company-specific damage. One headline says the shares were down 25.8% since the last earnings report.",
-    "why_recover": "The business looks healthy. Sales grew 38.4%, profit grew 365%, and a headline cites record Q3 revenue and a strong Q4 outlook. Margins (22% vs 15.3% for the sector) are above peers, and debt is minimal. Analysts are strongly positive, with an average target of $137.70, about 59% above the price. Expected EPS growth is 97%. A recovery mainly depends on AI-driven chip testing demand holding up and the chip sector steadying.",
+    "why_fell": "The drops line up with chip-sector sell-offs (a \"chip bloodbath\" in July, a broad semiconductor equipment slide in October) and inflation worries, not company-specific damage. One headline says the stock fell 25.8% after its last earnings report.",
+    "why_recover": "The business looks healthy. Sales are up 38.4%, profit is up 365%, and the operating margin of 22.0% beats the sector's 15.3%. Debt is minimal and the company has plenty of cash relative to short-term bills. Headlines point to record Q3 revenue, an earnings beat, a strong Q4 outlook and AI-driven demand. All 10 analysts rate it a buy, with an average target of $137.70, 59% above the price. A recovery mostly depends on chip stocks stabilising and AI-related testing demand showing up in earnings.",
     "risks": [
-     "Valuation is still above the sector (forward P/E 20.2 vs 16.2), so there is little room for disappointment",
-     "Chip stocks are volatile, with several one-day falls of 15% or more",
-     "Rising inflation and yields could keep pressuring tech shares; the AI demand story may fade"
+     "Valuation is above the sector (forward P/E 20.2 vs 16.2), so there is little room for disappointment.",
+     "Heavy reliance on AI and chip-cycle demand; further sector sell-offs could push shares lower.",
+     "Free-cash-flow yield is only 2.4%, and the stock has had several 15%+ one-day falls."
     ],
     "conviction": "medium",
-    "one_liner": "Sector-driven chip sell-off; strong growth and margins, but still priced above peers."
+    "one_liner": "Sector-driven chip sell-off hit strong growth; valuation is still above peers."
    },
    "news": [
     {
@@ -6282,15 +6282,15 @@
    },
    "analysis": {
     "cause_type": "temporary",
-    "why_fell": "The drop came in sharp sector-wide chip sell-offs (Oct 22, Nov 5 on inflation/yield worries, Nov 24), not company-specific damage. Even on Nov 5, MACOM reported record earnings and strong 2027 guidance, though one analyst trimmed a price target.",
-    "why_recover": "The business looks healthy: sales grew 62.7%, profit 197.9%, and operating margin of 23.0% beats the sector's 15.3%. Debt is low and the current ratio is 2.54. Next-year EPS is expected to grow 167.4%, so the 21.5 forward P/E (sector 16.2) is a modest premium for that growth. 16 analysts rate it strong buy, with an average target of $322.62, about 30% above the price. A recovery mainly depends on chip stocks stabilising and MACOM delivering on its data center growth and guidance.",
+    "why_fell": "The drop looks like a broad chip-sector sell-off, not a company problem. The big down days matched weak tech markets, inflation and rate worries, and sympathy moves with other chip stocks. Earnings on Nov 5 beat estimates, yet the shares still fell 18.4%.",
+    "why_recover": "The business looks healthy. Sales grew 62.7%, profit grew 197.9%, and the operating margin of 23.0% is above the sector's 15.3%. Headlines cite record earnings, data center strength and strong 2027 guidance. All 16 analysts rate it a strong buy, with an average target of $322.62, 30.2% above the price. Debt is low. A recovery mainly needs chip stocks to stabilise and MACOM to deliver the expected earnings growth.",
     "risks": [
      "Valuation is demanding: EV/EBITDA of 48.0 vs sector 18.1, and free-cash-flow yield of only 0.9%",
-     "Chip stocks are swinging wildly on inflation, interest rates and macro worries (e.g. ASML's cautious outlook)",
-     "Heavy reliance on data center demand; any slowdown or missed guidance could trigger another sharp fall"
+     "Shares swing sharply with chip-sector sentiment, inflation data and macro worries (ASML's caution)",
+     "Forecast EPS growth of 167.4% leaves little room for a miss; Truist cut its target to $310"
     ],
     "conviction": "medium",
-    "one_liner": "Sector-driven chip sell-off despite record results and strong growth; valuation still rich."
+    "one_liner": "Strong earnings and growth; the drop looks sector-driven, but valuation is rich"
    },
    "news": [
     {
