@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03T16:02-05:00",
+ "updated_at": "2026-12-03T16:36-05:00",
  "lists": [
   {
    "as_of_date": "2026-11-29",
    "days": 4,
    "n": 12,
    "avg_return_pct": 2.02,
-   "spy_return_pct": 1.5,
+   "spy_return_pct": 1.49,
    "beat_spy": true,
    "winners": 7,
    "picks": [
@@ -38,12 +38,12 @@
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -0.98
+     "return_pct": -0.91
     },
     {
      "ticker": "PBI",
      "name": "Pitney Bowes Inc.",
-     "return_pct": -4.53
+     "return_pct": -4.56
     },
     {
      "ticker": "BGC",
@@ -53,22 +53,22 @@
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -0.9
+     "return_pct": -0.92
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": 4.21
+     "return_pct": 4.23
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": 3.32
+     "return_pct": 3.31
     },
     {
      "ticker": "NEM",
      "name": "Newmont Corporation",
-     "return_pct": 3.74
+     "return_pct": 3.71
     }
    ]
   },
@@ -76,8 +76,8 @@
    "as_of_date": "2026-11-22",
    "days": 11,
    "n": 12,
-   "avg_return_pct": 8.82,
-   "spy_return_pct": 7.17,
+   "avg_return_pct": 8.83,
+   "spy_return_pct": 7.16,
    "beat_spy": true,
    "winners": 11,
    "picks": [
@@ -99,12 +99,12 @@
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": 0.65
+     "return_pct": 0.67
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": 7.31
+     "return_pct": 7.29
     },
     {
      "ticker": "CENX",
@@ -114,22 +114,22 @@
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": 5.19
+     "return_pct": 5.22
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": 1.48
+     "return_pct": 1.54
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 19.95
+     "return_pct": 19.97
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": 7.33
+     "return_pct": 7.32
     },
     {
      "ticker": "JAZZ",
@@ -147,8 +147,8 @@
    "as_of_date": "2026-11-16",
    "days": 17,
    "n": 12,
-   "avg_return_pct": 1.72,
-   "spy_return_pct": -0.09,
+   "avg_return_pct": 1.71,
+   "spy_return_pct": -0.1,
    "beat_spy": true,
    "winners": 5,
    "picks": [
@@ -160,7 +160,7 @@
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": -5.29
+     "return_pct": -5.3
     },
     {
      "ticker": "HALO",
@@ -175,7 +175,7 @@
     {
      "ticker": "PBI",
      "name": "Pitney Bowes Inc.",
-     "return_pct": -4.71
+     "return_pct": -4.75
     },
     {
      "ticker": "LQDA",
@@ -195,7 +195,7 @@
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 12.4
+     "return_pct": 12.42
     },
     {
      "ticker": "JAZZ",
@@ -205,12 +205,12 @@
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -3.74
+     "return_pct": -3.76
     },
     {
      "ticker": "NEM",
      "name": "Newmont Corporation",
-     "return_pct": -2.01
+     "return_pct": -2.03
     }
    ]
   },
@@ -218,15 +218,15 @@
    "as_of_date": "2026-11-15",
    "days": 18,
    "n": 12,
-   "avg_return_pct": 0.73,
-   "spy_return_pct": -2.0,
+   "avg_return_pct": 0.74,
+   "spy_return_pct": -2.01,
    "beat_spy": true,
    "winners": 5,
    "picks": [
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": -5.29
+     "return_pct": -5.3
     },
     {
      "ticker": "HALO",
@@ -256,32 +256,32 @@
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 12.4
+     "return_pct": 12.42
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -9.0
+     "return_pct": -8.98
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -3.74
+     "return_pct": -3.76
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -6.64
+     "return_pct": -6.58
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": -2.86
+     "return_pct": -2.83
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": 3.87
+     "return_pct": 3.84
     }
    ]
   },
@@ -290,14 +290,14 @@
    "days": 20,
    "n": 12,
    "avg_return_pct": 0.11,
-   "spy_return_pct": -2.0,
+   "spy_return_pct": -2.01,
    "beat_spy": true,
    "winners": 5,
    "picks": [
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": -3.68
+     "return_pct": -3.69
     },
     {
      "ticker": "HALO",
@@ -322,12 +322,12 @@
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -2.93
+     "return_pct": -2.95
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 10.85
+     "return_pct": 10.87
     },
     {
      "ticker": "IESC",
@@ -337,22 +337,22 @@
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -7.97
+     "return_pct": -7.95
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -7.96
+     "return_pct": -7.9
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": -3.54
+     "return_pct": -3.5
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": 3.18
+     "return_pct": 3.14
     }
    ]
   }
