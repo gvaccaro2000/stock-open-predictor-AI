@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-04T05:42-05:00",
+ "updated_at": "2026-12-04T06:21-05:00",
  "lists": [
   {
    "as_of_date": "2026-11-29",
    "days": 5,
-   "n": 12,
-   "avg_return_pct": 2.02,
+   "n": 11,
+   "avg_return_pct": 2.29,
    "spy_return_pct": 1.49,
    "beat_spy": true,
    "winners": 7,
@@ -51,11 +51,6 @@
      "return_pct": -1.62
     },
     {
-     "ticker": "EQH",
-     "name": "Equitable Holdings, Inc.",
-     "return_pct": -0.92
-    },
-    {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
      "return_pct": 4.23
@@ -75,11 +70,11 @@
   {
    "as_of_date": "2026-11-22",
    "days": 12,
-   "n": 12,
-   "avg_return_pct": 8.83,
+   "n": 11,
+   "avg_return_pct": 8.97,
    "spy_return_pct": 7.16,
    "beat_spy": true,
-   "winners": 11,
+   "winners": 10,
    "picks": [
     {
      "ticker": "HALO",
@@ -100,11 +95,6 @@
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
      "return_pct": 0.67
-    },
-    {
-     "ticker": "EQH",
-     "name": "Equitable Holdings, Inc.",
-     "return_pct": 7.29
     },
     {
      "ticker": "CENX",
@@ -146,8 +136,8 @@
   {
    "as_of_date": "2026-11-16",
    "days": 18,
-   "n": 12,
-   "avg_return_pct": 1.71,
+   "n": 11,
+   "avg_return_pct": 2.21,
    "spy_return_pct": -0.1,
    "beat_spy": true,
    "winners": 5,
@@ -203,11 +193,6 @@
      "return_pct": 7.06
     },
     {
-     "ticker": "EQH",
-     "name": "Equitable Holdings, Inc.",
-     "return_pct": -3.76
-    },
-    {
      "ticker": "NEM",
      "name": "Newmont Corporation",
      "return_pct": -2.03
@@ -217,8 +202,8 @@
   {
    "as_of_date": "2026-11-15",
    "days": 19,
-   "n": 12,
-   "avg_return_pct": 0.74,
+   "n": 11,
+   "avg_return_pct": 1.15,
    "spy_return_pct": -2.01,
    "beat_spy": true,
    "winners": 5,
@@ -264,11 +249,6 @@
      "return_pct": -8.98
     },
     {
-     "ticker": "EQH",
-     "name": "Equitable Holdings, Inc.",
-     "return_pct": -3.76
-    },
-    {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
      "return_pct": -6.58
@@ -288,8 +268,8 @@
   {
    "as_of_date": "2026-11-13",
    "days": 21,
-   "n": 12,
-   "avg_return_pct": 0.11,
+   "n": 11,
+   "avg_return_pct": 0.39,
    "spy_return_pct": -2.01,
    "beat_spy": true,
    "winners": 5,
@@ -318,11 +298,6 @@
      "ticker": "CENX",
      "name": "Century Aluminum Company",
      "return_pct": -10.95
-    },
-    {
-     "ticker": "EQH",
-     "name": "Equitable Holdings, Inc.",
-     "return_pct": -2.95
     },
     {
      "ticker": "FIX",
