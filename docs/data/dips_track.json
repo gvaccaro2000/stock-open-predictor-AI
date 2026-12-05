@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-04T16:36-05:00",
+ "updated_at": "2026-12-04T21:56-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-04",
    "days": 0,
    "n": 8,
-   "avg_return_pct": -3.77,
+   "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
    "beat_spy": false,
-   "winners": 1,
+   "winners": 0,
    "picks": [
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": -5.4
-    },
-    {
-     "ticker": "VCYT",
-     "name": "Veracyte, Inc.",
-     "return_pct": -1.6
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": -3.33
+     "return_pct": 0.0
     },
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": -5.13
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "VCYT",
+     "name": "Veracyte, Inc.",
+     "return_pct": -0.0
     },
     {
      "ticker": "CELH",
      "name": "Celsius Holdings, Inc.",
-     "return_pct": 0.77
+     "return_pct": 0.0
     },
     {
      "ticker": "CALX",
      "name": "Calix, Inc.",
-     "return_pct": -2.35
+     "return_pct": 0.0
     },
     {
      "ticker": "CIEN",
      "name": "Ciena Corporation",
-     "return_pct": -5.25
+     "return_pct": 0.0
     },
     {
-     "ticker": "FORM",
-     "name": "FormFactor, Inc.",
-     "return_pct": -7.85
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": 0.0
     }
    ]
   },

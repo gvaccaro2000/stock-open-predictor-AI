@@ -142,7 +142,7 @@
    "model": "rules-v3-news"
   }
  ],
- "updated_at": "2026-12-04T16:36-05:00",
+ "updated_at": "2026-12-04T21:56-05:00",
  "latest": {
   "date": "2026-12-04",
   "model": "lgbm-v2-news",

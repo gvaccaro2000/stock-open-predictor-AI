@@ -39,15 +39,15 @@
   },
   {
    "rank": 7,
-   "ticker": "XYL",
-   "name": "Xylem Inc.",
-   "price": 100.37
-  },
-  {
-   "rank": 8,
    "ticker": "DIOD",
    "name": "Diodes Incorporated",
    "price": 84.18
+  },
+  {
+   "rank": 8,
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "price": 100.37
   }
  ]
 }
