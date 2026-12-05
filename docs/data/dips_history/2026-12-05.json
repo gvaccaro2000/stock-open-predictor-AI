@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-05",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1183.17
+  },
+  {
+   "rank": 2,
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 112.09
+  },
+  {
+   "rank": 3,
+   "ticker": "CELH",
+   "name": "Celsius Holdings, Inc.",
+   "price": 33.84
+  },
+  {
+   "rank": 4,
+   "ticker": "VCYT",
+   "name": "Veracyte, Inc.",
+   "price": 30.16
+  },
+  {
+   "rank": 5,
+   "ticker": "CIEN",
+   "name": "Ciena Corporation",
+   "price": 278.01
+  },
+  {
+   "rank": 6,
+   "ticker": "XYL",
+   "name": "Xylem Inc.",
+   "price": 100.37
+  },
+  {
+   "rank": 7,
+   "ticker": "DIOD",
+   "name": "Diodes Incorporated",
+   "price": 84.18
+  },
+  {
+   "rank": 8,
+   "ticker": "MTSI",
+   "name": "MACOM Technology Solutions Holdings, Inc.",
+   "price": 226.35
+  }
+ ]
+}
