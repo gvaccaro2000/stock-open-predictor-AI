@@ -1,0 +1,77 @@
+{
+ "as_of_date": "2026-12-06",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "HALO",
+   "name": "Halozyme Therapeutics, Inc.",
+   "price": 99.06
+  },
+  {
+   "rank": 2,
+   "ticker": "ENVA",
+   "name": "Enova International, Inc.",
+   "price": 165.81
+  },
+  {
+   "rank": 3,
+   "ticker": "HRB",
+   "name": "H&R Block, Inc.",
+   "price": 49.08
+  },
+  {
+   "rank": 4,
+   "ticker": "CENX",
+   "name": "Century Aluminum Company",
+   "price": 30.74
+  },
+  {
+   "rank": 5,
+   "ticker": "DAR",
+   "name": "Darling Ingredients Inc.",
+   "price": 50.5
+  },
+  {
+   "rank": 6,
+   "ticker": "EQH",
+   "name": "Equitable Holdings, Inc.",
+   "price": 53.6
+  },
+  {
+   "rank": 7,
+   "ticker": "JAZZ",
+   "name": "Jazz Pharmaceuticals plc",
+   "price": 258.46
+  },
+  {
+   "rank": 8,
+   "ticker": "LQDA",
+   "name": "Liquidia Corporation",
+   "price": 61.45
+  },
+  {
+   "rank": 9,
+   "ticker": "BGC",
+   "name": "BGC Group, Inc.",
+   "price": 11.17
+  },
+  {
+   "rank": 10,
+   "ticker": "ETSY",
+   "name": "Etsy, Inc.",
+   "price": 80.78
+  },
+  {
+   "rank": 11,
+   "ticker": "CXW",
+   "name": "CoreCivic, Inc.",
+   "price": 32.29
+  },
+  {
+   "rank": 12,
+   "ticker": "INSW",
+   "name": "International Seaways, Inc.",
+   "price": 105.8
+  }
+ ]
+}
