@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-08",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 13.42
+  },
+  {
+   "rank": 2,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 298.83
+  },
+  {
+   "rank": 3,
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1138.7
+  },
+  {
+   "rank": 4,
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 302.85
+  },
+  {
+   "rank": 5,
+   "ticker": "HL",
+   "name": "Hecla Mining Company",
+   "price": 13.12
+  },
+  {
+   "rank": 6,
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 109.32
+  },
+  {
+   "rank": 7,
+   "ticker": "VCYT",
+   "name": "Veracyte, Inc.",
+   "price": 29.51
+  },
+  {
+   "rank": 8,
+   "ticker": "RMBS",
+   "name": "Rambus Inc.",
+   "price": 78.47
+  }
+ ]
+}

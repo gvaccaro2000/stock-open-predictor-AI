@@ -150,7 +150,7 @@
    "model": "rules-v3-news"
   }
  ],
- "updated_at": "2026-12-07T16:36-05:00",
+ "updated_at": "2026-12-08T02:09-05:00",
  "latest": {
   "date": "2026-12-07",
   "model": "lgbm-v2-news",
