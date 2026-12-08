@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T02:56-05:00",
+ "updated_at": "2026-12-08T06:55-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-08",
@@ -26,18 +26,8 @@
      "return_pct": -0.0
     },
     {
-     "ticker": "AGX",
-     "name": "Argan, Inc.",
-     "return_pct": 0.0
-    },
-    {
      "ticker": "HL",
      "name": "Hecla Mining Company",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "NVT",
-     "name": "nVent Electric plc",
      "return_pct": -0.0
     },
     {
@@ -48,6 +38,16 @@
     {
      "ticker": "RMBS",
      "name": "Rambus Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "MCHP",
+     "name": "Microchip Technology Incorporated",
      "return_pct": 0.0
     }
    ]
