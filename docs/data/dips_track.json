@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-08T02:09-05:00",
+ "updated_at": "2026-12-08T02:56-05:00",
  "lists": [
+  {
+   "as_of_date": "2026-12-08",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "AGX",
+     "name": "Argan, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "HL",
+     "name": "Hecla Mining Company",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "NVT",
+     "name": "nVent Electric plc",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "VCYT",
+     "name": "Veracyte, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "RMBS",
+     "name": "Rambus Inc.",
+     "return_pct": 0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-07",
    "days": 1,

@@ -21,33 +21,33 @@
   },
   {
    "rank": 4,
-   "ticker": "AGX",
-   "name": "Argan, Inc.",
-   "price": 302.85
-  },
-  {
-   "rank": 5,
    "ticker": "HL",
    "name": "Hecla Mining Company",
    "price": 13.12
   },
   {
-   "rank": 6,
-   "ticker": "NVT",
-   "name": "nVent Electric plc",
-   "price": 109.32
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "ticker": "VCYT",
    "name": "Veracyte, Inc.",
    "price": 29.51
   },
   {
-   "rank": 8,
+   "rank": 6,
    "ticker": "RMBS",
    "name": "Rambus Inc.",
    "price": 78.47
+  },
+  {
+   "rank": 7,
+   "ticker": "APP",
+   "name": "AppLovin Corporation",
+   "price": 389.04
+  },
+  {
+   "rank": 8,
+   "ticker": "MCHP",
+   "name": "Microchip Technology Incorporated",
+   "price": 60.56
   }
  ]
 }
