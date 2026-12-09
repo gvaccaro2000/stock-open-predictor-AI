@@ -1,60 +1,60 @@
 {
- "updated_at": "2026-12-08T16:36-05:00",
+ "updated_at": "2026-12-09T00:55-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-08",
-   "days": 0,
+   "days": 1,
    "n": 8,
-   "avg_return_pct": 1.15,
+   "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
-   "beat_spy": true,
-   "winners": 3,
+   "beat_spy": false,
+   "winners": 0,
    "picks": [
     {
      "ticker": "CDE",
      "name": "Coeur Mining, Inc.",
-     "return_pct": -1.12
+     "return_pct": 0.0
     },
     {
      "ticker": "WDC",
      "name": "Western Digital Corporation",
-     "return_pct": -0.1
+     "return_pct": -0.0
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": -0.07
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "PBH",
+     "name": "Prestige Consumer Healthcare Inc.",
+     "return_pct": -0.0
     },
     {
      "ticker": "AGX",
      "name": "Argan, Inc.",
-     "return_pct": -0.16
+     "return_pct": -0.0
     },
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 0.03
+     "return_pct": -0.0
     },
     {
      "ticker": "HL",
      "name": "Hecla Mining Company",
-     "return_pct": -0.84
+     "return_pct": 0.0
     },
     {
      "ticker": "RMBS",
      "name": "Rambus Inc.",
-     "return_pct": 0.08
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 11.4
+     "return_pct": -0.0
     }
    ]
   },
   {
    "as_of_date": "2026-12-07",
-   "days": 1,
+   "days": 2,
    "n": 8,
    "avg_return_pct": 1.13,
    "spy_return_pct": 0.45,
@@ -105,7 +105,7 @@
   },
   {
    "as_of_date": "2026-12-05",
-   "days": 3,
+   "days": 4,
    "n": 8,
    "avg_return_pct": -1.96,
    "spy_return_pct": -0.51,
@@ -156,7 +156,7 @@
   },
   {
    "as_of_date": "2026-12-03",
-   "days": 5,
+   "days": 6,
    "n": 8,
    "avg_return_pct": 0.61,
    "spy_return_pct": -2.0,
@@ -207,7 +207,7 @@
   },
   {
    "as_of_date": "2026-12-02",
-   "days": 6,
+   "days": 7,
    "n": 8,
    "avg_return_pct": -3.8,
    "spy_return_pct": -1.96,
@@ -258,7 +258,7 @@
   },
   {
    "as_of_date": "2026-12-01",
-   "days": 7,
+   "days": 8,
    "n": 8,
    "avg_return_pct": -3.21,
    "spy_return_pct": -1.99,
@@ -309,7 +309,7 @@
   },
   {
    "as_of_date": "2026-11-30",
-   "days": 8,
+   "days": 9,
    "n": 8,
    "avg_return_pct": 0.85,
    "spy_return_pct": -1.17,
@@ -360,57 +360,6 @@
   },
   {
    "as_of_date": "2026-11-28",
-   "days": 10,
-   "n": 8,
-   "avg_return_pct": 1.32,
-   "spy_return_pct": -0.54,
-   "beat_spy": true,
-   "winners": 4,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": -2.89
-    },
-    {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 0.82
-    },
-    {
-     "ticker": "VC",
-     "name": "Visteon Corporation",
-     "return_pct": 3.98
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 8.56
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -1.15
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": -2.08
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": 3.52
-    },
-    {
-     "ticker": "DIOD",
-     "name": "Diodes Incorporated",
-     "return_pct": -0.2
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-27",
    "days": 11,
    "n": 8,
    "avg_return_pct": 1.32,
@@ -461,8 +410,59 @@
    ]
   },
   {
-   "as_of_date": "2026-11-26",
+   "as_of_date": "2026-11-27",
    "days": 12,
+   "n": 8,
+   "avg_return_pct": 1.32,
+   "spy_return_pct": -0.54,
+   "beat_spy": true,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": -2.89
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": 0.82
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": 3.98
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 8.56
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -1.15
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": -2.08
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": 3.52
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": -0.2
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-26",
+   "days": 13,
    "n": 8,
    "avg_return_pct": -0.13,
    "spy_return_pct": 1.07,
@@ -513,7 +513,7 @@
   },
   {
    "as_of_date": "2026-11-25",
-   "days": 13,
+   "days": 14,
    "n": 8,
    "avg_return_pct": 2.42,
    "spy_return_pct": 1.07,
@@ -564,7 +564,7 @@
   },
   {
    "as_of_date": "2026-11-24",
-   "days": 14,
+   "days": 15,
    "n": 8,
    "avg_return_pct": 5.31,
    "spy_return_pct": 0.78,
@@ -615,7 +615,7 @@
   },
   {
    "as_of_date": "2026-11-23",
-   "days": 15,
+   "days": 16,
    "n": 8,
    "avg_return_pct": 2.71,
    "spy_return_pct": 0.29,
@@ -666,7 +666,7 @@
   },
   {
    "as_of_date": "2026-11-21",
-   "days": 17,
+   "days": 18,
    "n": 8,
    "avg_return_pct": 6.8,
    "spy_return_pct": 5.01,
@@ -717,7 +717,7 @@
   },
   {
    "as_of_date": "2026-11-19",
-   "days": 19,
+   "days": 20,
    "n": 8,
    "avg_return_pct": 2.81,
    "spy_return_pct": 1.19,
@@ -768,7 +768,7 @@
   },
   {
    "as_of_date": "2026-11-18",
-   "days": 20,
+   "days": 21,
    "n": 8,
    "avg_return_pct": 0.07,
    "spy_return_pct": -0.8,
@@ -819,7 +819,7 @@
   },
   {
    "as_of_date": "2026-11-17",
-   "days": 21,
+   "days": 22,
    "n": 8,
    "avg_return_pct": 2.62,
    "spy_return_pct": -1.1,
@@ -870,7 +870,7 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 22,
+   "days": 23,
    "n": 8,
    "avg_return_pct": -1.21,
    "spy_return_pct": -2.11,
