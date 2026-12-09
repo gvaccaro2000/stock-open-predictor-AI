@@ -5,49 +5,49 @@
    "rank": 1,
    "ticker": "CDE",
    "name": "Coeur Mining, Inc.",
-   "price": 13.27
+   "price": 13.66
   },
   {
    "rank": 2,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 298.52
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 739.08
   },
   {
    "rank": 3,
-   "ticker": "FIX",
-   "name": "Comfort Systems USA, Inc.",
-   "price": 1137.95
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 202.2
   },
   {
    "rank": 4,
-   "ticker": "PBH",
-   "name": "Prestige Consumer Healthcare Inc.",
-   "price": 49.07
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 315.12
   },
   {
    "rank": 5,
-   "ticker": "AGX",
-   "name": "Argan, Inc.",
-   "price": 302.36
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 537.92
   },
   {
    "rank": 6,
-   "ticker": "NVT",
-   "name": "nVent Electric plc",
-   "price": 109.35
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 315.47
   },
   {
    "rank": 7,
-   "ticker": "HL",
-   "name": "Hecla Mining Company",
-   "price": 13.01
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1159.88
   },
   {
    "rank": 8,
-   "ticker": "RMBS",
-   "name": "Rambus Inc.",
-   "price": 78.53
+   "ticker": "HL",
+   "name": "Hecla Mining Company",
+   "price": 13.28
   }
  ]
 }
