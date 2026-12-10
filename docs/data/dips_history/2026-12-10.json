@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-10",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 298.91
+  },
+  {
+   "rank": 2,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 13.66
+  },
+  {
+   "rank": 3,
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 739.08
+  },
+  {
+   "rank": 4,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 202.2
+  },
+  {
+   "rank": 5,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 315.12
+  },
+  {
+   "rank": 6,
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 537.92
+  },
+  {
+   "rank": 7,
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 84.96
+  },
+  {
+   "rank": 8,
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 315.47
+  }
+ ]
+}
