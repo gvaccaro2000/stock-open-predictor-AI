@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-10T04:46-05:00",
+ "updated_at": "2026-12-10T05:56-05:00",
  "lists": [
+  {
+   "as_of_date": "2026-12-10",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "MKSI",
+     "name": "MKS Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "AGX",
+     "name": "Argan, Inc.",
+     "return_pct": 0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-09",
    "days": 1,

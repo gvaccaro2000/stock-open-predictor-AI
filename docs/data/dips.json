@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:46-05:00",
+ "generated_at": "2026-12-10T05:56-05:00",
  "as_of_date": "2026-12-10",
  "checked": 1475,
  "big_drops": 175,
@@ -1836,6 +1836,20 @@
    "analysis": null,
    "news": [
     {
+     "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+     "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
+     "published": "2026-12-10T10:07:25+00:00"
+    },
+    {
+     "title": "Micron Technology (NASDAQ:MU) Clears All Eight Growth and Fundamental Criteria",
+     "summary": "Micron meets all eight Navellier Little Book growth-stock rules with strong earnings, cash flow and ROE despite valuation and slowing growth risks.",
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=2fa36f45d34c177346cb7512dbb3125ab829fc6f8a6b3c8a760dff1a120392c4",
+     "published": "2026-12-10T09:30:43+00:00"
+    },
+    {
      "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
      "summary": "Global memory firms are racing to add manufacturing capacity amid soaring demand.",
      "source": "Stocktwits",
@@ -1855,20 +1869,6 @@
      "source": "Investing.com",
      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
      "published": "2026-12-10T05:05:54+00:00"
-    },
-    {
-     "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
-     "summary": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
-     "published": "2026-12-10T04:59:00+00:00"
-    },
-    {
-     "title": "Asia stocks rise as tech shares rebound; Fed\u2019s hawkish outlook in focus",
-     "summary": "Investing.com-- Asian shares rose on Thursday, led by technology stocks, as investors looked past the Federal Reserve\u2019s latest interest rate increase and assessed its hawkish policy outlook.",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html",
-     "published": "2026-12-10T04:21:27+00:00"
     }
    ],
    "history": {
@@ -3584,6 +3584,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+     "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
+     "published": "2026-12-10T10:07:25+00:00"
+    },
+    {
      "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
      "summary": "Western Digital, Keysight and Pebblebrook have been highlighted in this Screen of The Week article.",
      "source": "Zacks",
@@ -3610,13 +3617,6 @@
      "source": "Motley Fool",
      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/arm-vs-western-digital-which-stock-is-a-better-buy-for-2027/",
      "published": "2026-12-09T22:43:01+00:00"
-    },
-    {
-     "title": "Sandisk Sees Data Center at \u201cProbably 60% of the Market\u201d Within Two Years. Phones Matter Less and Less",
-     "summary": "Key TakeawaysSandisk CEO David Goeckeler said data centers are now half of the NAND market and will probably be 60% within a year or two. Data centers brought in 43.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m",
-     "published": "2026-12-09T21:20:23+00:00"
     }
    ],
    "history": {
@@ -3760,7 +3760,7 @@
      643.28,
      674.82,
      585.95,
-     651.32,
+     651.33,
      638.18,
      597.86,
      538.54,
@@ -4458,6 +4458,20 @@
    "analysis": null,
    "news": [
     {
+     "title": "Seagate (STX) Stock Gets Fair Value Trim As Analysts Cut Targets",
+     "summary": "The latest fair value estimate for Seagate Technology Holdings has shifted from US$1,022.75 to US$975.88, pointing to a more restrained view of the stock's upside. Analysts are reworking price targets as they balance enthusiasm around hard disk drive supply conditions, AI related demand and Seagate's product roadmap with concerns about valuation, potential multiple compression and future industry capacity. As you read on, you will see how to track this evolving Seagate story and what to watch...",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-gets-fair-100910582.html",
+     "published": "2026-12-10T10:09:10+00:00"
+    },
+    {
+     "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
+     "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
+     "published": "2026-12-10T10:07:25+00:00"
+    },
+    {
      "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
      "summary": "Key TakeawaysSandisk trades 68% below its June high, even after Goldman Sachs ranked it first among memory stocks this week, ahead of Micron. At 8.",
      "source": "TIKR",
@@ -4477,20 +4491,6 @@
      "source": "TIKR",
      "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2",
      "published": "2026-12-09T18:51:22+00:00"
-    },
-    {
-     "title": "Seagate Technology Stock Is Down Nearly 55% from Its Highs. Here\u2019s How You Should Play STX Now.",
-     "summary": "Seagate\u2019s shares have pulled back after a spectacular rally, but strong fundamentals continue to support its solid outlook.",
-     "source": "Barchart",
-     "url": "https://www.barchart.com/story/news/9211854/seagate-technology-stock-is-down-nearly-55-from-its-highs-heres-how-you-should-play-stx-now",
-     "published": "2026-12-09T18:35:06+00:00"
-    },
-    {
-     "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?",
-     "summary": "Key TakeawaysThe hard-drive maker fell 13% in the past week with Western Digital after an OpenAI revenue report and a Bernstein downgrade hit AI hardware. None of that news was about hard-drive demand, and the company\u2019s prices are set with customers through calendar 2027.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/seagate-sinks-13-western-digital-down-11-in-a-week-is-there-much-much-less-risk-in-hard-drives?ref=yahoofinance&tlnk=yf-261209-mj3rm279",
-     "published": "2026-12-09T17:36:12+00:00"
     }
    ],
    "history": {
@@ -6184,7 +6184,7 @@
     "fcf_yield": 11.55,
     "rev_growth": 64.4,
     "earn_growth": 100.5,
-    "fwd_eps_growth": 1.18,
+    "fwd_eps_growth": 1.05,
     "op_margin": 15.88,
     "roe": 44.44,
     "debt_to_equity": 1.23,
@@ -6328,7 +6328,7 @@
      574.84,
      586.13,
      607.07,
-     601.63,
+     601.64,
      596.25,
      601.7,
      604.22,
@@ -6361,7 +6361,7 @@
      654.48,
      668.75,
      671.6,
-     675.53,
+     675.52,
      665.12,
      645.05,
      661.26,
