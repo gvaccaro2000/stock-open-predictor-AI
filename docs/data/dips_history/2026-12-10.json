@@ -3,51 +3,51 @@
  "picks": [
   {
    "rank": 1,
-   "ticker": "STRL",
-   "name": "Sterling Infrastructure, Inc.",
-   "price": 298.91
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 709.77
   },
   {
    "rank": 2,
-   "ticker": "CDE",
-   "name": "Coeur Mining, Inc.",
-   "price": 13.66
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 296.74
   },
   {
    "rank": 3,
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "price": 739.08
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.59
   },
   {
    "rank": 4,
-   "ticker": "MKSI",
-   "name": "MKS Inc.",
-   "price": 202.2
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 109.13
   },
   {
    "rank": 5,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 315.12
+   "ticker": "HL",
+   "name": "Hecla Mining Company",
+   "price": 12.33
   },
   {
    "rank": 6,
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings plc",
-   "price": 537.92
+   "ticker": "VCYT",
+   "name": "Veracyte, Inc.",
+   "price": 29.48
   },
   {
    "rank": 7,
-   "ticker": "ECG",
-   "name": "Everus Construction Group, Inc.",
-   "price": 84.96
+   "ticker": "RMBS",
+   "name": "Rambus Inc.",
+   "price": 77.88
   },
   {
    "rank": 8,
-   "ticker": "FIX",
-   "name": "Comfort Systems USA, Inc.",
-   "price": 1159.88
+   "ticker": "RDDT",
+   "name": "Reddit, Inc.",
+   "price": 93.52
   }
  ]
 }
