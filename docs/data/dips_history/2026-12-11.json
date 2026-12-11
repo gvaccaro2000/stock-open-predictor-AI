@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-11",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 709.77
+  },
+  {
+   "rank": 2,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 296.74
+  },
+  {
+   "rank": 3,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.59
+  },
+  {
+   "rank": 4,
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "price": 30.3
+  },
+  {
+   "rank": 5,
+   "ticker": "HL",
+   "name": "Hecla Mining Company",
+   "price": 12.33
+  },
+  {
+   "rank": 6,
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 109.13
+  },
+  {
+   "rank": 7,
+   "ticker": "VCYT",
+   "name": "Veracyte, Inc.",
+   "price": 29.48
+  },
+  {
+   "rank": 8,
+   "ticker": "RMBS",
+   "name": "Rambus Inc.",
+   "price": 77.88
+  }
+ ]
+}

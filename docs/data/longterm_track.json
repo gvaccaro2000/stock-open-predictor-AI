@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-10T16:36-05:00",
+ "updated_at": "2026-12-11T05:56-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-06",
-   "days": 4,
-   "n": 12,
-   "avg_return_pct": -2.57,
+   "days": 5,
+   "n": 11,
+   "avg_return_pct": -2.0,
    "spy_return_pct": -3.38,
    "beat_spy": true,
    "winners": 4,
@@ -56,11 +56,6 @@
      "return_pct": 2.06
     },
     {
-     "ticker": "ETSY",
-     "name": "Etsy, Inc.",
-     "return_pct": -8.81
-    },
-    {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
      "return_pct": -1.02
@@ -74,9 +69,9 @@
   },
   {
    "as_of_date": "2026-11-29",
-   "days": 11,
-   "n": 12,
-   "avg_return_pct": -0.75,
+   "days": 12,
+   "n": 11,
+   "avg_return_pct": -0.15,
    "spy_return_pct": -3.41,
    "beat_spy": true,
    "winners": 5,
@@ -132,11 +127,6 @@
      "return_pct": -0.47
     },
     {
-     "ticker": "ETSY",
-     "name": "Etsy, Inc.",
-     "return_pct": -7.33
-    },
-    {
      "ticker": "NEM",
      "name": "Newmont Corporation",
      "return_pct": 0.62
@@ -145,9 +135,9 @@
   },
   {
    "as_of_date": "2026-11-22",
-   "days": 18,
-   "n": 12,
-   "avg_return_pct": 3.0,
+   "days": 19,
+   "n": 11,
+   "avg_return_pct": 3.61,
    "spy_return_pct": 1.98,
    "beat_spy": true,
    "winners": 7,
@@ -198,11 +188,6 @@
      "return_pct": 3.46
     },
     {
-     "ticker": "ETSY",
-     "name": "Etsy, Inc.",
-     "return_pct": -3.74
-    },
-    {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
      "return_pct": 7.56
@@ -216,7 +201,7 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 24,
+   "days": 25,
    "n": 12,
    "avg_return_pct": -3.0,
    "spy_return_pct": -4.93,
@@ -287,7 +272,7 @@
   },
   {
    "as_of_date": "2026-11-15",
-   "days": 25,
+   "days": 26,
    "n": 12,
    "avg_return_pct": -3.83,
    "spy_return_pct": -6.74,
@@ -358,7 +343,7 @@
   },
   {
    "as_of_date": "2026-11-13",
-   "days": 27,
+   "days": 28,
    "n": 12,
    "avg_return_pct": -4.4,
    "spy_return_pct": -6.74,
