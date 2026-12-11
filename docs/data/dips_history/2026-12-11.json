@@ -9,21 +9,21 @@
   },
   {
    "rank": 2,
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "price": 30.3
+  },
+  {
+   "rank": 3,
    "ticker": "WDC",
    "name": "Western Digital Corporation",
    "price": 296.74
   },
   {
-   "rank": 3,
+   "rank": 4,
    "ticker": "CDE",
    "name": "Coeur Mining, Inc.",
    "price": 12.59
-  },
-  {
-   "rank": 4,
-   "ticker": "VIAV",
-   "name": "Viavi Solutions Inc.",
-   "price": 30.3
   },
   {
    "rank": 5,
@@ -39,15 +39,15 @@
   },
   {
    "rank": 7,
-   "ticker": "VCYT",
-   "name": "Veracyte, Inc.",
-   "price": 29.48
+   "ticker": "RDDT",
+   "name": "Reddit, Inc.",
+   "price": 93.52
   },
   {
    "rank": 8,
-   "ticker": "RMBS",
-   "name": "Rambus Inc.",
-   "price": 77.88
+   "ticker": "CORT",
+   "name": "Corcept Therapeutics Incorporated",
+   "price": 69.05
   }
  ]
 }
