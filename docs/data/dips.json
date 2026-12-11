@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:56-05:00",
+ "generated_at": "2026-12-11T06:51-05:00",
  "as_of_date": "2026-12-11",
  "checked": 1474,
  "big_drops": 107,
@@ -88,6 +88,27 @@
    "analysis": null,
    "news": [
     {
+     "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
+     "summary": "The most-talked-about stocks in the Reddit subforum Wallstreetbets were mixed hours before Friday's",
+     "source": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
+     "published": "2026-12-11T11:31:20+00:00"
+    },
+    {
+     "title": "Prediction: Micron Technology Will Announce a Stock Split on Dec. 17",
+     "summary": "A stock split could give Micron's shares a boost next week, especially considering that the company's earnings and outlook could exceed expectations.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/11/prediction-micron-technology-will-announce-a-stock-split-on-dec-17/",
+     "published": "2026-12-11T11:15:03+00:00"
+    },
+    {
+     "title": "Micron Just Achieved a Major Breakthrough Outside The Data Center",
+     "summary": "Micron Takes The Lead In Car Memory As Rivals Chase High Bandwidth Gains",
+     "source": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/micron-just-achieved-major-breakthrough-110834450.html",
+     "published": "2026-12-11T11:08:34+00:00"
+    },
+    {
      "title": "These 3 Memory Stocks Could Deliver Big in 2027",
      "summary": "UBS Reworks Memory Chip Forecasts. Here Are Its 3 Top Stock Picks",
      "source": "GuruFocus.com",
@@ -95,32 +116,11 @@
      "published": "2026-12-11T10:52:43+00:00"
     },
     {
-     "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-     "summary": "Key TakeawaysLam Research fell 16% in a week, along with Applied Materials and TSMC, after an OpenAI report, a Micron downgrade and a Fed hike. TSMC\u2019s CEO wants more tools, but Micron, Lam\u2019s largest customer, is shifting spending to buildings.",
+     "title": "Micron Is \u201cActually Cheap When It\u2019s at 15 Times Earnings\u201d, per Steve Weiss. Its Low P/E Is the Trap",
+     "summary": "Key TakeawaysMicron traded at 4. 1x forward earnings at the Dec.",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm",
-     "published": "2026-12-11T10:05:20+00:00"
-    },
-    {
-     "title": "Is Micron Stock a Buy After Its 11% Jump?",
-     "summary": "The memory chipmaker's last three earnings reports all ended the same way for its stock.",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/11/is-micron-stock-a-buy-after-its-11-jump/",
-     "published": "2026-12-11T07:09:02+00:00"
-    },
-    {
-     "title": "Micron Is Up 149% in 2026. Its CEO Sees 2027 and 2028 \u201cTighter Than \u201926.\u201d Take Profits, or Buy More?",
-     "summary": "Key TakeawaysMicron is up 149% in 2026, and its fiscal fourth-quarter revenue nearly quintupled to $54. 23 billion.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/micron-is-up-149-in-2026-its-ceo-sees-2027-and-2028-tighter-than-26-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261211-55535247",
-     "published": "2026-12-11T05:15:25+00:00"
-    },
-    {
-     "title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
-     "summary": "High-bandwidth, power-efficient memory unlocks the real-time intelligence needed for physical AI from autonomous vehicles to humanoid robotsBOISE, Idaho, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced that it is the first to ship qualified samples of automotive-grade LPDDR6 memory, helping accelerate the development of the next generation of intelligent, software-defined vehicles while setting a foundation for the broader class of physical AI systems, incl",
-     "source": "GlobeNewswire",
-     "url": "https://finance.yahoo.com/technology/ai/articles/micron-first-ship-automotive-grade-020000100.html",
-     "published": "2026-12-11T02:00:00+00:00"
+     "url": "https://www.tikr.com/blog/micron-is-actually-cheap-when-its-at-15-times-earnings-per-steve-weiss-its-low-p-e-is-the-trap?ref=yahoofinance&tlnk=yf-261211-pvc8rfw9",
+     "published": "2026-12-11T10:50:25+00:00"
     }
    ],
    "history": {
@@ -1137,7 +1137,7 @@
      643.28,
      674.82,
      585.95,
-     651.32,
+     651.33,
      638.18,
      597.86,
      538.54,

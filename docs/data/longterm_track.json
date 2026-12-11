@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-11T05:56-05:00",
+ "updated_at": "2026-12-11T06:51-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-06",
    "days": 5,
-   "n": 11,
-   "avg_return_pct": -2.0,
+   "n": 12,
+   "avg_return_pct": -2.57,
    "spy_return_pct": -3.38,
    "beat_spy": true,
    "winners": 4,
@@ -56,6 +56,11 @@
      "return_pct": 2.06
     },
     {
+     "ticker": "ETSY",
+     "name": "Etsy, Inc.",
+     "return_pct": -8.81
+    },
+    {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
      "return_pct": -1.02
@@ -70,8 +75,8 @@
   {
    "as_of_date": "2026-11-29",
    "days": 12,
-   "n": 11,
-   "avg_return_pct": -0.15,
+   "n": 12,
+   "avg_return_pct": -0.75,
    "spy_return_pct": -3.41,
    "beat_spy": true,
    "winners": 5,
@@ -127,6 +132,11 @@
      "return_pct": -0.47
     },
     {
+     "ticker": "ETSY",
+     "name": "Etsy, Inc.",
+     "return_pct": -7.33
+    },
+    {
      "ticker": "NEM",
      "name": "Newmont Corporation",
      "return_pct": 0.62
@@ -136,8 +146,8 @@
   {
    "as_of_date": "2026-11-22",
    "days": 19,
-   "n": 11,
-   "avg_return_pct": 3.61,
+   "n": 12,
+   "avg_return_pct": 3.0,
    "spy_return_pct": 1.98,
    "beat_spy": true,
    "winners": 7,
@@ -186,6 +196,11 @@
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
      "return_pct": 3.46
+    },
+    {
+     "ticker": "ETSY",
+     "name": "Etsy, Inc.",
+     "return_pct": -3.74
     },
     {
      "ticker": "JAZZ",
