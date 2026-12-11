@@ -3,51 +3,51 @@
  "picks": [
   {
    "rank": 1,
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "price": 709.77
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 286.42
   },
   {
    "rank": 2,
-   "ticker": "VIAV",
-   "name": "Viavi Solutions Inc.",
-   "price": 30.3
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 756.75
   },
   {
    "rank": 3,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 296.74
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 198.93
   },
   {
    "rank": 4,
-   "ticker": "CDE",
-   "name": "Coeur Mining, Inc.",
-   "price": 12.59
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 303.89
   },
   {
    "rank": 5,
-   "ticker": "HL",
-   "name": "Hecla Mining Company",
-   "price": 12.33
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.67
   },
   {
    "rank": 6,
-   "ticker": "NVT",
-   "name": "nVent Electric plc",
-   "price": 109.13
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "price": 31.38
   },
   {
    "rank": 7,
-   "ticker": "RDDT",
-   "name": "Reddit, Inc.",
-   "price": 93.52
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 306.24
   },
   {
    "rank": 8,
-   "ticker": "CORT",
-   "name": "Corcept Therapeutics Incorporated",
-   "price": 69.05
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 110.49
   }
  ]
 }
