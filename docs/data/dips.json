@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T16:36-05:00",
- "as_of_date": "2026-12-11",
- "checked": 1474,
+ "generated_at": "2026-12-12T06:14-05:00",
+ "as_of_date": "2026-12-12",
+ "checked": 1473,
  "big_drops": 137,
- "passed_checks": 47,
+ "passed_checks": 46,
  "excluded_lasting_damage": [],
  "criteria": {
   "min_drawdown_pct": -30.0,
@@ -29,9 +29,9 @@
    "composite": 84.0,
    "scores": {
     "value": 86.0,
-    "quality": 84.0,
+    "quality": 83.0,
     "outlook": 83.0,
-    "stabilising": 71.0,
+    "stabilising": 70.0,
     "dip": 98.0
    },
    "dip": {
@@ -905,8 +905,8 @@
     "value": 87.0,
     "quality": 98.0,
     "outlook": 86.0,
-    "stabilising": 53.0,
-    "dip": 9.0
+    "stabilising": 52.0,
+    "dip": 7.0
    },
    "dip": {
     "drawdown_pct": -37.6,
@@ -962,39 +962,39 @@
    "analysis": null,
    "news": [
     {
-     "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein\u2019s Memory Peak Call Looks Early",
-     "summary": "Key TakeawaysSamsung reportedly raised its fourth-quarter DRAM contract prices about 20%, a day after Bernstein downgraded Micron and said DRAM prices will peak in about 12 months. Big customers pay contract prices, and Samsung is raising them as fast as it did last quarter, which makes Bernstein\u2019s downgrade look early.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f",
-     "published": "2026-12-11T20:21:21+00:00"
-    },
-    {
-     "title": "Where Will Micron Stock Be in 3 Years?",
-     "summary": "What comes next for this computer memory giant?",
+     "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+     "summary": "The memory-cycle fear is real, but Micron's contracts, slow new supply, and cash pile make a repeat of 2023 less likely.",
      "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/11/where-will-micron-stock-be-in-3-years/",
-     "published": "2026-12-11T20:02:01+00:00"
+     "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
+     "published": "2026-12-12T06:20:02+00:00"
     },
     {
-     "title": "Custom HBM Brings \u201cHigher Value, Higher Margins\u201d, Says Micron\u2019s CEO. Bernstein\u2019s Downgrade Judges Today\u2019s Mix",
-     "summary": "Key TakeawaysBernstein downgraded Micron and cut its price target to $760 from $1,300, saying Micron leans more on conventional DRAM than Samsung and SK hynix do. Micron CEO Sanjay Mehrotra says custom HBM, with customers\u2019 logic in a base die TSMC will make, brings higher value and higher margins.",
+     "title": "Bad News: Memory Prices Are \u201cUp About 350% in a Year,\u201d per CNBC. Apple\u2019s CFO Pins Most of Its Margin Pressure on It",
+     "summary": "Key TakeawaysApple guided December-quarter gross margin to 45% to 46%, down from 47. 9% in September, mainly on higher memory costs.",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p",
-     "published": "2026-12-11T19:20:27+00:00"
+     "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+     "published": "2026-12-12T04:19:33+00:00"
     },
     {
-     "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-     "summary": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
-     "source": "Investor's Business Daily",
-     "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
-     "published": "2026-12-11T19:18:54+00:00"
+     "title": "Investing.com\u2019s stocks to watch in the week ahead: December 14\u201318, 2026",
+     "summary": "Investing.com -- Earnings will compete with Washington and cybersecurity fears for investors\u2019 attention next week, as Wall Street searches for reasons to trust the AI trade again. The most consequential names combine scheduled catalysts with questions that reach beyond a single company. Here are seven, ranked by their importance to the coming week.",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html",
+     "published": "2026-12-12T03:34:15+00:00"
     },
     {
-     "title": "Why Micron Stock Is Up 6.7% And What's Next",
-     "summary": "Micron Technology has already shipped qualified samples of automotive-grade LPDDR6, a 1-gamma node low-power DDR memory aimed at AI-heavy vehicles and physical AI systems such as general-purpose robotics and humanoids, with bandwidth that the company says surpasses 2 TB/s and is about 80% higher than comparable LPDDR5X configurations. The LPDDR6 launch opens a path for Micron\u2019s Automotive and Embedded business to supply central vehicle computers, robotaxis, and next generation humanoids that...",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-6-7-191145220.html",
-     "published": "2026-12-11T19:11:45+00:00"
+     "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+     "summary": "The S&P 500 is 7,110.46 (+0.9% today, -2.6% week) and the Nasdaq Composite is 23,655.25 (+1.4% today, -2.2% week), helped by a chip rally.",
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651",
+     "published": "2026-12-12T02:00:00+00:00"
+    },
+    {
+     "title": "Review & Preview: Baby Bounce",
+     "summary": "Tech stocks rebounded on Friday, but the major indexes are still off to their worst December start since 2018.",
+     "source": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stocks-today-review-preview-f3a87f46?siteid=yhoof2&yptr=yahoo",
+     "published": "2026-12-12T00:55:00+00:00"
     }
    ],
    "history": {
@@ -1774,13 +1774,13 @@
    "industry": "Scientific & Technical Instruments",
    "price": 198.93,
    "market_cap_bn": 13.5,
-   "composite": 71.0,
+   "composite": 70.0,
    "scores": {
     "value": 82.0,
-    "quality": 64.0,
+    "quality": 63.0,
     "outlook": 77.0,
     "stabilising": 57.0,
-    "dip": 64.0
+    "dip": 63.0
    },
    "dip": {
     "drawdown_pct": -55.2,
@@ -2652,7 +2652,7 @@
    "scores": {
     "value": 65.0,
     "quality": 91.0,
-    "outlook": 68.0,
+    "outlook": 66.0,
     "stabilising": 50.0,
     "dip": 74.0
    },
@@ -2688,7 +2688,7 @@
     "fcf_yield": 2.4,
     "rev_growth": 55.5,
     "earn_growth": 50.9,
-    "fwd_eps_growth": 40.46,
+    "fwd_eps_growth": 36.32,
     "op_margin": 40.88,
     "roe": 129.6,
     "debt_to_equity": 9.86,
@@ -3522,10 +3522,10 @@
    "industry": "Gold",
    "price": 12.67,
    "market_cap_bn": 12.9,
-   "composite": 70.0,
+   "composite": 69.0,
    "scores": {
     "value": 89.0,
-    "quality": 77.0,
+    "quality": 76.0,
     "outlook": 61.0,
     "stabilising": 29.0,
     "dip": 83.0
@@ -4399,9 +4399,9 @@
    "composite": 67.0,
    "scores": {
     "value": 55.0,
-    "quality": 45.0,
+    "quality": 46.0,
     "outlook": 88.0,
-    "stabilising": 79.0,
+    "stabilising": 78.0,
     "dip": 70.0
    },
    "dip": {
@@ -5272,10 +5272,10 @@
    "market_cap_bn": 4.2,
    "composite": 62.0,
    "scores": {
-    "value": 65.0,
+    "value": 64.0,
     "quality": 77.0,
-    "outlook": 37.0,
-    "stabilising": 55.0,
+    "outlook": 36.0,
+    "stabilising": 54.0,
     "dip": 87.0
    },
    "dip": {
@@ -5452,7 +5452,7 @@
      574.84,
      586.13,
      607.07,
-     601.63,
+     601.64,
      596.25,
      601.7,
      604.22,
@@ -5485,7 +5485,7 @@
      654.48,
      668.75,
      671.6,
-     675.53,
+     675.52,
      665.12,
      645.05,
      661.26,
@@ -6144,13 +6144,13 @@
    "industry": "Electrical Equipment & Parts",
    "price": 110.49,
    "market_cap_bn": 17.9,
-   "composite": 60.0,
+   "composite": 59.0,
    "scores": {
-    "value": 50.0,
-    "quality": 64.0,
-    "outlook": 76.0,
-    "stabilising": 62.0,
-    "dip": 40.0
+    "value": 51.0,
+    "quality": 63.0,
+    "outlook": 75.0,
+    "stabilising": 61.0,
+    "dip": 39.0
    },
    "dip": {
     "drawdown_pct": -39.9,
