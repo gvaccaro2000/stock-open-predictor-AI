@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-12T06:14-05:00",
+ "updated_at": "2026-12-12T07:02-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-06",
    "days": 6,
-   "n": 12,
-   "avg_return_pct": -4.43,
+   "n": 11,
+   "avg_return_pct": -4.04,
    "spy_return_pct": -3.13,
    "beat_spy": false,
    "winners": 1,
@@ -64,11 +64,6 @@
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
      "return_pct": -3.47
-    },
-    {
-     "ticker": "INSW",
-     "name": "International Seaways, Inc.",
-     "return_pct": -8.7
     }
    ]
   },
@@ -146,11 +141,11 @@
   {
    "as_of_date": "2026-11-22",
    "days": 20,
-   "n": 11,
-   "avg_return_pct": 2.13,
+   "n": 12,
+   "avg_return_pct": 2.4,
    "spy_return_pct": 2.24,
-   "beat_spy": false,
-   "winners": 7,
+   "beat_spy": true,
+   "winners": 8,
    "picks": [
     {
      "ticker": "HALO",
@@ -193,6 +188,11 @@
      "return_pct": 5.67
     },
     {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": 5.37
+    },
+    {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
      "return_pct": -0.65
@@ -212,8 +212,8 @@
   {
    "as_of_date": "2026-11-16",
    "days": 26,
-   "n": 11,
-   "avg_return_pct": -3.61,
+   "n": 12,
+   "avg_return_pct": -3.41,
    "spy_return_pct": -4.68,
    "beat_spy": true,
    "winners": 4,
@@ -259,6 +259,11 @@
      "return_pct": 0.27
     },
     {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": -1.26
+    },
+    {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
      "return_pct": 1.69
@@ -278,8 +283,8 @@
   {
    "as_of_date": "2026-11-15",
    "days": 27,
-   "n": 11,
-   "avg_return_pct": -5.15,
+   "n": 12,
+   "avg_return_pct": -4.82,
    "spy_return_pct": -6.51,
    "beat_spy": true,
    "winners": 3,
@@ -315,6 +320,11 @@
      "return_pct": 3.28
     },
     {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": -1.26
+    },
+    {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
      "return_pct": -15.95
@@ -344,8 +354,8 @@
   {
    "as_of_date": "2026-11-13",
    "days": 29,
-   "n": 11,
-   "avg_return_pct": -5.63,
+   "n": 12,
+   "avg_return_pct": -5.38,
    "spy_return_pct": -6.51,
    "beat_spy": true,
    "winners": 2,
@@ -379,6 +389,11 @@
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
      "return_pct": -16.23
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": -2.63
     },
     {
      "ticker": "IESC",

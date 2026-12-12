@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:14-05:00",
+ "generated_at": "2026-12-12T07:02-05:00",
  "as_of_date": "2026-12-12",
  "checked": 1473,
  "big_drops": 137,
@@ -962,6 +962,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+     "summary": "Key TakeawaysCiti cut its Lam Research price target to $335 from $435 on Dec. 10 and kept its Buy rating.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f",
+     "published": "2026-12-12T11:14:04+00:00"
+    },
+    {
      "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
      "summary": "The memory-cycle fear is real, but Micron's contracts, slow new supply, and cash pile make a repeat of 2023 less likely.",
      "source": "Motley Fool",
@@ -988,13 +995,6 @@
      "source": "SeekingAlpha",
      "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651",
      "published": "2026-12-12T02:00:00+00:00"
-    },
-    {
-     "title": "Review & Preview: Baby Bounce",
-     "summary": "Tech stocks rebounded on Friday, but the major indexes are still off to their worst December start since 2018.",
-     "source": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stocks-today-review-preview-f3a87f46?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-12T00:55:00+00:00"
     }
    ],
    "history": {
@@ -2688,7 +2688,7 @@
     "fcf_yield": 2.4,
     "rev_growth": 55.5,
     "earn_growth": 50.9,
-    "fwd_eps_growth": 36.32,
+    "fwd_eps_growth": 39.62,
     "op_margin": 40.88,
     "roe": 129.6,
     "debt_to_equity": 9.86,
@@ -2884,7 +2884,7 @@
      643.28,
      674.82,
      585.95,
-     651.32,
+     651.33,
      638.18,
      597.86,
      538.54,
@@ -5452,7 +5452,7 @@
      574.84,
      586.13,
      607.07,
-     601.64,
+     601.63,
      596.25,
      601.7,
      604.22,
@@ -5485,7 +5485,7 @@
      654.48,
      668.75,
      671.6,
-     675.52,
+     675.53,
      665.12,
      645.05,
      661.26,

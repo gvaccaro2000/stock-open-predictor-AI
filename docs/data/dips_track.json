@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-12T06:14-05:00",
+ "updated_at": "2026-12-12T07:02-05:00",
  "lists": [
+  {
+   "as_of_date": "2026-12-12",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "MKSI",
+     "name": "MKS Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "VIAV",
+     "name": "Viavi Solutions Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "AGX",
+     "name": "Argan, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "NVT",
+     "name": "nVent Electric plc",
+     "return_pct": -0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-11",
    "days": 1,
