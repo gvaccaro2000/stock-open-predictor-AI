@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T07:02-05:00",
+ "generated_at": "2026-12-12T10:40-05:00",
  "as_of_date": "2026-12-12",
  "checked": 1473,
  "big_drops": 137,
- "passed_checks": 46,
+ "passed_checks": 45,
  "excluded_lasting_damage": [],
  "criteria": {
   "min_drawdown_pct": -30.0,
@@ -31,7 +31,7 @@
     "value": 86.0,
     "quality": 83.0,
     "outlook": 83.0,
-    "stabilising": 70.0,
+    "stabilising": 71.0,
     "dip": 98.0
    },
    "dip": {
@@ -904,8 +904,8 @@
    "scores": {
     "value": 87.0,
     "quality": 98.0,
-    "outlook": 86.0,
-    "stabilising": 52.0,
+    "outlook": 87.0,
+    "stabilising": 53.0,
     "dip": 7.0
    },
    "dip": {
@@ -962,39 +962,39 @@
    "analysis": null,
    "news": [
     {
+     "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+     "summary": "Many of the semiconductor stocks driving the artificial intelligence boom are crashing.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/12/should-you-buy-ishares-semiconductor-etf-after-38-crash-answer-surprise-you/",
+     "published": "2026-12-12T13:55:02+00:00"
+    },
+    {
+     "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+     "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+     "source": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+     "published": "2026-12-12T13:44:20+00:00"
+    },
+    {
+     "title": "\u201cYou Have to Be Thinking Two Years Out\u201d on Memory, Says Amazon\u2019s Devices Chief. Micron\u2019s Pricing Power Lasts",
+     "summary": "Key TakeawaysAmazon (AMZN:NASDAQ)\u2018s devices chief, Panos Panay, said device makers \u201chave to be thinking two years out right now, minimum\u201d on memory. That points to a long run of pricing power for Micron (MU:NASDAQ) and SanDisk (SNDK:NASDAQ), and a longer squeeze for buyers like HP (HPQ:NYSE) and Apple (AAPL:NASDAQ).",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/amazon-panos-panay-memory-shortage-micron-pricing-power?ref=yahoofinance&tlnk=yf-261212-hxg6g7rc",
+     "published": "2026-12-12T12:51:21+00:00"
+    },
+    {
+     "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn\u2019t Micron or Nvidia)",
+     "summary": "Jabil's growth trajectory is improving amid strong demand for its contract manufacturing services, which hyperscalers are using to build AI data centers.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/12/my-top-artificial-intelligence-ai-stock-to-buy-in-december-is-this-incredibly-cheap-infrastructure-provider-hint-it-isn-t-micron-or-nvidia/",
+     "published": "2026-12-12T11:56:02+00:00"
+    },
+    {
      "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
      "summary": "Key TakeawaysCiti cut its Lam Research price target to $335 from $435 on Dec. 10 and kept its Buy rating.",
      "source": "TIKR",
      "url": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f",
      "published": "2026-12-12T11:14:04+00:00"
-    },
-    {
-     "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
-     "summary": "The memory-cycle fear is real, but Micron's contracts, slow new supply, and cash pile make a repeat of 2023 less likely.",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
-     "published": "2026-12-12T06:20:02+00:00"
-    },
-    {
-     "title": "Bad News: Memory Prices Are \u201cUp About 350% in a Year,\u201d per CNBC. Apple\u2019s CFO Pins Most of Its Margin Pressure on It",
-     "summary": "Key TakeawaysApple guided December-quarter gross margin to 45% to 46%, down from 47. 9% in September, mainly on higher memory costs.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
-     "published": "2026-12-12T04:19:33+00:00"
-    },
-    {
-     "title": "Investing.com\u2019s stocks to watch in the week ahead: December 14\u201318, 2026",
-     "summary": "Investing.com -- Earnings will compete with Washington and cybersecurity fears for investors\u2019 attention next week, as Wall Street searches for reasons to trust the AI trade again. The most consequential names combine scheduled catalysts with questions that reach beyond a single company. Here are seven, ranked by their importance to the coming week.",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html",
-     "published": "2026-12-12T03:34:15+00:00"
-    },
-    {
-     "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
-     "summary": "The S&P 500 is 7,110.46 (+0.9% today, -2.6% week) and the Nasdaq Composite is 23,655.25 (+1.4% today, -2.2% week), helped by a chip rally.",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651",
-     "published": "2026-12-12T02:00:00+00:00"
     }
    ],
    "history": {
@@ -1777,10 +1777,10 @@
    "composite": 70.0,
    "scores": {
     "value": 82.0,
-    "quality": 63.0,
-    "outlook": 77.0,
-    "stabilising": 57.0,
-    "dip": 63.0
+    "quality": 62.0,
+    "outlook": 76.0,
+    "stabilising": 58.0,
+    "dip": 64.0
    },
    "dip": {
     "drawdown_pct": -55.2,
@@ -2653,8 +2653,8 @@
     "value": 65.0,
     "quality": 91.0,
     "outlook": 66.0,
-    "stabilising": 50.0,
-    "dip": 74.0
+    "stabilising": 51.0,
+    "dip": 76.0
    },
    "dip": {
     "drawdown_pct": -59.2,
@@ -2710,6 +2710,20 @@
    "analysis": null,
    "news": [
     {
+     "title": "\u201cWe Don\u2019t See Any Buildup of Inventory,\u201d Says Western Digital\u2019s CEO. The Classic Peak Signal Isn\u2019t Showing Up",
+     "summary": "Key TakeawaysWestern Digital CEO Irving Tan said on Dec. 8 that \u201cwe don\u2019t see any buildup of inventory\u201d at customers, a day after a Bernstein memory call sent Western Digital, Seagate and Sandisk lower.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/we-dont-see-any-buildup-of-inventory-says-western-digitals-ceo-the-classic-peak-signal-isnt-showing-up?ref=yahoofinance&tlnk=yf-261212-hgrg5428",
+     "published": "2026-12-12T15:28:48+00:00"
+    },
+    {
+     "title": "Barclays\u2019 $1,250 Target Says Seagate\u2019s Selloff Went Too Far",
+     "summary": "Key TakeawaysBarclays kept its Overweight rating and $1,250 target on Seagate on Dec. 10.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/barclays-1250-target-says-seagates-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261212-fx8gpxm6",
+     "published": "2026-12-12T13:59:40+00:00"
+    },
+    {
      "title": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100?",
      "summary": "While Micron and Western Digital kept climbing, SanDisk lost a fifth of its value on a single forecast. One business difference explains the split, and it shapes what the bulls need to see before $100 comes back into view.",
      "source": "24/7 Wall St.",
@@ -2729,20 +2743,6 @@
      "source": "Simply Wall St.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-watch-181902443.html",
      "published": "2026-12-11T18:19:02+00:00"
-    },
-    {
-     "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here\u2019s How Much His Gain Has Grown",
-     "summary": "A Qualcomm executive says memory prices could choke demand, yet Micron buyers keep piling in. Behind the rally sit a buyback unlock, locked-in 2027 shipments, and a concentration risk that could test any retiree's nerve.",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/11/a-65-year-old-who-bought-1000-micron-shares-at-264-just-watched-it-shrug-off-a-qualcomm-warning-and-climb-7-heres-how-much-his-gain-has-grown/",
-     "published": "2026-12-11T17:02:16+00:00"
-    },
-    {
-     "title": "NAND Pricing Is \u201cKind of Irrelevant\u201d to Seagate\u2019s Data Center Pricing, Says Its CFO. Sandisk\u2019s Slump Won\u2019t Spread",
-     "summary": "Key TakeawaysTrendForce expects NAND flash contract prices to fall 20% to 25% by the fourth quarter of 2027, and hard-drive makers Seagate and Western Digital have sold off with flash maker Sandisk. Seagate\u2019s CFO says data-center customers buy hard drives and flash for different jobs, so flash prices don\u2019t drive Seagate\u2019s pricing.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/nand-pricing-is-kind-of-irrelevant-to-seagates-data-center-pricing-says-its-cfo-sandisks-slump-wont-spread?ref=yahoofinance&tlnk=yf-261211-qcf6qf74",
-     "published": "2026-12-11T15:52:11+00:00"
     }
    ],
    "history": {
@@ -2884,7 +2884,7 @@
      643.28,
      674.82,
      585.95,
-     651.33,
+     651.32,
      638.18,
      597.86,
      538.54,
@@ -3526,9 +3526,9 @@
    "scores": {
     "value": 89.0,
     "quality": 76.0,
-    "outlook": 61.0,
-    "stabilising": 29.0,
-    "dip": 83.0
+    "outlook": 59.0,
+    "stabilising": 30.0,
+    "dip": 84.0
    },
    "dip": {
     "drawdown_pct": -53.2,
@@ -3557,12 +3557,12 @@
     "rsi14": 68.0
    },
    "metrics": {
-    "forward_pe": 7.2,
+    "forward_pe": 7.58,
     "ev_ebitda": 6.89,
     "fcf_yield": 6.46,
     "rev_growth": 77.4,
     "earn_growth": -73.9,
-    "fwd_eps_growth": 104.51,
+    "fwd_eps_growth": 94.48,
     "op_margin": 30.18,
     "roe": 10.26,
     "debt_to_equity": 6.81,
@@ -4401,8 +4401,8 @@
     "value": 55.0,
     "quality": 46.0,
     "outlook": 88.0,
-    "stabilising": 78.0,
-    "dip": 70.0
+    "stabilising": 80.0,
+    "dip": 71.0
    },
    "dip": {
     "drawdown_pct": -43.3,
@@ -4458,6 +4458,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
+     "summary": "AI hardware exports to China are suddenly under a harsh spotlight, and the Nvidia-Megaspeed scandal has turned a technical compliance issue into a front-page story. That kind of shock can reroute capital flows quickly, creating fresh openings for some companies and new headaches for others. This piece walks through three stocks exposed to this news and explains why each might deserve a closer look on your watchlist right now. The stocks below are only a starter set, and the full screen...",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
+     "published": "2026-12-12T13:09:07+00:00"
+    },
+    {
      "title": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins",
      "summary": "CIEN's Q4 earnings miss as an inventory charge pressures margins, despite 33% revenue growth, robust AI networking demand and a raised fiscal 2027 outlook.",
      "source": "Zacks",
@@ -4484,13 +4491,6 @@
      "source": "Zacks",
      "url": "https://finance.yahoo.com/markets/stocks/articles/why-viavi-solutions-viav-25-153015296.html",
      "published": "2026-12-04T15:30:15+00:00"
-    },
-    {
-     "title": "Can VIAVI Advance Open RAN Automation Through Samsung's Integration?",
-     "summary": "VIAV completes interoperability testing of its Site Spacing rApp with Samsung's CognitiV VISTA platform, advancing Open RAN automation.",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/technology/articles/viavi-advance-open-ran-automation-152800279.html",
-     "published": "2026-12-04T15:28:00+00:00"
     }
    ],
    "history": {
@@ -5273,10 +5273,10 @@
    "composite": 62.0,
    "scores": {
     "value": 64.0,
-    "quality": 77.0,
+    "quality": 76.0,
     "outlook": 36.0,
     "stabilising": 54.0,
-    "dip": 87.0
+    "dip": 89.0
    },
    "dip": {
     "drawdown_pct": -61.5,
@@ -6146,11 +6146,11 @@
    "market_cap_bn": 17.9,
    "composite": 59.0,
    "scores": {
-    "value": 51.0,
+    "value": 50.0,
     "quality": 63.0,
     "outlook": 75.0,
-    "stabilising": 61.0,
-    "dip": 39.0
+    "stabilising": 62.0,
+    "dip": 40.0
    },
    "dip": {
     "drawdown_pct": -39.9,
@@ -6184,7 +6184,7 @@
     "fcf_yield": 2.82,
     "rev_growth": 43.7,
     "earn_growth": 65.4,
-    "fwd_eps_growth": 71.11,
+    "fwd_eps_growth": 63.93,
     "op_margin": 17.71,
     "roe": 17.42,
     "debt_to_equity": 57.04,

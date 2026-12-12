@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-12T07:02-05:00",
+ "updated_at": "2026-12-12T10:40-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-06",
    "days": 6,
-   "n": 11,
-   "avg_return_pct": -4.04,
+   "n": 12,
+   "avg_return_pct": -4.43,
    "spy_return_pct": -3.13,
    "beat_spy": false,
    "winners": 1,
@@ -64,6 +64,11 @@
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
      "return_pct": -3.47
+    },
+    {
+     "ticker": "INSW",
+     "name": "International Seaways, Inc.",
+     "return_pct": -8.7
     }
    ]
   },
