@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-14T16:36-05:00",
+ "updated_at": "2026-12-15T10:29-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-13",
-   "days": 1,
+   "days": 2,
    "n": 12,
    "avg_return_pct": -1.01,
    "spy_return_pct": -1.11,
@@ -74,7 +74,7 @@
   },
   {
    "as_of_date": "2026-12-06",
-   "days": 8,
+   "days": 9,
    "n": 12,
    "avg_return_pct": -5.04,
    "spy_return_pct": -4.21,
@@ -145,7 +145,7 @@
   },
   {
    "as_of_date": "2026-11-29",
-   "days": 15,
+   "days": 16,
    "n": 12,
    "avg_return_pct": -2.14,
    "spy_return_pct": -4.24,
@@ -216,7 +216,7 @@
   },
   {
    "as_of_date": "2026-11-22",
-   "days": 22,
+   "days": 23,
    "n": 12,
    "avg_return_pct": 1.58,
    "spy_return_pct": 1.1,
@@ -287,7 +287,7 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 28,
+   "days": 29,
    "n": 12,
    "avg_return_pct": -4.24,
    "spy_return_pct": -5.75,
@@ -358,7 +358,7 @@
   },
   {
    "as_of_date": "2026-11-15",
-   "days": 29,
+   "days": 30,
    "n": 12,
    "avg_return_pct": -5.38,
    "spy_return_pct": -7.55,
@@ -429,7 +429,7 @@
   },
   {
    "as_of_date": "2026-11-13",
-   "days": 31,
+   "days": 32,
    "n": 12,
    "avg_return_pct": -5.93,
    "spy_return_pct": -7.55,

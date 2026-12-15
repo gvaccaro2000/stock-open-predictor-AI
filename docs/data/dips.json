@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T16:36-05:00",
- "as_of_date": "2026-12-14",
+ "generated_at": "2026-12-15T10:29-05:00",
+ "as_of_date": "2026-12-15",
  "checked": 1476,
  "big_drops": 117,
- "passed_checks": 49,
+ "passed_checks": 51,
  "excluded_lasting_damage": [],
  "criteria": {
   "min_drawdown_pct": -30.0,
@@ -25,12 +25,12 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "price": 287.0,
-   "market_cap_bn": 8.8,
+   "market_cap_bn": 9.0,
    "composite": 83.0,
    "scores": {
     "value": 83.0,
-    "quality": 85.0,
-    "outlook": 84.0,
+    "quality": 84.0,
+    "outlook": 83.0,
     "stabilising": 68.0,
     "dip": 96.0
    },
@@ -61,9 +61,9 @@
     "rsi14": 52.0
    },
    "metrics": {
-    "forward_pe": 10.29,
-    "ev_ebitda": 9.69,
-    "fcf_yield": 4.03,
+    "forward_pe": 10.52,
+    "ev_ebitda": 9.71,
+    "fcf_yield": 3.94,
     "rev_growth": 127.0,
     "earn_growth": 133.0,
     "fwd_eps_growth": 56.49,
@@ -83,10 +83,24 @@
     "rating": 1.11,
     "consensus": "strong_buy",
     "target_mean": 665.62,
-    "upside_pct": 131.9
+    "upside_pct": 126.7
    },
    "analysis": null,
    "news": [
+    {
+     "title": "Sterling Infrastructure Is Down 69% From Its June High While Its Earnings Doubled. Time to Load Up?",
+     "summary": "Key TakeawaysSterling Infrastructure stock is down 69% from its June high, falling with Vertiv, Comfort Systems and the rest of the AI data-center trade. The business kept beating: third-quarter revenue rose 127%, and 2026 adjusted EPS guidance of $21.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/sterling-infrastructure-is-down-72-from-its-june-high-while-its-earnings-doubled-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-2h37fcf2",
+     "published": "2026-12-15T13:21:32+00:00"
+    },
+    {
+     "title": "Sterling Infrastructure (NASDAQ:STRL): Affordable Growth at a Reasonable Valuation",
+     "summary": "STERLING INFRASTRUCTURE (STRL) pairs strong growth and low valuation with high profitability and strong financials\u2014an affordable growth pick to watch.",
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=95c290b86957d9587ab0576593ef8d1fb640bdfa23688ed1e9cdcc70c5c3284a",
+     "published": "2026-12-15T12:01:00+00:00"
+    },
     {
      "title": "The Zacks Analyst Blog Highlights Sterling, VEON, Forum and Park-Ohio",
      "summary": "Sterling, VEON, Forum and Park-Ohio are included in this Analyst Blog.",
@@ -107,20 +121,6 @@
      "source": "Benzinga",
      "url": "https://finnhub.io/api/news?id=078fecf1a769622f198e116b0bf35414fbe7cc1a568c57d8038e8ab0d285c714",
      "published": "2026-12-10T13:48:12+00:00"
-    },
-    {
-     "title": "Can Sterling Weather a Soft Housing Market Without Losing Ground?",
-     "summary": "STRL faces near-term housing pressure, but booming infrastructure projects and higher earnings estimates may help offset the slowdown.",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/real-estate/articles/sterling-weather-soft-housing-market-133800690.html",
-     "published": "2026-12-10T13:38:00+00:00"
-    },
-    {
-     "title": "Sterling and Westlake  have been highlighted as Zacks Bull and Bear of the Day",
-     "summary": "Sterling and Westlake have been highlighted as Zacks Bull and Bear of the Day",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sterling-westlake-highlighted-zacks-bull-125100769.html",
-     "published": "2026-12-09T12:51:00+00:00"
     }
    ],
    "history": {
@@ -896,14 +896,14 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "price": 739.65,
-   "market_cap_bn": 839.5,
-   "composite": 71.0,
+   "market_cap_bn": 865.4,
+   "composite": 72.0,
    "scores": {
-    "value": 87.0,
+    "value": 88.0,
     "quality": 98.0,
     "outlook": 83.0,
-    "stabilising": 48.0,
-    "dip": 12.0
+    "stabilising": 49.0,
+    "dip": 14.0
    },
    "dip": {
     "drawdown_pct": -39.0,
@@ -932,12 +932,12 @@
     "rsi14": 53.0
    },
    "metrics": {
-    "forward_pe": 3.63,
-    "ev_ebitda": 7.51,
-    "fcf_yield": 3.47,
+    "forward_pe": 3.74,
+    "ev_ebitda": 7.34,
+    "fcf_yield": 3.37,
     "rev_growth": 379.3,
     "earn_growth": 1059.5,
-    "fwd_eps_growth": 174.08,
+    "fwd_eps_growth": 174.14,
     "op_margin": 74.59,
     "roe": 88.26,
     "debt_to_equity": 3.74,
@@ -951,47 +951,47 @@
    },
    "analysts": {
     "n": 45.0,
-    "rating": 1.37,
+    "rating": 1.38,
     "consensus": "strong_buy",
     "target_mean": 1394.58,
-    "upside_pct": 88.5
+    "upside_pct": 82.9
    },
    "analysis": null,
    "news": [
     {
-     "title": "Why Did Micron Stock Pop Today?",
-     "summary": "Wall Street lowers price targets on Micron ahead of earnings -- but still expects big things.",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/14/why-did-micron-stock-pop-today/",
-     "published": "2026-12-14T21:27:12+00:00"
+     "title": "GDDR7 for AI Inference GPU Market Forecast to Grow from $890 Million (2026) to $5.03 Billion by 2031, Profiling Samsung Electronics, SK hynix, Micron & 7 Other Key Players",
+     "summary": "16 Gb devices held 63.8% of 2025 revenue and North America 45.9%, while 32 Gb and above grows fastest as inference workloads demand more bandwidth and power efficiency.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"GDDR7 for AI Inference GPU - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. GDDR7 for AI Inference GPU Market to Reach USD 5.03 Billion by 2031 The global GDDR7 for AI inference GPU market is projecte",
+     "source": "GlobeNewswire",
+     "url": "https://finance.yahoo.com/technology/ai/articles/gddr7-ai-inference-gpu-market-150300810.html",
+     "published": "2026-12-15T15:03:00+00:00"
     },
     {
-     "title": "Key earnings reports for the week of Dec 14\u201318, 2026",
-     "summary": "Investing.com -- The calendar for Dec 14\u201318, 2026 is front-loaded with AI-infrastructure names and ends with consumer and housing reads. The 13 high-importance U.S. reports are below. Consensus figures are from the calendar data. Ordering here is by thematic weight, not by date.",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
-     "published": "2026-12-14T21:11:21+00:00"
+     "title": "HBM for AI GPUs Market Forecast to Grow from $12.56 Billion (2026) to $46.82 Billion by 2031, Profiling SK hynix, Samsung Electronics, Micron & 21 Other Key Players",
+     "summary": "HBM3e held 58.67% of 2025 revenue while HBM4 and stacks above 128 GB grow fastest, as AI accelerators demand more memory bandwidth; North America accounts for 52.43%.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"HBM for AI GPUs - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. HBM for AI GPUs Market to Reach USD 46.82 Billion by 2031 as AI Memory Demand Accelerates The global HBM for AI GPUs market is expected t",
+     "source": "GlobeNewswire",
+     "url": "https://finance.yahoo.com/technology/ai/articles/hbm-ai-gpus-market-forecast-150100492.html",
+     "published": "2026-12-15T15:01:00+00:00"
     },
     {
-     "title": "Why Is Sandisk (SNDK) Banking On $94 Billion Of Supply Contracts?",
-     "summary": "Sandisk (NasdaqGS:SNDK) has secured US$94b in multiyear memory supply contracts that include price floors and exit penalties. The agreements cover a large share of Sandisk\u2019s near term output, according to disclosures tied to its recent 71% share decline. Contract terms with price protections are drawing fresh investor attention ahead of upcoming earnings updates from peers such as Micron. These US$94b supply contracts with price floors and termination penalties deserve to be weighed against...",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-banking-94-211118060.html",
-     "published": "2026-12-14T21:11:18+00:00"
+     "title": "U.S. Electronic Components and Semiconductor Manufacturing Industry Forecast to Reach $225.9 Billion by 2033, Profiling NVIDIA, Intel, Qualcomm & 17 Other Key Players",
+     "summary": "Report benchmarks industry revenue, EBITDA, operating ratios and sales per employee against all U.S. industries, with financial profiles of leading companies including Micron, AMD and Texas Instruments.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Electronic Components, Semiconductors, Chips, Microprocessors and Circuit Boards Manufacturing (U.S.) Financial Analysis, Market Size & Benchmarks, Revenue Forecasts to 2033. P&L, KPIs, EBITDA, NAIC 334410\" has been added to ResearchAndMarkets.com's offer",
+     "source": "GlobeNewswire",
+     "url": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html",
+     "published": "2026-12-15T14:51:00+00:00"
     },
     {
-     "title": "Stock Market Today: Dow Skids But Oracle Rallies; Chipotle Skids Amid This AI Move (Live Coverage)",
-     "summary": "The Dow Jones index falls Monday but Oracle rises. Anthropic reverses higher on the stock market today. Chipotle stock fell amid an AI move.",
-     "source": "Investor's Business Daily",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-anthropic-stock-ant-ipo-lockup-expiration/?src=A00220&yptr=yahoo",
-     "published": "2026-12-14T20:10:16+00:00"
+     "title": "SK Hynix Says DRAM and HBM Are Booked Through 2029. Micron\u2019s Order Book Looks Short Next to That",
+     "summary": "Key TakeawaysSK hynix (SKHY:NASDAQ) says its DRAM and HBM capacity is committed through 2029, two years past the 2027 that Micron says is 75% sold out. Micron Technology (MU:NASDAQ)\u2018s newer customer agreements run to 2031 and beyond, so most of the gap comes from how each company describes its bookings.",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/sk-hynix-vs-micron-dram-hbm-booked-through-2029?ref=yahoofinance&tlnk=yf-261215-j8j66wx2",
+     "published": "2026-12-15T14:31:00+00:00"
     },
     {
-     "title": "Should You Buy, Hold, or Sell Micron Stock Ahead of Q1 Earnings?",
-     "summary": "Micron heads into Q1 FY2027 earnings with strong AI-driven demand. Is the stock still worth buying ahead of the results?",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/buy-hold-sell-micron-stock-190000276.html",
-     "published": "2026-12-14T19:00:00+00:00"
+     "title": "Jim Cramer: Wall Street \u201cSimply Doesn\u2019t Trust Nvidia Anymore\u201d",
+     "summary": "Revenue more than doubled, yet the stock trades like a business in decline. Cramer's fairy-tale theory of Goldilocks investors explains why Nvidia keeps landing in the wrong bowl, and what could win back the people who set prices.",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/",
+     "published": "2026-12-15T14:27:44+00:00"
     }
    ],
    "history": {
@@ -1767,12 +1767,12 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "price": 315.35,
-   "market_cap_bn": 118.0,
-   "composite": 70.0,
+   "market_cap_bn": 122.8,
+   "composite": 68.0,
    "scores": {
-    "value": 64.0,
-    "quality": 92.0,
-    "outlook": 65.0,
+    "value": 63.0,
+    "quality": 91.0,
+    "outlook": 62.0,
     "stabilising": 63.0,
     "dip": 65.0
    },
@@ -1799,13 +1799,13 @@
       -13.0
      ]
     ],
-    "vol_fade": 0.65,
+    "vol_fade": 0.66,
     "rsi14": 55.0
    },
    "metrics": {
-    "forward_pe": 7.94,
-    "ev_ebitda": 17.96,
-    "fcf_yield": 2.31,
+    "forward_pe": 8.26,
+    "ev_ebitda": 18.64,
+    "fcf_yield": 2.22,
     "rev_growth": 55.5,
     "earn_growth": 50.9,
     "fwd_eps_growth": 39.62,
@@ -1825,44 +1825,44 @@
     "rating": 1.5,
     "consensus": "strong_buy",
     "target_mean": 569.5,
-    "upside_pct": 80.6
+    "upside_pct": 73.6
    },
    "analysis": null,
    "news": [
     {
-     "title": "Seagate Stocks Climb 5.18% as Storage Rallies Despite Its CFO's Pricing Warning",
-     "summary": "Hard drive shares rebound with the memory group even as Seagate's finance chief signals this autumn's steep increases are unlikely to repeat.",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stocks-climb-5-18-174225383.html",
-     "published": "2026-12-14T17:42:25+00:00"
+     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+     "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+     "published": "2026-12-15T14:16:49+00:00"
     },
     {
-     "title": "Western Digital Stocks Jump 6.99% as a $2 Trillion Memory Forecast Lifts Storage",
-     "summary": "Bank of America raises its 2030 memory market estimate to $2 trillion, arguing next-generation accelerators push memory content per chip to 1,000 gigabytes.",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-6-173423834.html",
-     "published": "2026-12-14T17:34:23+00:00"
-    },
-    {
-     "title": "Hard Drive Price Gains Run 3 to 4 More Quarters, \u201cThen Will Start to Plateau,\u201d Says Western Digital\u2019s CEO",
-     "summary": "Key TakeawaysWestern Digital (WDC) expects hard drive price gains to accelerate for another three to four quarters before slowing. Seagate Technology (STX) could moderate its price increases if component costs decline, following a 33% year-over-year increase in revenue per exabyte.",
+     "title": "91% Upside for Western Digital? Morgan Stanley Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysMorgan Stanley cut its Western Digital target to $620 from $668 and kept its Overweight rating. The new target is 97% above the Dec.",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/hard-drive-price-gains-run-3-to-4-more-quarters-then-will-start-to-plateau-says-western-digitals-ceo?ref=yahoofinance&tlnk=yf-261214-hpm7wq7q",
-     "published": "2026-12-14T17:15:19+00:00"
+     "url": "https://www.tikr.com/blog/91-upside-for-western-digital-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-vfjrx5fj",
+     "published": "2026-12-15T12:51:18+00:00"
     },
     {
-     "title": "A 67-Year-Old Who Bought 1,000 SanDisk Shares at $30 Just Watched a Susquehanna Memory Call Send It Up 5%. Here\u2019s How Much His Gain Has Grown",
-     "summary": "Susquehanna says Wall Street has already priced in the worst for memory chips, while Bernstein warns prices are nearing a peak. One retiree's paper windfall hangs on which analyst is right, and Micron's next earnings report may settle it.",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/14/a-67-year-old-who-bought-1000-sandisk-shares-at-30-just-watched-a-susquehanna-memory-call-send-it-up-5-heres-how-much-his-gain-has-grown/",
-     "published": "2026-12-14T17:05:24+00:00"
-    },
-    {
-     "title": "Western Digital Soars 6% as JPMorgan\u2019s Bullish Memory Call Sparks Storage Rebound",
-     "summary": "Key TakeawaysWestern Digital shares jumped 6% today after JPMorgan said memory stocks can return more than 40% over the next two years. JPMorgan\u2019s note covers memory chipmakers, but Western Digital\u2019s own hard drive numbers back the rally.",
+     "title": "Western Digital Customers Want Deals \u201cAll the Way Up to Calendar Year 2031.\u201d Finally, Some Visibility",
+     "summary": "Key TakeawaysWestern Digital CEO Irving Tan said on Dec. 8 that customers are asking for long-term supply agreements that run to calendar 2031.",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/western-digital-soars-6-as-jpmorgans-bullish-memory-call-sparks-storage-rebound?ref=yahoofinance&tlnk=yf-261214-5mpvhjx9",
-     "published": "2026-12-14T16:33:16+00:00"
+     "url": "https://www.tikr.com/blog/western-digital-customers-want-deals-all-the-way-up-to-calendar-year-2031-finally-some-visibility?ref=yahoofinance&tlnk=yf-261215-m5wq65rq",
+     "published": "2026-12-15T12:46:49+00:00"
+    },
+    {
+     "title": "What Changed For Western Digital Stock, And What Did Not?",
+     "summary": "If you own Western Digital, or nearly bought it, you have watched a hard-drive maker's shares rise about 79% over the past year, counting from the December 12, 2025 close. The S&P 500 returned about 3.5%. Over that time the company has been charging far more for the storage it sells, and its October 22 results showed how much more it now keeps as profit. What hasn't changed is who it depends on to pay those prices.",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15",
+     "published": "2026-12-15T11:58:23+00:00"
+    },
+    {
+     "title": "S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall",
+     "summary": "S&P 500 top movers on December 14, 2026: Datadog rose 7.17%, Incyte 6.59%; Bristol-Myers Squibb fell 10.07% and Take-Two 7.13%.",
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=756742b1819cd788dcd09c0ed2d688be3d91da9d24a61358dd8d6a2eebecddb1",
+     "published": "2026-12-14T20:05:50+00:00"
     }
    ],
    "history": {
@@ -2638,13 +2638,13 @@
    "sector": "Basic Materials",
    "industry": "Gold",
    "price": 12.41,
-   "market_cap_bn": 12.7,
-   "composite": 68.0,
+   "market_cap_bn": 12.9,
+   "composite": 67.0,
    "scores": {
     "value": 88.0,
-    "quality": 76.0,
-    "outlook": 60.0,
-    "stabilising": 20.0,
+    "quality": 75.0,
+    "outlook": 58.0,
+    "stabilising": 21.0,
     "dip": 84.0
    },
    "dip": {
@@ -2674,9 +2674,9 @@
     "rsi14": 60.0
    },
    "metrics": {
-    "forward_pe": 7.06,
-    "ev_ebitda": 6.94,
-    "fcf_yield": 6.59,
+    "forward_pe": 7.15,
+    "ev_ebitda": 6.79,
+    "fcf_yield": 6.5,
     "rev_growth": 77.4,
     "earn_growth": -73.9,
     "fwd_eps_growth": 104.51,
@@ -2696,10 +2696,17 @@
     "rating": 1.73,
     "consensus": "buy",
     "target_mean": 20.86,
-    "upside_pct": 68.1
+    "upside_pct": 65.7
    },
    "analysis": null,
    "news": [
+    {
+     "title": "Should You Buy Coeur Mining Stock Now Or Wait?",
+     "summary": "If you've been waiting for a better price on Coeur Mining, you have one: the shares cost less than half what they did at their late-February high. The catch is that today's price still appears to count on a very strong finish to the company's year, and that result isn't out yet. So is this the moment to buy, or are you early.",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/cde/articles/634971/should-you-buy-coeur-mining-stock-now-or-wait/2026-12-15",
+     "published": "2026-12-15T12:44:46+00:00"
+    },
     {
      "title": "Coeur Mining (CDE) Stock May Be Undervalued On Stronger Sales And Lower Debt",
      "summary": "Coeur Mining has logged a very large 3 year share price gain, yet the current US$13.66 quote still leaves a basic question open about how well its earnings support that move. With the stock pulling back in recent months, the key issue now is how much of the recent operational progress is already reflected in what you are paying for those profits today. Over the past 3 years the share price has surged about 316.3%, which raises the stakes on whether the underlying earnings profile has...",
@@ -2727,13 +2734,6 @@
      "source": "Trefis",
      "url": "https://www.trefis.com/stock/cde/articles/631830/has-buying-coeur-mining-stock-after-big-drops-paid-off/2026-12-07",
      "published": "2026-12-07T20:02:03+00:00"
-    },
-    {
-     "title": "Can Coeur Mining Stock Double From Here?",
-     "summary": "Coeur Mining stock closed at $12.90 on Wednesday, more than half below its highest close of the past year, reached on Feb 27. Doubling is a big ask, yet in 5 of the last 10 calendar years the stock's largest rise from a close to a later close within the year was 100% or more. Whether it can happen again rests on its cash. The mines produce free cash worth about 9% of the company's market value a year, against 4.3% for the median S&P 500 company. A gap that wide means the market sees either a bus",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/cde/articles/630912/can-coeur-mining-stock-double-from-here/2026-12-04",
-     "published": "2026-12-05T01:56:21+00:00"
     }
    ],
    "history": {
@@ -3509,11 +3509,11 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "price": 525.71,
-   "market_cap_bn": 120.7,
+   "market_cap_bn": 122.5,
    "composite": 67.0,
    "scores": {
     "value": 56.0,
-    "quality": 95.0,
+    "quality": 93.0,
     "outlook": 80.0,
     "stabilising": 47.0,
     "dip": 47.0
@@ -3545,9 +3545,9 @@
     "rsi14": 51.0
    },
    "metrics": {
-    "forward_pe": 8.19,
-    "ev_ebitda": 20.18,
-    "fcf_yield": 1.9,
+    "forward_pe": 8.31,
+    "ev_ebitda": 20.81,
+    "fcf_yield": 1.88,
     "rev_growth": 61.0,
     "earn_growth": 212.3,
     "fwd_eps_growth": 236.62,
@@ -3567,44 +3567,44 @@
     "rating": 1.5,
     "consensus": "strong_buy",
     "target_mean": 975.88,
-    "upside_pct": 85.6
+    "upside_pct": 82.9
    },
    "analysis": null,
    "news": [
     {
-     "title": "Seagate Technology Holdings (STX) Locks In Output Through 2027, Is The Valuation Gap Too Wide?",
-     "summary": "Seagate Technology Holdings (STX) is back in focus after management disclosed that hard drive output is largely spoken for through 2027 under fixed delivery and pricing contracts, supported by growing data center HAMR adoption and tight industry supply. That contract clarity has not stopped Seagate Technology Holdings' share price from swinging. After a sharp selloff that pulled the 90 day share price return down 36.75%, the stock still carries a 77.21% year to date share price gain and a...",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-locks-190820898.html",
-     "published": "2026-12-14T19:08:20+00:00"
+     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+     "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+     "published": "2026-12-15T14:16:49+00:00"
     },
     {
-     "title": "Seagate Stocks Climb 5.18% as Storage Rallies Despite Its CFO's Pricing Warning",
-     "summary": "Hard drive shares rebound with the memory group even as Seagate's finance chief signals this autumn's steep increases are unlikely to repeat.",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stocks-climb-5-18-174225383.html",
-     "published": "2026-12-14T17:42:25+00:00"
+     "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027",
+     "summary": "Four billionaire-backed funds bought these AI stocks last quarter, and the filings show both what they might like and what could go wrong.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/15/artificial-intelligence-ai-stocks-billionaires-buying-2027/",
+     "published": "2026-12-15T13:50:03+00:00"
     },
     {
-     "title": "Western Digital Stocks Jump 6.99% as a $2 Trillion Memory Forecast Lifts Storage",
-     "summary": "Bank of America raises its 2030 memory market estimate to $2 trillion, arguing next-generation accelerators push memory content per chip to 1,000 gigabytes.",
-     "source": "GuruFocus.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-6-173423834.html",
-     "published": "2026-12-14T17:34:23+00:00"
-    },
-    {
-     "title": "Hard Drive Price Gains Run 3 to 4 More Quarters, \u201cThen Will Start to Plateau,\u201d Says Western Digital\u2019s CEO",
-     "summary": "Key TakeawaysWestern Digital (WDC) expects hard drive price gains to accelerate for another three to four quarters before slowing. Seagate Technology (STX) could moderate its price increases if component costs decline, following a 33% year-over-year increase in revenue per exabyte.",
+     "title": "91% Upside for Western Digital? Morgan Stanley Thinks So, and Here\u2019s How",
+     "summary": "Key TakeawaysMorgan Stanley cut its Western Digital target to $620 from $668 and kept its Overweight rating. The new target is 97% above the Dec.",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/hard-drive-price-gains-run-3-to-4-more-quarters-then-will-start-to-plateau-says-western-digitals-ceo?ref=yahoofinance&tlnk=yf-261214-hpm7wq7q",
-     "published": "2026-12-14T17:15:19+00:00"
+     "url": "https://www.tikr.com/blog/91-upside-for-western-digital-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-vfjrx5fj",
+     "published": "2026-12-15T12:51:18+00:00"
     },
     {
-     "title": "A 67-Year-Old Who Bought 1,000 SanDisk Shares at $30 Just Watched a Susquehanna Memory Call Send It Up 5%. Here\u2019s How Much His Gain Has Grown",
-     "summary": "Susquehanna says Wall Street has already priced in the worst for memory chips, while Bernstein warns prices are nearing a peak. One retiree's paper windfall hangs on which analyst is right, and Micron's next earnings report may settle it.",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/14/a-67-year-old-who-bought-1000-sandisk-shares-at-30-just-watched-a-susquehanna-memory-call-send-it-up-5-heres-how-much-his-gain-has-grown/",
-     "published": "2026-12-14T17:05:24+00:00"
+     "title": "What Changed For Western Digital Stock, And What Did Not?",
+     "summary": "If you own Western Digital, or nearly bought it, you have watched a hard-drive maker's shares rise about 79% over the past year, counting from the December 12, 2025 close. The S&P 500 returned about 3.5%. Over that time the company has been charging far more for the storage it sells, and its October 22 results showed how much more it now keeps as profit. What hasn't changed is who it depends on to pay those prices.",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15",
+     "published": "2026-12-15T11:58:23+00:00"
+    },
+    {
+     "title": "What Does Seagate Stock Offer That Apple Does Not?",
+     "summary": "If you're choosing between Apple and Seagate Technology, you're choosing between two ways to own the hardware that AI runs on. Apple sells the phones and computers people use it on, while Seagate sells the hard drives that data centers use to store what it needs. Right now Seagate gives you faster growth and a wider margin, and you pay less for each dollar it earns. Apple gives you a profit that has been far steadier, and that's the choice you're really making.",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/aapl/articles/634886/what-does-seagate-stock-offer-that-apple-does-not/2026-12-15",
+     "published": "2026-12-15T11:41:24+00:00"
     }
    ],
    "history": {
@@ -4380,13 +4380,13 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "price": 31.07,
-   "market_cap_bn": 7.6,
+   "market_cap_bn": 7.8,
    "composite": 66.0,
    "scores": {
-    "value": 53.0,
-    "quality": 47.0,
-    "outlook": 85.0,
-    "stabilising": 75.0,
+    "value": 54.0,
+    "quality": 44.0,
+    "outlook": 86.0,
+    "stabilising": 74.0,
     "dip": 71.0
    },
    "dip": {
@@ -4416,9 +4416,9 @@
     "rsi14": 54.0
    },
    "metrics": {
-    "forward_pe": 13.36,
-    "ev_ebitda": 21.25,
-    "fcf_yield": 2.72,
+    "forward_pe": 13.62,
+    "ev_ebitda": 21.05,
+    "fcf_yield": 2.67,
     "rev_growth": 56.9,
     "earn_growth": null,
     "fwd_eps_growth": 300.0,
@@ -4438,10 +4438,17 @@
     "rating": 1.38,
     "consensus": "strong_buy",
     "target_mean": 56.0,
-    "upside_pct": 80.2
+    "upside_pct": 76.8
    },
    "analysis": null,
    "news": [
+    {
+     "title": "4 Top-Ranked Liquid Stocks to Boost Your Investment Portfolio",
+     "summary": "CRWD, ELF, MTSI and VIAV make the cut as the top liquid stocks, each boasting strong liquidity, growth attributes and operational efficiency.",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/4-top-ranked-liquid-stocks-141400757.html",
+     "published": "2026-12-15T14:14:00+00:00"
+    },
     {
      "title": "VIAVI Rides on AI Data Center Demand: Can Growth Momentum Continue?",
      "summary": "VIAVI is gaining from AI data center expansion, 1.6T optical testing and advanced networking solutions. Can these opportunities sustain its growth momentum?",
@@ -4469,13 +4476,6 @@
      "source": "Zacks",
      "url": "https://finance.yahoo.com/markets/stocks/articles/viavi-vs-corning-optical-networking-151000347.html",
      "published": "2026-12-09T15:10:00+00:00"
-    },
-    {
-     "title": "Hanyang University and VIAVI Collaborate on New Digital Twin-Based Testbed Initiative to Advance 6G Research",
-     "summary": "VIAVI Solutions Inc. (VIAVI) (NASDAQ: VIAV) today announced a collaboration with Hanyang University's Beyond-G Global Innovation Center to develop a new joint 6G testbed and conduct research focused on digital twin-enabled Integrated Sensing and Communication (ISAC). The initiative is designed to accelerate innovation in next-generation networks while fostering industry-academia collaboration in areas critical to the future of connectivity.",
-     "source": "PR Newswire",
-     "url": "https://finance.yahoo.com/technology/articles/hanyang-university-viavi-collaborate-digital-113000299.html",
-     "published": "2026-12-08T11:30:00+00:00"
     }
    ],
    "history": {
@@ -5251,11 +5251,11 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "price": 71.54,
-   "market_cap_bn": 26.4,
-   "composite": 64.0,
+   "market_cap_bn": 27.6,
+   "composite": 63.0,
    "scores": {
-    "value": 73.0,
-    "quality": 40.0,
+    "value": 72.0,
+    "quality": 38.0,
     "outlook": 91.0,
     "stabilising": 39.0,
     "dip": 59.0
@@ -5287,9 +5287,9 @@
     "rsi14": 47.0
    },
    "metrics": {
-    "forward_pe": 8.96,
-    "ev_ebitda": 13.24,
-    "fcf_yield": 2.35,
+    "forward_pe": 9.35,
+    "ev_ebitda": 13.35,
+    "fcf_yield": 2.25,
     "rev_growth": 24.8,
     "earn_growth": 34.6,
     "fwd_eps_growth": 187.33,
@@ -5308,45 +5308,45 @@
     "n": 11.0,
     "rating": 1.25,
     "consensus": "strong_buy",
-    "target_mean": 144.82,
-    "upside_pct": 102.4
+    "target_mean": 142.45,
+    "upside_pct": 90.8
    },
    "analysis": null,
    "news": [
+    {
+     "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
+     "summary": "FLEX, MKSI and KLAC are poised to benefit from booming AI infrastructure spending, advanced chipmaking and rising semiconductor demand in 2027.",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/technology/articles/3-top-ranked-electronics-miscellaneous-132200042.html",
+     "published": "2026-12-15T13:22:00+00:00"
+    },
+    {
+     "title": "Goldman Sachs Maintains Buy on Flex, Lowers Price Target to $134",
+     "summary": "Goldman Sachs  analyst Mark Delaney   maintains Flex (NASDAQ:FLEX) with a Buy and lowers the price target from $160 to $134.",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=5afe9cbe52d57433218900736d5ebd79363a830426b63e9de96b88795531f9fc",
+     "published": "2026-12-15T09:03:47+00:00"
+    },
+    {
+     "title": "Flex Targets 7% Margin as Axiom Spin-Off Reshapes $21 Billion Business",
+     "summary": "Flex (NASDAQ:FLEX) expects to emerge from the planned spin-off of its Cloud and Power Infrastructure business as a $21 billion advanced manufacturing services company, with a focus on higher-margin markets and a target of exceeding 7% operating margin by fiscal 2029. Incoming CEO Michael Hartung sa",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/event-flex-targets-7-margin-as-axiom-spin-off-reshapes-21-billion-business-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "published": "2026-12-15T07:12:13+00:00"
+    },
+    {
+     "title": "Billionaire Investor Doubled Down on Flex Ahead of Its AI Spinoff, but the Stock Kept Sliding",
+     "summary": "Dan Loeb&#39;s Third Point increased its Flex stake to 2 million shares in the third quarter from 1 million in the second quarter.",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=1394819cea064608c63c975d35d747dec98b5e5e1f4aa2974595d1bc4998f928",
+     "published": "2026-12-14T13:53:46+00:00"
+    },
     {
      "title": "Buy 3 Top-Ranked AI Infrastructure Giants Despite Recent Turbulence",
      "summary": "CRWD, FLEX and DELL are three top-ranked AI infra stocks poised for growth, backed by strong demand, robust guidance and rising earnings estimates.",
      "source": "Zacks",
      "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-top-ranked-ai-123000854.html",
      "published": "2026-12-14T12:30:00+00:00"
-    },
-    {
-     "title": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027",
-     "summary": "On Wall Street, one plus one can sometimes equal three, especially when it comes to corporate breakups. Large conglomerates often house some fast-growing and highly profitable businesses that fail to get the attention they deserve from investors due to the slower growth of the parent company\u2019s other operations. This often leads to what Wall Street [\u2026]",
-     "source": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-corporate-breakup-plays-031803738.html",
-     "published": "2026-12-13T03:18:03+00:00"
-    },
-    {
-     "title": "S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners",
-     "summary": "S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, Flex, Delta and Micron gained; Dell, Principal, APA, Halliburton and Huntington Bancshares declined.",
-     "source": "ChartMill",
-     "url": "https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5",
-     "published": "2026-12-11T20:06:02+00:00"
-    },
-    {
-     "title": "Flex shares gain after board sets January 2027 launch for Axiom spin-off",
-     "summary": "Investing.com -- Flex Ltd (NASDAQ:FLEX) shares climbed 3.3% in Friday trading after the company\u2019s board of directors formally approved the spin-off of its cloud and power infrastructure division, Axiom Solutions International, Inc. The decision clears a major procedural hurdle for the separation, setting the stage for the standalone entity to debut on the Nasdaq in early January 2027.",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/flex-shares-gain-board-sets-151426702.html",
-     "published": "2026-12-11T15:14:26+00:00"
-    },
-    {
-     "title": "FLEX BOARD OF DIRECTORS APPROVES SPIN-OFF OF AXIOM",
-     "summary": "Flex (NASDAQ: FLEX) today announced that its Board of Directors has approved the previously announced spin-off of its Cloud and Power Infrastructure business, Axiom Solutions International, Inc. (\"Axiom\"), and declared the distribution of Axiom common stock. Flex has also received the approval of the High Court of the Republic of Singapore for the related capital reduction.",
-     "source": "PR Newswire",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/flex-board-directors-approves-spin-140500716.html",
-     "published": "2026-12-11T14:05:00+00:00"
     }
    ],
    "history": {
@@ -6122,11 +6122,11 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "price": 306.15,
-   "market_cap_bn": 4.2,
+   "market_cap_bn": 4.3,
    "composite": 61.0,
    "scores": {
-    "value": 62.0,
-    "quality": 79.0,
+    "value": 63.0,
+    "quality": 77.0,
     "outlook": 36.0,
     "stabilising": 52.0,
     "dip": 88.0
@@ -6158,9 +6158,9 @@
     "rsi14": 54.0
    },
    "metrics": {
-    "forward_pe": 19.6,
-    "ev_ebitda": 14.08,
-    "fcf_yield": 11.9,
+    "forward_pe": 19.76,
+    "ev_ebitda": 14.07,
+    "fcf_yield": 11.8,
     "rev_growth": 64.4,
     "earn_growth": 100.5,
     "fwd_eps_growth": 5.41,
@@ -6180,7 +6180,7 @@
     "rating": 1.83,
     "consensus": "buy",
     "target_mean": 521.33,
-    "upside_pct": 70.3
+    "upside_pct": 68.9
    },
    "analysis": null,
    "news": [
@@ -6336,7 +6336,7 @@
      654.48,
      668.75,
      671.6,
-     675.53,
+     675.52,
      665.12,
      645.05,
      661.26,
