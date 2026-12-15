@@ -21,15 +21,15 @@
   },
   {
    "rank": 4,
-   "ticker": "CDE",
-   "name": "Coeur Mining, Inc.",
-   "price": 12.41
-  },
-  {
-   "rank": 5,
    "ticker": "STX",
    "name": "Seagate Technology Holdings plc",
    "price": 525.71
+  },
+  {
+   "rank": 5,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.41
   },
   {
    "rank": 6,
