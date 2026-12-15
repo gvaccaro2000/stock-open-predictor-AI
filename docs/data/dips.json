@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:29-05:00",
+ "generated_at": "2026-12-15T11:19-05:00",
  "as_of_date": "2026-12-15",
  "checked": 1476,
  "big_drops": 117,
@@ -61,9 +61,9 @@
     "rsi14": 52.0
    },
    "metrics": {
-    "forward_pe": 10.52,
+    "forward_pe": 10.53,
     "ev_ebitda": 9.71,
-    "fcf_yield": 3.94,
+    "fcf_yield": 3.93,
     "rev_growth": 127.0,
     "earn_growth": 133.0,
     "fwd_eps_growth": 56.49,
@@ -83,7 +83,7 @@
     "rating": 1.11,
     "consensus": "strong_buy",
     "target_mean": 665.62,
-    "upside_pct": 126.7
+    "upside_pct": 126.5
    },
    "analysis": null,
    "news": [
@@ -896,12 +896,12 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "price": 739.65,
-   "market_cap_bn": 865.4,
-   "composite": 72.0,
+   "market_cap_bn": 875.5,
+   "composite": 71.0,
    "scores": {
     "value": 88.0,
     "quality": 98.0,
-    "outlook": 83.0,
+    "outlook": 82.0,
     "stabilising": 49.0,
     "dip": 14.0
    },
@@ -932,9 +932,9 @@
     "rsi14": 53.0
    },
    "metrics": {
-    "forward_pe": 3.74,
+    "forward_pe": 3.79,
     "ev_ebitda": 7.34,
-    "fcf_yield": 3.37,
+    "fcf_yield": 3.33,
     "rev_growth": 379.3,
     "earn_growth": 1059.5,
     "fwd_eps_growth": 174.14,
@@ -954,10 +954,24 @@
     "rating": 1.38,
     "consensus": "strong_buy",
     "target_mean": 1394.58,
-    "upside_pct": 82.9
+    "upside_pct": 80.8
    },
    "analysis": null,
    "news": [
+    {
+     "title": "Micron's Secret Weapon Just Turned On. Here's Why That Makes the Stock a Buy.",
+     "summary": "Micron's buyback program will drive the stock higher.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/15/micron-secret-weapon-turned-on-why-that-makes-stock-buy/",
+     "published": "2026-12-15T16:10:01+00:00"
+    },
+    {
+     "title": "David Tepper Buys Lam Research as Druckenmiller Exits\u2014One Billionaire Sees a Chip Trap",
+     "summary": "Two billionaires looked at the same record chip quarters and made opposite bets on Lam Research. One doubled down while the other walked away, and the case for caution comes from an unexpected place: Micron's construction budget.",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/15/david-tepper-buys-lam-research-as-druckenmiller-exits-one-billionaire-sees-a-chip-trap/",
+     "published": "2026-12-15T15:45:04+00:00"
+    },
     {
      "title": "GDDR7 for AI Inference GPU Market Forecast to Grow from $890 Million (2026) to $5.03 Billion by 2031, Profiling Samsung Electronics, SK hynix, Micron & 7 Other Key Players",
      "summary": "16 Gb devices held 63.8% of 2025 revenue and North America 45.9%, while 32 Gb and above grows fastest as inference workloads demand more bandwidth and power efficiency.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"GDDR7 for AI Inference GPU - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. GDDR7 for AI Inference GPU Market to Reach USD 5.03 Billion by 2031 The global GDDR7 for AI inference GPU market is projecte",
@@ -978,20 +992,6 @@
      "source": "GlobeNewswire",
      "url": "https://finance.yahoo.com/technology/articles/u-electronic-components-semiconductor-manufacturing-145100230.html",
      "published": "2026-12-15T14:51:00+00:00"
-    },
-    {
-     "title": "SK Hynix Says DRAM and HBM Are Booked Through 2029. Micron\u2019s Order Book Looks Short Next to That",
-     "summary": "Key TakeawaysSK hynix (SKHY:NASDAQ) says its DRAM and HBM capacity is committed through 2029, two years past the 2027 that Micron says is 75% sold out. Micron Technology (MU:NASDAQ)\u2018s newer customer agreements run to 2031 and beyond, so most of the gap comes from how each company describes its bookings.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/sk-hynix-vs-micron-dram-hbm-booked-through-2029?ref=yahoofinance&tlnk=yf-261215-j8j66wx2",
-     "published": "2026-12-15T14:31:00+00:00"
-    },
-    {
-     "title": "Jim Cramer: Wall Street \u201cSimply Doesn\u2019t Trust Nvidia Anymore\u201d",
-     "summary": "Revenue more than doubled, yet the stock trades like a business in decline. Cramer's fairy-tale theory of Goldilocks investors explains why Nvidia keeps landing in the wrong bowl, and what could win back the people who set prices.",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/jim-cramer-wall-street-simply-doesnt-trust-nvidia-anymore/",
-     "published": "2026-12-15T14:27:44+00:00"
     }
    ],
    "history": {
@@ -1768,11 +1768,11 @@
    "industry": "Computer Hardware",
    "price": 315.35,
    "market_cap_bn": 122.8,
-   "composite": 68.0,
+   "composite": 69.0,
    "scores": {
-    "value": 63.0,
+    "value": 62.0,
     "quality": 91.0,
-    "outlook": 62.0,
+    "outlook": 63.0,
     "stabilising": 63.0,
     "dip": 65.0
    },
@@ -1803,7 +1803,7 @@
     "rsi14": 55.0
    },
    "metrics": {
-    "forward_pe": 8.26,
+    "forward_pe": 8.27,
     "ev_ebitda": 18.64,
     "fcf_yield": 2.22,
     "rev_growth": 55.5,
@@ -1825,7 +1825,7 @@
     "rating": 1.5,
     "consensus": "strong_buy",
     "target_mean": 569.5,
-    "upside_pct": 73.6
+    "upside_pct": 73.5
    },
    "analysis": null,
    "news": [
@@ -2676,7 +2676,7 @@
    "metrics": {
     "forward_pe": 7.15,
     "ev_ebitda": 6.79,
-    "fcf_yield": 6.5,
+    "fcf_yield": 6.51,
     "rev_growth": 77.4,
     "earn_growth": -73.9,
     "fwd_eps_growth": 104.51,
@@ -2696,7 +2696,7 @@
     "rating": 1.73,
     "consensus": "buy",
     "target_mean": 20.86,
-    "upside_pct": 65.7
+    "upside_pct": 65.9
    },
    "analysis": null,
    "news": [
@@ -3509,10 +3509,10 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "price": 525.71,
-   "market_cap_bn": 122.5,
+   "market_cap_bn": 121.4,
    "composite": 67.0,
    "scores": {
-    "value": 56.0,
+    "value": 57.0,
     "quality": 93.0,
     "outlook": 80.0,
     "stabilising": 47.0,
@@ -3545,9 +3545,9 @@
     "rsi14": 51.0
    },
    "metrics": {
-    "forward_pe": 8.31,
+    "forward_pe": 8.24,
     "ev_ebitda": 20.81,
-    "fcf_yield": 1.88,
+    "fcf_yield": 1.89,
     "rev_growth": 61.0,
     "earn_growth": 212.3,
     "fwd_eps_growth": 236.62,
@@ -3567,7 +3567,7 @@
     "rating": 1.5,
     "consensus": "strong_buy",
     "target_mean": 975.88,
-    "upside_pct": 82.9
+    "upside_pct": 84.5
    },
    "analysis": null,
    "news": [
@@ -4380,12 +4380,12 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "price": 31.07,
-   "market_cap_bn": 7.8,
-   "composite": 66.0,
+   "market_cap_bn": 7.9,
+   "composite": 65.0,
    "scores": {
     "value": 54.0,
     "quality": 44.0,
-    "outlook": 86.0,
+    "outlook": 85.0,
     "stabilising": 74.0,
     "dip": 71.0
    },
@@ -4416,9 +4416,9 @@
     "rsi14": 54.0
    },
    "metrics": {
-    "forward_pe": 13.62,
+    "forward_pe": 13.88,
     "ev_ebitda": 21.05,
-    "fcf_yield": 2.67,
+    "fcf_yield": 2.62,
     "rev_growth": 56.9,
     "earn_growth": null,
     "fwd_eps_growth": 300.0,
@@ -4438,10 +4438,17 @@
     "rating": 1.38,
     "consensus": "strong_buy",
     "target_mean": 56.0,
-    "upside_pct": 76.8
+    "upside_pct": 73.5
    },
    "analysis": null,
    "news": [
+    {
+     "title": "Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?",
+     "summary": "KEYS strengthens its automotive testing footprint with advanced 5G and emergency communication validation solutions at KATECH's accredited laboratory.",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/technology/articles/keys-testing-solutions-drive-growth-143000268.html",
+     "published": "2026-12-15T14:30:00+00:00"
+    },
     {
      "title": "4 Top-Ranked Liquid Stocks to Boost Your Investment Portfolio",
      "summary": "CRWD, ELF, MTSI and VIAV make the cut as the top liquid stocks, each boasting strong liquidity, growth attributes and operational efficiency.",
@@ -4469,13 +4476,6 @@
      "source": "Zacks",
      "url": "https://finance.yahoo.com/markets/stocks/articles/cien-q4-earnings-miss-inventory-135900668.html",
      "published": "2026-12-10T13:59:00+00:00"
-    },
-    {
-     "title": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy?",
-     "summary": "VIAV and GLW are riding the AI-driven optical networking boom, but differences in earnings growth, stock performance and valuation give one an edge.",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/viavi-vs-corning-optical-networking-151000347.html",
-     "published": "2026-12-09T15:10:00+00:00"
     }
    ],
    "history": {
@@ -5314,6 +5314,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "How Will Jabil Stock React To Its Upcoming Earnings?",
+     "summary": "Jabil (NYSE:JBL) is set to report its earnings on Wednesday, December 16, 2026. The company has a market value of about $24.5 billion. Over the last twelve months it generated $36.0 billion in revenue and $1.8 billion in operating profit, with net income of $1.0 billion.",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/jbl/articles/634844/how-will-jabil-stock-react-to-its-upcoming-earnings-3/2026-12-15",
+     "published": "2026-12-15T15:49:21+00:00"
+    },
+    {
      "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
      "summary": "FLEX, MKSI and KLAC are poised to benefit from booming AI infrastructure spending, advanced chipmaking and rising semiconductor demand in 2027.",
      "source": "Zacks",
@@ -5340,13 +5347,6 @@
      "source": "Benzinga",
      "url": "https://finnhub.io/api/news?id=1394819cea064608c63c975d35d747dec98b5e5e1f4aa2974595d1bc4998f928",
      "published": "2026-12-14T13:53:46+00:00"
-    },
-    {
-     "title": "Buy 3 Top-Ranked AI Infrastructure Giants Despite Recent Turbulence",
-     "summary": "CRWD, FLEX and DELL are three top-ranked AI infra stocks poised for growth, backed by strong demand, robust guidance and rising earnings estimates.",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-top-ranked-ai-123000854.html",
-     "published": "2026-12-14T12:30:00+00:00"
     }
    ],
    "history": {
@@ -6158,9 +6158,9 @@
     "rsi14": 54.0
    },
    "metrics": {
-    "forward_pe": 19.76,
+    "forward_pe": 19.71,
     "ev_ebitda": 14.07,
-    "fcf_yield": 11.8,
+    "fcf_yield": 11.83,
     "rev_growth": 64.4,
     "earn_growth": 100.5,
     "fwd_eps_growth": 5.41,
@@ -6180,10 +6180,17 @@
     "rating": 1.83,
     "consensus": "buy",
     "target_mean": 521.33,
-    "upside_pct": 68.9
+    "upside_pct": 69.3
    },
    "analysis": null,
    "news": [
+    {
+     "title": "Argan: Energy Revolution Is Real - Regulatory/Sentiment Headwinds Persist",
+     "summary": "Durable utility/data center spending, early-stage project opportunities, and richer profit margins underscore Argan's AI beneficiary status.",
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=6a2ab08e3d8f166cbfab6fd87b020d84ecf0d1036ba244876d0c9143c3f4ed61",
+     "published": "2026-12-15T10:30:28+00:00"
+    },
     {
      "title": "3 Quality Stocks With ROE Near 40%",
      "summary": "Money supply in the US is rising 5.9% while inflation pressures remain stubborn, which keeps real returns on cash under strain. That backdrop tends to favor companies that already earn high returns on shareholder capital and carry resilient balance sheets, rather than those that rely on cheap borrowing. This article highlights three stocks from a quality focused screener that filters for strong return on equity, solid historic results, and disciplined financial foundations. The stocks...",
@@ -6211,13 +6218,6 @@
      "source": "ChartMill",
      "url": "https://finnhub.io/api/news?id=c8792754a4c80c8ca4e37afd1a850d113da8eb745f479e7fe748020c2ae0b5f3",
      "published": "2026-12-11T12:30:49+00:00"
-    },
-    {
-     "title": "Argan stock rises after buyback boost and dividend declaration",
-     "summary": "Investing.com -- Argan Inc (NYSE:AGX) stock rose 2.3% in after-hours trading Thursday after the company\u2019s board approved an increase to its share repurchase program and declared a quarterly cash dividend.",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/argan-stock-rises-buyback-boost-233252864.html",
-     "published": "2026-12-10T23:32:52+00:00"
     }
    ],
    "history": {
