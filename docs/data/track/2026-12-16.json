@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-16",
+ "model": "lgbm-v2",
+ "spy_open_to_close_pct": 0.614,
+ "top10": {
+  "n": 1,
+  "avg_open_to_close_pct": 0.557,
+  "avg_entry_to_close_pct": 0.007,
+  "hit_rate": 1.0
+ },
+ "all_picks": {
+  "n": 1,
+  "avg_open_to_close_pct": 0.557,
+  "avg_entry_to_close_pct": 0.007,
+  "hit_rate": 1.0
+ },
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "HUBB",
+   "name": "Hubbell",
+   "expected_pct": -0.08,
+   "premarket_gap_pct": 2.06,
+   "premarket_price": 420.4,
+   "open": 418.1,
+   "close": 420.43,
+   "open_to_close_pct": 0.557,
+   "entry_to_close_pct": 0.007
+  }
+ ]
+}
