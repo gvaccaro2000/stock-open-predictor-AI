@@ -5,49 +5,49 @@
    "rank": 1,
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
-   "price": 299.15
+   "price": 284.35
   },
   {
    "rank": 2,
-   "ticker": "SNDK",
-   "name": "Sandisk Corporation",
-   "price": 92.01
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 743.26
   },
   {
    "rank": 3,
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "price": 801.79
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.37
   },
   {
    "rank": 4,
-   "ticker": "MKSI",
-   "name": "MKS Inc.",
-   "price": 205.33
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 313.16
   },
   {
    "rank": 5,
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings plc",
-   "price": 567.56
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "price": 31.36
   },
   {
    "rank": 6,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 347.8
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "price": 74.68
   },
   {
    "rank": 7,
-   "ticker": "VIAV",
-   "name": "Viavi Solutions Inc.",
-   "price": 33.27
+   "ticker": "PTCT",
+   "name": "PTC Therapeutics, Inc.",
+   "price": 60.62
   },
   {
    "rank": 8,
-   "ticker": "ECG",
-   "name": "Everus Construction Group, Inc.",
-   "price": 86.06
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 306.03
   }
  ]
 }
