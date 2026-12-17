@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:55-05:00",
- "as_of_date": "2026-12-16",
+ "generated_at": "2026-12-17T02:24-05:00",
+ "as_of_date": "2026-12-17",
  "checked": 1479,
  "big_drops": 130,
  "passed_checks": 60,
@@ -962,11 +962,25 @@
    "analysis": null,
    "news": [
     {
+     "title": "MU, SNDK And SKHY Eye December Gains \u2014 JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
+     "summary": "The bank\u2019s extreme bear case sees DRAM supply growing nearly twice as fast as demand if AI spending slows.",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-december-gains-jpmorgan-bull-bear-cases-memory-chips-2027/cNdcPQrRacS",
+     "published": "2026-12-17T04:55:33+00:00"
+    },
+    {
+     "title": "SanDisk (SNDK) Is Turning Heads Again. Here\u2019s Why",
+     "summary": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Racking Up Double-Digit Gains. SanDisk bounced back by 11.87 percent on Wednesday to finish at $92.01 apiece, mirroring a broader market rally over potential improvements in the US-China semiconductor trade relations. This followed a report from China\u2019s state-owned news agency Xinhua quoting Chinese President Xi Jinping [\u2026]",
+     "source": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-turning-heads-again-044106420.html",
+     "published": "2026-12-17T04:41:06+00:00"
+    },
+    {
      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
      "source": "Investor's Business Daily",
      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-     "published": "2026-12-17T02:50:00+00:00"
+     "published": "2026-12-17T04:07:43+00:00"
     },
     {
      "title": "Sandisk\u2019s Margins Went From 30% to 85% Gross. Micron\u2019s Are Already Past That. Can They Stay There?",
@@ -981,20 +995,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=4b77542442d78a689a3a96e5246141890e74fdecb0a66ffcd2a6dd10d29c96e5",
      "published": "2026-12-16T21:37:32+00:00"
-    },
-    {
-     "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-     "summary": "Many AI-related stocks rise on Wednesday.",
-     "source": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-     "published": "2026-12-16T21:33:00+00:00"
-    },
-    {
-     "title": "Could Sandisk \u201cGo to Like a Negative PE Ratio?\u201d Josh Brown Asks. Its Contract Penalties Say Not Soon",
-     "summary": "Key TakeawaysJosh Brown questioned whether Sandisk (SNDK) could return to losses as the memory cycle turns. Sandisk\u2019s multiyear contracts include financial guarantees and pricing floors that management estimates support gross margins of approximately 80% on contracted business.",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/could-sandisk-go-to-like-a-negative-pe-ratio-josh-brown-asks-its-contract-penalties-say-not-soon?ref=yahoofinance&tlnk=yf-261216-pf9766r4",
-     "published": "2026-12-16T21:06:24+00:00"
     }
    ],
    "history": {
@@ -1814,7 +1814,7 @@
     "fcf_yield": 3.2,
     "rev_growth": 379.3,
     "earn_growth": 1059.5,
-    "fwd_eps_growth": 172.82,
+    "fwd_eps_growth": 174.14,
     "op_margin": 74.59,
     "roe": 88.26,
     "debt_to_equity": 3.74,
@@ -1836,39 +1836,39 @@
    "analysis": null,
    "news": [
     {
+     "title": "Tech firms resume market gains on fresh AI-linked investor optimism",
+     "summary": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector despite long-running worries about profitability and rising interest rates.View on euronews",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/tech-firms-resume-market-gains-on-fresh-ai-linked-investor-optimism",
+     "published": "2026-12-17T06:32:02+00:00"
+    },
+    {
+     "title": "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
+     "summary": "Micron Technology has delivered one of the market\u2019s strongest multi year runs, and with the stock recently closing at US$801.79 the key issue is whether the company\u2019s cash flows can carry that price. After such a sharp climb, the question for anyone looking at Micron is simple: Do the underlying dollars coming in over time justify what traders are paying today? Micron shares have produced a very large 3 year return of about 9x, which puts a lot of future cash generation assumptions under the...",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-could-trade-061513430.html",
+     "published": "2026-12-17T06:15:13+00:00"
+    },
+    {
+     "title": "MU, SNDK And SKHY Eye December Gains \u2014 JPMorgan Maps Out Bull And Bear Cases For Memory Chips Heading Into 2027",
+     "summary": "The bank\u2019s extreme bear case sees DRAM supply growing nearly twice as fast as demand if AI spending slows.",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-december-gains-jpmorgan-bull-bear-cases-memory-chips-2027/cNdcPQrRacS",
+     "published": "2026-12-17T04:55:33+00:00"
+    },
+    {
      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
      "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
      "source": "Investor's Business Daily",
      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-     "published": "2026-12-17T02:50:00+00:00"
+     "published": "2026-12-17T04:07:43+00:00"
     },
     {
-     "title": "Tim Cook Promised to Put Apple\u2019s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-     "summary": "On April 30, 2026, Tim Cook, who was CEO of Apple (NASDAQ:AAPL) at the time, made a promise on the company's earnings call: \"In terms of applying for a refund of tariffs paid, we are following the established processes, and we plan to reinvest any amount we receive back into U.S. innovation and advanced manufacturing. [\u2026]",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/",
-     "published": "2026-12-17T02:35:24+00:00"
-    },
-    {
-     "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-     "summary": "In a post on X, Dan Niles, Founder of Niles Investment Management, expressed hopes for a Santa Claus rally amid strong earnings results from Oracle and others.",
-     "source": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ",
-     "published": "2026-12-17T02:21:52+00:00"
-    },
-    {
-     "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-     "summary": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going after a few green days?",
-     "source": "BeInCrypto",
-     "url": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication",
-     "published": "2026-12-17T02:11:00+00:00"
-    },
-    {
-     "title": "Jim Cramer Says \u2018Get Out Of Nvidia, Get Out Of Micron\u2019 \u2014 Picks Elon Musk\u2019s SpaceX As Stock To Own For The Next 10 Years",
-     "summary": "Jim Cramer warned investors to exit Nvidia and Micron, calling them \u201cbears disguised as bulls\u201d amid concerns over earnings estimates.",
-     "source": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace",
-     "published": "2026-12-17T01:57:46+00:00"
+     "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+     "summary": "Investing.com-- Asian shares rose on Thursday with semiconductor stocks tracking a technology-driven rally on Wall Street, although lingering doubts over artificial intelligence investment and a series of upcoming central bank meetings kept investors cautious.",
+     "source": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html",
+     "published": "2026-12-17T03:52:05+00:00"
     }
    ],
    "history": {
@@ -4436,7 +4436,7 @@
     "fcf_yield": 4.87,
     "rev_growth": 40.3,
     "earn_growth": 61.3,
-    "fwd_eps_growth": 26.19,
+    "fwd_eps_growth": 25.07,
     "op_margin": 8.2,
     "roe": 40.26,
     "debt_to_equity": 81.36,
@@ -6148,7 +6148,7 @@
    "scores": {
     "value": 63.0,
     "quality": 89.0,
-    "outlook": 55.0,
+    "outlook": 53.0,
     "stabilising": 67.0,
     "dip": 55.0
    },
@@ -6184,7 +6184,7 @@
     "fcf_yield": 2.1,
     "rev_growth": 55.5,
     "earn_growth": 50.9,
-    "fwd_eps_growth": 40.61,
+    "fwd_eps_growth": 39.62,
     "op_margin": 40.88,
     "roe": 129.6,
     "debt_to_equity": 9.86,

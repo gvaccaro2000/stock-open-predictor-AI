@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-17",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 299.15
+  },
+  {
+   "rank": 2,
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 92.01
+  },
+  {
+   "rank": 3,
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 801.79
+  },
+  {
+   "rank": 4,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 205.33
+  },
+  {
+   "rank": 5,
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 567.56
+  },
+  {
+   "rank": 6,
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 86.06
+  },
+  {
+   "rank": 7,
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "price": 33.27
+  },
+  {
+   "rank": 8,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 347.8
+  }
+ ]
+}
