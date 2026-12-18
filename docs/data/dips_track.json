@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-17T16:36-05:00",
+ "updated_at": "2026-12-17T19:46-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-17",
    "days": 0,
    "n": 8,
-   "avg_return_pct": 7.6,
+   "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
-   "beat_spy": true,
-   "winners": 8,
+   "beat_spy": false,
+   "winners": 0,
    "picks": [
-    {
-     "ticker": "STRL",
-     "name": "Sterling Infrastructure, Inc.",
-     "return_pct": 6.39
-    },
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": 4.93
+     "return_pct": 0.0
     },
     {
-     "ticker": "MU",
-     "name": "Micron Technology, Inc.",
-     "return_pct": 7.24
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": -0.0
     },
     {
      "ticker": "MKSI",
      "name": "MKS Inc.",
-     "return_pct": 5.99
+     "return_pct": -0.0
     },
     {
-     "ticker": "STX",
-     "name": "Seagate Technology Holdings plc",
-     "return_pct": 11.14
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "ONTO",
+     "name": "Onto Innovation Inc.",
+     "return_pct": -0.0
     },
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": 4.78
-    },
-    {
-     "ticker": "VIAV",
-     "name": "Viavi Solutions Inc.",
-     "return_pct": 11.03
+     "return_pct": -0.0
     },
     {
      "ticker": "WDC",
      "name": "Western Digital Corporation",
-     "return_pct": 9.27
+     "return_pct": -0.0
     }
    ]
   },

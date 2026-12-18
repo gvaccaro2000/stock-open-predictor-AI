@@ -33,15 +33,15 @@
   },
   {
    "rank": 6,
-   "ticker": "ONTO",
-   "name": "Onto Innovation Inc.",
-   "price": 194.26
-  },
-  {
-   "rank": 7,
    "ticker": "ECG",
    "name": "Everus Construction Group, Inc.",
    "price": 90.17
+  },
+  {
+   "rank": 7,
+   "ticker": "ONTO",
+   "name": "Onto Innovation Inc.",
+   "price": 194.26
   },
   {
    "rank": 8,
