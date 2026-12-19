@@ -1,4 +1,53 @@
 {
  "as_of_date": "2026-12-18",
- "picks": []
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 96.55
+  },
+  {
+   "rank": 2,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 318.27
+  },
+  {
+   "rank": 3,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 217.62
+  },
+  {
+   "rank": 4,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.42
+  },
+  {
+   "rank": 5,
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 13.22
+  },
+  {
+   "rank": 6,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 380.03
+  },
+  {
+   "rank": 7,
+   "ticker": "ONTO",
+   "name": "Onto Innovation Inc.",
+   "price": 194.26
+  },
+  {
+   "rank": 8,
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 90.17
+  }
+ ]
 }
