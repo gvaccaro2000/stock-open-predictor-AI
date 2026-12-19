@@ -1,54 +1,54 @@
 {
- "updated_at": "2026-12-18T16:36-05:00",
+ "updated_at": "2026-12-18T19:39-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-18",
    "days": 0,
    "n": 8,
-   "avg_return_pct": -1.65,
+   "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
    "beat_spy": false,
-   "winners": 1,
+   "winners": 0,
    "picks": [
-    {
-     "ticker": "SNDK",
-     "name": "Sandisk Corporation",
-     "return_pct": -4.38
-    },
     {
      "ticker": "STRL",
      "name": "Sterling Infrastructure, Inc.",
-     "return_pct": -0.44
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "SNDK",
+     "name": "Sandisk Corporation",
+     "return_pct": -0.0
     },
     {
      "ticker": "MKSI",
      "name": "MKS Inc.",
-     "return_pct": -2.0
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": -0.0
     },
     {
      "ticker": "CDE",
      "name": "Coeur Mining, Inc.",
-     "return_pct": 1.45
+     "return_pct": 0.0
     },
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": -0.61
+     "return_pct": 0.0
     },
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": -0.26
-    },
-    {
-     "ticker": "ONTO",
-     "name": "Onto Innovation Inc.",
-     "return_pct": -3.03
+     "return_pct": 0.0
     },
     {
      "ticker": "WDC",
      "name": "Western Digital Corporation",
-     "return_pct": -3.93
+     "return_pct": 0.0
     }
    ]
   },
