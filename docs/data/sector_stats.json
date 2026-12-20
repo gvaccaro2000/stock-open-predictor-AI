@@ -1,79 +1,79 @@
 {
- "as_of_date": "2026-12-13",
+ "as_of_date": "2026-12-20",
  "sectors": {
   "Basic Materials": {
-   "forward_pe": 13.34,
-   "ev_ebitda": 9.21,
-   "op_margin": 14.39,
-   "roe": 10.28,
-   "rev_growth": 11.9
+   "forward_pe": 12.73,
+   "ev_ebitda": 9.26,
+   "op_margin": 14.55,
+   "roe": 10.3,
+   "rev_growth": 12.0
   },
   "Communication Services": {
-   "forward_pe": 14.21,
-   "ev_ebitda": 11.14,
+   "forward_pe": 12.85,
+   "ev_ebitda": 10.28,
    "op_margin": 22.3,
-   "roe": 38.01,
-   "rev_growth": 18.9
+   "roe": 44.29,
+   "rev_growth": 22.3
   },
   "Consumer Cyclical": {
-   "forward_pe": 13.32,
-   "ev_ebitda": 11.5,
+   "forward_pe": 13.02,
+   "ev_ebitda": 11.13,
    "op_margin": 11.78,
-   "roe": 18.92,
-   "rev_growth": 4.9
+   "roe": 18.41,
+   "rev_growth": 4.95
   },
   "Consumer Defensive": {
-   "forward_pe": 18.38,
-   "ev_ebitda": 13.73,
-   "op_margin": 11.21,
-   "roe": 16.22,
-   "rev_growth": 6.7
+   "forward_pe": 17.31,
+   "ev_ebitda": 13.89,
+   "op_margin": 11.53,
+   "roe": 14.56,
+   "rev_growth": 6.05
   },
   "Energy": {
-   "forward_pe": 10.8,
+   "forward_pe": 10.65,
    "ev_ebitda": 5.61,
-   "op_margin": 25.21,
-   "roe": 15.12,
-   "rev_growth": 17.1
+   "op_margin": 24.61,
+   "roe": 16.25,
+   "rev_growth": 15.8
   },
   "Financial Services": {
-   "forward_pe": 9.09,
-   "ev_ebitda": 9.99,
+   "forward_pe": 9.03,
+   "ev_ebitda": 10.01,
    "op_margin": 34.21,
    "roe": 13.24,
    "rev_growth": 8.55
   },
   "Healthcare": {
-   "forward_pe": 17.54,
-   "ev_ebitda": 14.92,
-   "op_margin": 15.31,
-   "roe": 13.17,
-   "rev_growth": 8.3
+   "forward_pe": 17.69,
+   "ev_ebitda": 14.97,
+   "op_margin": 15.17,
+   "roe": 12.33,
+   "rev_growth": 8.0
   },
   "Industrials": {
-   "forward_pe": 17.78,
-   "ev_ebitda": 14.44,
-   "op_margin": 13.33,
+   "forward_pe": 17.8,
+   "ev_ebitda": 14.36,
+   "op_margin": 13.17,
    "roe": 16.14,
    "rev_growth": 11.95
   },
   "Real Estate": {
-   "forward_pe": 31.98,
-   "ev_ebitda": 17.35,
-   "op_margin": 25.4,
-   "roe": 7.64,
+   "forward_pe": 30.56,
+   "ev_ebitda": 17.27,
+   "op_margin": 26.07,
+   "roe": 7.5,
    "rev_growth": 7.2
   },
   "Technology": {
-   "forward_pe": 16.22,
-   "ev_ebitda": 18.51,
-   "op_margin": 15.27,
-   "roe": 18.7,
+   "forward_pe": 17.17,
+   "ev_ebitda": 19.11,
+   "op_margin": 15.01,
+   "roe": 18.29,
    "rev_growth": 15.65
   },
   "Utilities": {
-   "forward_pe": 17.61,
-   "ev_ebitda": 12.75,
+   "forward_pe": 17.67,
+   "ev_ebitda": 12.72,
    "op_margin": 24.27,
    "roe": 9.93,
    "rev_growth": 8.15

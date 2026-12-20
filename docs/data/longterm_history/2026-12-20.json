@@ -1,0 +1,77 @@
+{
+ "as_of_date": "2026-12-20",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "BGC",
+   "name": "BGC Group, Inc.",
+   "price": 10.69
+  },
+  {
+   "rank": 2,
+   "ticker": "HALO",
+   "name": "Halozyme Therapeutics, Inc.",
+   "price": 101.92
+  },
+  {
+   "rank": 3,
+   "ticker": "JAZZ",
+   "name": "Jazz Pharmaceuticals plc",
+   "price": 239.38
+  },
+  {
+   "rank": 4,
+   "ticker": "DAR",
+   "name": "Darling Ingredients Inc.",
+   "price": 48.16
+  },
+  {
+   "rank": 5,
+   "ticker": "EQH",
+   "name": "Equitable Holdings, Inc.",
+   "price": 49.28
+  },
+  {
+   "rank": 6,
+   "ticker": "HRB",
+   "name": "H&R Block, Inc.",
+   "price": 47.57
+  },
+  {
+   "rank": 7,
+   "ticker": "ETSY",
+   "name": "Etsy, Inc.",
+   "price": 74.09
+  },
+  {
+   "rank": 8,
+   "ticker": "CENX",
+   "name": "Century Aluminum Company",
+   "price": 26.87
+  },
+  {
+   "rank": 9,
+   "ticker": "GFF",
+   "name": "Griffon Corporation",
+   "price": 94.44
+  },
+  {
+   "rank": 10,
+   "ticker": "CHRD",
+   "name": "Chord Energy Corporation",
+   "price": 119.72
+  },
+  {
+   "rank": 11,
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "price": 40.28
+  },
+  {
+   "rank": 12,
+   "ticker": "CRGY",
+   "name": "Crescent Energy Company",
+   "price": 9.84
+  }
+ ]
+}
