@@ -1,20 +1,15 @@
 {
- "updated_at": "2026-12-21T22:37-05:00",
+ "updated_at": "2026-12-22T02:38-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-20",
-   "days": 1,
-   "n": 12,
-   "avg_return_pct": 1.01,
+   "days": 2,
+   "n": 11,
+   "avg_return_pct": 1.15,
    "spy_return_pct": 0.56,
    "beat_spy": true,
    "winners": 9,
    "picks": [
-    {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -0.47
-    },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
@@ -74,9 +69,9 @@
   },
   {
    "as_of_date": "2026-12-13",
-   "days": 8,
-   "n": 12,
-   "avg_return_pct": 1.0,
+   "days": 9,
+   "n": 11,
+   "avg_return_pct": 1.49,
    "spy_return_pct": 4.05,
    "beat_spy": false,
    "winners": 7,
@@ -105,11 +100,6 @@
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
      "return_pct": 2.46
-    },
-    {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -4.4
     },
     {
      "ticker": "JAZZ",
@@ -145,9 +135,9 @@
   },
   {
    "as_of_date": "2026-12-06",
-   "days": 15,
-   "n": 12,
-   "avg_return_pct": -2.93,
+   "days": 16,
+   "n": 11,
+   "avg_return_pct": -2.77,
    "spy_return_pct": 0.79,
    "beat_spy": false,
    "winners": 3,
@@ -193,11 +183,6 @@
      "return_pct": 4.82
     },
     {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -4.74
-    },
-    {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
      "return_pct": -8.02
@@ -216,11 +201,11 @@
   },
   {
    "as_of_date": "2026-11-29",
-   "days": 22,
-   "n": 12,
-   "avg_return_pct": 0.35,
+   "days": 23,
+   "n": 11,
+   "avg_return_pct": 1.22,
    "spy_return_pct": 0.76,
-   "beat_spy": false,
+   "beat_spy": true,
    "winners": 4,
    "picks": [
     {
@@ -259,11 +244,6 @@
      "return_pct": -3.34
     },
     {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -9.22
-    },
-    {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
      "return_pct": -9.01
@@ -287,9 +267,9 @@
   },
   {
    "as_of_date": "2026-11-22",
-   "days": 29,
-   "n": 12,
-   "avg_return_pct": 4.33,
+   "days": 30,
+   "n": 11,
+   "avg_return_pct": 4.99,
    "spy_return_pct": 6.39,
    "beat_spy": false,
    "winners": 7,
@@ -303,11 +283,6 @@
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
      "return_pct": 3.44
-    },
-    {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -2.92
     },
     {
      "ticker": "DAR",
@@ -358,11 +333,11 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 35,
-   "n": 12,
-   "avg_return_pct": -0.89,
+   "days": 36,
+   "n": 11,
+   "avg_return_pct": -0.6,
    "spy_return_pct": -0.82,
-   "beat_spy": false,
+   "beat_spy": true,
    "winners": 5,
    "picks": [
     {
@@ -401,11 +376,6 @@
      "return_pct": 7.4
     },
     {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -4.14
-    },
-    {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
      "return_pct": 9.43
@@ -429,9 +399,9 @@
   },
   {
    "as_of_date": "2026-11-15",
-   "days": 36,
-   "n": 12,
-   "avg_return_pct": -2.64,
+   "days": 37,
+   "n": 11,
+   "avg_return_pct": -2.51,
    "spy_return_pct": -2.72,
    "beat_spy": true,
    "winners": 4,
@@ -455,11 +425,6 @@
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
      "return_pct": -0.92
-    },
-    {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -4.14
     },
     {
      "ticker": "IESC",
@@ -500,9 +465,9 @@
   },
   {
    "as_of_date": "2026-11-13",
-   "days": 38,
-   "n": 12,
-   "avg_return_pct": -3.22,
+   "days": 39,
+   "n": 11,
+   "avg_return_pct": -3.11,
    "spy_return_pct": -2.72,
    "beat_spy": false,
    "winners": 5,
@@ -521,11 +486,6 @@
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
      "return_pct": -0.44
-    },
-    {
-     "ticker": "BGC",
-     "name": "BGC Group, Inc.",
-     "return_pct": -4.49
     },
     {
      "ticker": "CENX",

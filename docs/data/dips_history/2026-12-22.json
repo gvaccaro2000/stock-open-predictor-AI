@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-22",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 91.85
+  },
+  {
+   "rank": 2,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 310.1
+  },
+  {
+   "rank": 3,
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 207.19
+  },
+  {
+   "rank": 4,
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 800.0
+  },
+  {
+   "rank": 5,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.5
+  },
+  {
+   "rank": 6,
+   "ticker": "ONTO",
+   "name": "Onto Innovation Inc.",
+   "price": 183.84
+  },
+  {
+   "rank": 7,
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 13.6
+  },
+  {
+   "rank": 8,
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "price": 195.08
+  }
+ ]
+}
