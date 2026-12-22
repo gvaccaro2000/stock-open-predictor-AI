@@ -27,15 +27,15 @@
   },
   {
    "rank": 5,
-   "ticker": "CDE",
-   "name": "Coeur Mining, Inc.",
-   "price": 12.5
-  },
-  {
-   "rank": 6,
    "ticker": "ONTO",
    "name": "Onto Innovation Inc.",
    "price": 183.84
+  },
+  {
+   "rank": 6,
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.5
   },
   {
    "rank": 7,
