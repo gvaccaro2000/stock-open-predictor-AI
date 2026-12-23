@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:37:19.852120-05:00",
+  "generated_at": "2026-12-23T14:42:22.467912-05:00",
   "trading_date": "2026-12-23",
   "universe_size": 3,
   "has_premarket_data": true,
@@ -285,30 +285,30 @@
       {
         "ticker": "QQQ",
         "name": "Nasdaq 100",
-        "gap_pct": -0.46
+        "gap_pct": -0.44
       },
       {
         "ticker": "IWM",
         "name": "Small caps (Russell 2000)",
-        "gap_pct": -0.43
+        "gap_pct": -0.42
       }
     ],
-    "vix": 15.85,
-    "vix_change": -1.15,
+    "vix": 15.86,
+    "vix_change": -1.14,
     "us10y": 5.03,
     "us10y_change": 0.02,
     "sectors": {
-      "Energy": 1.82,
+      "Energy": 1.72,
       "Real Estate": 1.39,
-      "Consumer Staples": 1.16,
-      "Communication Services": 1.13,
-      "Utilities": 1.06,
-      "Financials": 0.99,
-      "Health Care": 0.93,
+      "Consumer Staples": 1.18,
+      "Communication Services": 1.15,
+      "Utilities": 1.09,
+      "Financials": 0.98,
+      "Health Care": 0.95,
       "Industrials": 0.79,
-      "Materials": 0.64,
-      "Consumer Discretionary": 0.6,
-      "Information Technology": -1.6
+      "Materials": 0.67,
+      "Consumer Discretionary": 0.58,
+      "Information Technology": -1.54
     }
   },
   "news_enabled": false,
@@ -319,16 +319,16 @@
       "rank": 1,
       "ticker": "WLY",
       "name": "John Wiley & Sons",
-      "score": 26,
-      "raw_score": -0.597,
+      "score": 28,
+      "raw_score": -0.56,
       "expected_after_open_pct": 0.08,
       "model_pct": 0.083,
       "adjust_pct": 0.0,
       "strength": "Moderate",
       "adjustments": [],
       "prev_close": 46.15,
-      "premarket_price": 45.81,
-      "premarket_gap_pct": -0.74,
+      "premarket_price": 45.87,
+      "premarket_gap_pct": -0.61,
       "momentum_5d_pct": 1.74,
       "trend_vs_ma50_pct": -6.58,
       "rsi_14": 44.5,
@@ -540,10 +540,10 @@
         "ma200_now": 46.14
       },
       "premarket_rvol": 0.3,
-      "premarket_dollar_vol": 3593199.0,
-      "rel_strength_pct": -1.86,
+      "premarket_dollar_vol": 3692535.0,
+      "rel_strength_pct": -1.76,
       "atr": 2.14,
-      "gap_atr": -0.16,
+      "gap_atr": -0.13,
       "levels": {
         "prev_close": 46.15,
         "prev_high": 46.72,
@@ -568,16 +568,16 @@
       "rank": 2,
       "ticker": "HUBB",
       "name": "Hubbell",
-      "score": 89,
-      "raw_score": 0.777,
+      "score": 90,
+      "raw_score": 0.779,
       "expected_after_open_pct": -0.04,
-      "model_pct": -0.038,
+      "model_pct": -0.041,
       "adjust_pct": 0.0,
       "strength": "Weak",
       "adjustments": [],
       "prev_close": 432.31,
-      "premarket_price": 440.24,
-      "premarket_gap_pct": 1.83,
+      "premarket_price": 440.37,
+      "premarket_gap_pct": 1.86,
       "momentum_5d_pct": 4.95,
       "trend_vs_ma50_pct": -1.16,
       "rsi_14": 49.7,
@@ -789,10 +789,10 @@
         "ma200_now": 473.02
       },
       "premarket_rvol": 0.9,
-      "premarket_dollar_vol": 81150318.0,
-      "rel_strength_pct": 1.04,
+      "premarket_dollar_vol": 82123279.0,
+      "rel_strength_pct": 1.07,
       "atr": 12.55,
-      "gap_atr": 0.63,
+      "gap_atr": 0.64,
       "levels": {
         "prev_close": 432.31,
         "prev_high": 436.42,
@@ -802,8 +802,8 @@
         "high_20d": 456.79,
         "low_20d": 405.39
       },
-      "summary": "Up 1.8% before the open: jumps like this have tended to continue after the open. 50-day average below the 200-day (long-term downtrend): historically a good sign for the rest of the day. Caution: rising more than its sector before the open: historically a bad sign for the rest of the day.",
-      "why_short": "Up 1.8% before the open, and such moves tend to continue. 50-day average below the 200-day (long-term downtrend). Caution: rising more than its sector before the open.",
+      "summary": "Up 1.9% before the open: jumps like this have tended to continue after the open. 50-day average below the 200-day (long-term downtrend): historically a good sign for the rest of the day. Caution: rising more than its sector before the open: historically a bad sign for the rest of the day.",
+      "why_short": "Up 1.9% before the open, and such moves tend to continue. 50-day average below the 200-day (long-term downtrend). Caution: rising more than its sector before the open.",
       "reasons": [
         {
           "text": "Rising more than its sector before the open: historically a bad sign for the rest of the day",
@@ -811,7 +811,7 @@
           "kind": "model"
         },
         {
-          "text": "Up 1.8% before the open: jumps like this have tended to continue after the open",
+          "text": "Up 1.9% before the open: jumps like this have tended to continue after the open",
           "impact": "positive",
           "kind": "model"
         },
@@ -832,16 +832,16 @@
       "rank": 3,
       "ticker": "ADEA",
       "name": "Adeia",
-      "score": 38,
-      "raw_score": -0.207,
-      "expected_after_open_pct": -0.06,
-      "model_pct": -0.055,
+      "score": 39,
+      "raw_score": -0.178,
+      "expected_after_open_pct": -0.07,
+      "model_pct": -0.067,
       "adjust_pct": 0.0,
       "strength": "Weak",
       "adjustments": [],
       "prev_close": 17.69,
-      "premarket_price": 17.6,
-      "premarket_gap_pct": -0.51,
+      "premarket_price": 17.62,
+      "premarket_gap_pct": -0.4,
       "momentum_5d_pct": 9.7,
       "trend_vs_ma50_pct": 0.89,
       "rsi_14": 57.4,
@@ -1053,10 +1053,10 @@
         "ma200_now": 24.88
       },
       "premarket_rvol": 0.6,
-      "premarket_dollar_vol": 5922075.0,
-      "rel_strength_pct": 1.09,
+      "premarket_dollar_vol": 5970416.0,
+      "rel_strength_pct": 1.14,
       "atr": 0.74,
-      "gap_atr": -0.12,
+      "gap_atr": -0.1,
       "levels": {
         "prev_close": 17.69,
         "prev_high": 17.73,
@@ -1066,8 +1066,8 @@
         "high_20d": 18.2,
         "low_20d": 12.75
       },
-      "summary": "Several small positive signs.",
-      "why_short": "Small positive signs only.",
+      "summary": "48% below its 52-week high: historically a good sign for the rest of the day.",
+      "why_short": "48% below its 52-week high.",
       "reasons": [
         {
           "text": "Rising more than its sector before the open: historically a bad sign for the rest of the day",
@@ -1077,6 +1077,11 @@
         {
           "text": "Up 9.7% over the last 5 days: historically a bad sign for the rest of the day",
           "impact": "negative",
+          "kind": "model"
+        },
+        {
+          "text": "48% below its 52-week high: historically a good sign for the rest of the day",
+          "impact": "positive",
           "kind": "model"
         }
       ],
