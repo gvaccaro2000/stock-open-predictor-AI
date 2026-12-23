@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-22T21:59-05:00",
+ "updated_at": "2026-12-23T02:22-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-20",
-   "days": 2,
+   "days": 3,
    "n": 12,
    "avg_return_pct": 1.01,
    "spy_return_pct": 0.56,
@@ -74,7 +74,7 @@
   },
   {
    "as_of_date": "2026-12-13",
-   "days": 9,
+   "days": 10,
    "n": 12,
    "avg_return_pct": 1.0,
    "spy_return_pct": 4.05,
@@ -145,7 +145,7 @@
   },
   {
    "as_of_date": "2026-12-06",
-   "days": 16,
+   "days": 17,
    "n": 12,
    "avg_return_pct": -2.93,
    "spy_return_pct": 0.79,
@@ -216,9 +216,9 @@
   },
   {
    "as_of_date": "2026-11-29",
-   "days": 23,
-   "n": 12,
-   "avg_return_pct": 0.35,
+   "days": 24,
+   "n": 11,
+   "avg_return_pct": 0.69,
    "spy_return_pct": 0.76,
    "beat_spy": false,
    "winners": 4,
@@ -254,11 +254,6 @@
      "return_pct": 2.59
     },
     {
-     "ticker": "PBI",
-     "name": "Pitney Bowes Inc.",
-     "return_pct": -3.34
-    },
-    {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
      "return_pct": -9.22
@@ -287,7 +282,7 @@
   },
   {
    "as_of_date": "2026-11-22",
-   "days": 30,
+   "days": 31,
    "n": 12,
    "avg_return_pct": 4.33,
    "spy_return_pct": 6.39,
@@ -358,11 +353,11 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 36,
-   "n": 12,
-   "avg_return_pct": -0.89,
+   "days": 37,
+   "n": 11,
+   "avg_return_pct": -0.65,
    "spy_return_pct": -0.82,
-   "beat_spy": false,
+   "beat_spy": true,
    "winners": 5,
    "picks": [
     {
@@ -384,11 +379,6 @@
      "ticker": "CENX",
      "name": "Century Aluminum Company",
      "return_pct": -17.81
-    },
-    {
-     "ticker": "PBI",
-     "name": "Pitney Bowes Inc.",
-     "return_pct": -3.53
     },
     {
      "ticker": "LQDA",
@@ -429,7 +419,7 @@
   },
   {
    "as_of_date": "2026-11-15",
-   "days": 37,
+   "days": 38,
    "n": 12,
    "avg_return_pct": -2.64,
    "spy_return_pct": -2.72,
@@ -500,7 +490,7 @@
   },
   {
    "as_of_date": "2026-11-13",
-   "days": 39,
+   "days": 40,
    "n": 12,
    "avg_return_pct": -3.22,
    "spy_return_pct": -2.72,
