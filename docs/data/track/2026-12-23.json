@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-23",
+ "model": "lgbm-v2",
+ "spy_open_to_close_pct": 0.814,
+ "top10": {
+  "n": 1,
+  "avg_open_to_close_pct": 5.897,
+  "avg_entry_to_close_pct": 4.822,
+  "hit_rate": 1.0
+ },
+ "all_picks": {
+  "n": 1,
+  "avg_open_to_close_pct": 5.897,
+  "avg_entry_to_close_pct": 4.822,
+  "hit_rate": 1.0
+ },
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "UA",
+   "name": "Under Armour (Class C)",
+   "expected_pct": -0.01,
+   "premarket_gap_pct": 1.29,
+   "premarket_price": 3.94,
+   "open": 3.9,
+   "close": 4.13,
+   "open_to_close_pct": 5.897,
+   "entry_to_close_pct": 4.822
+  }
+ ]
+}
