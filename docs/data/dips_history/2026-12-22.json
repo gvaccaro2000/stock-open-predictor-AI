@@ -3,51 +3,51 @@
  "picks": [
   {
    "rank": 1,
-   "ticker": "STRL",
-   "name": "Sterling Infrastructure, Inc.",
-   "price": 295.22
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 91.85
   },
   {
    "rank": 2,
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "price": 773.91
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 310.1
   },
   {
    "rank": 3,
-   "ticker": "RSI",
-   "name": "Rush Street Interactive, Inc.",
-   "price": 12.97
+   "ticker": "MKSI",
+   "name": "MKS Inc.",
+   "price": 207.19
   },
   {
    "rank": 4,
-   "ticker": "VIAV",
-   "name": "Viavi Solutions Inc.",
-   "price": 34.1
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 800.0
   },
   {
    "rank": 5,
-   "ticker": "VRT",
-   "name": "Vertiv Holdings Co",
-   "price": 181.71
+   "ticker": "ONTO",
+   "name": "Onto Innovation Inc.",
+   "price": 183.84
   },
   {
    "rank": 6,
-   "ticker": "ECG",
-   "name": "Everus Construction Group, Inc.",
-   "price": 90.27
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 13.6
   },
   {
    "rank": 7,
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings plc",
-   "price": 588.95
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "price": 12.5
   },
   {
    "rank": 8,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 351.5
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "price": 195.08
   }
  ]
 }
