@@ -1,62 +1,62 @@
 {
- "updated_at": "2026-12-23T21:58-05:00",
+ "updated_at": "2026-12-24T02:30-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-23",
-   "days": 0,
+   "days": 1,
    "n": 8,
-   "avg_return_pct": 0.85,
+   "avg_return_pct": 0.48,
    "spy_return_pct": 0.0,
    "beat_spy": true,
-   "winners": 4,
+   "winners": 2,
    "picks": [
     {
      "ticker": "STRL",
      "name": "Sterling Infrastructure, Inc.",
-     "return_pct": 1.03
+     "return_pct": 0.0
     },
     {
      "ticker": "MU",
      "name": "Micron Technology, Inc.",
-     "return_pct": -0.37
+     "return_pct": 0.0
     },
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": 0.0
+     "return_pct": -0.62
     },
     {
      "ticker": "VIAV",
      "name": "Viavi Solutions Inc.",
-     "return_pct": 0.06
+     "return_pct": 0.0
     },
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
+     "return_pct": 1.57
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
      "return_pct": -0.0
     },
     {
      "ticker": "VRT",
      "name": "Vertiv Holdings Co",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "WDC",
-     "name": "Western Digital Corporation",
-     "return_pct": 3.16
-    },
-    {
-     "ticker": "STX",
-     "name": "Seagate Technology Holdings plc",
-     "return_pct": 2.91
+     "return_pct": 2.89
     }
    ]
   },
   {
    "as_of_date": "2026-12-22",
-   "days": 1,
+   "days": 2,
    "n": 8,
-   "avg_return_pct": -4.93,
+   "avg_return_pct": -4.37,
    "spy_return_pct": 0.79,
    "beat_spy": false,
    "winners": 0,
@@ -64,7 +64,7 @@
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": -6.0
+     "return_pct": -4.94
     },
     {
      "ticker": "STRL",
@@ -84,17 +84,17 @@
     {
      "ticker": "ONTO",
      "name": "Onto Innovation Inc.",
-     "return_pct": -8.08
+     "return_pct": -6.76
     },
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": -4.63
+     "return_pct": -5.22
     },
     {
      "ticker": "VRT",
      "name": "Vertiv Holdings Co",
-     "return_pct": -6.85
+     "return_pct": -4.16
     },
     {
      "ticker": "CDE",
@@ -105,9 +105,9 @@
   },
   {
    "as_of_date": "2026-12-19",
-   "days": 4,
+   "days": 5,
    "n": 8,
-   "avg_return_pct": -4.73,
+   "avg_return_pct": -4.32,
    "spy_return_pct": 0.97,
    "beat_spy": false,
    "winners": 1,
@@ -120,7 +120,7 @@
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": -6.48
+     "return_pct": -5.42
     },
     {
      "ticker": "MKSI",
@@ -140,25 +140,25 @@
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": -1.29
+     "return_pct": -1.9
     },
     {
      "ticker": "ONTO",
      "name": "Onto Innovation Inc.",
-     "return_pct": -10.29
+     "return_pct": -9.0
     },
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": 0.37
+     "return_pct": 1.95
     }
    ]
   },
   {
    "as_of_date": "2026-12-18",
-   "days": 5,
+   "days": 6,
    "n": 8,
-   "avg_return_pct": -5.82,
+   "avg_return_pct": -5.42,
    "spy_return_pct": 0.97,
    "beat_spy": false,
    "winners": 2,
@@ -166,7 +166,7 @@
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": -10.57
+     "return_pct": -9.56
     },
     {
      "ticker": "STRL",
@@ -186,7 +186,7 @@
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": -1.89
+     "return_pct": -2.5
     },
     {
      "ticker": "WDC",
@@ -196,20 +196,20 @@
     {
      "ticker": "ONTO",
      "name": "Onto Innovation Inc.",
-     "return_pct": -13.01
+     "return_pct": -11.76
     },
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": 0.11
+     "return_pct": 1.69
     }
    ]
   },
   {
    "as_of_date": "2026-12-17",
-   "days": 6,
+   "days": 7,
    "n": 8,
-   "avg_return_pct": -0.97,
+   "avg_return_pct": -0.7,
    "spy_return_pct": 2.46,
    "beat_spy": false,
    "winners": 3,
@@ -222,7 +222,7 @@
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": -6.16
+     "return_pct": -5.1
     },
     {
      "ticker": "MU",
@@ -237,12 +237,12 @@
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": 4.89
+     "return_pct": 6.54
     },
     {
      "ticker": "RSI",
      "name": "Rush Street Interactive, Inc.",
-     "return_pct": 1.09
+     "return_pct": 0.47
     },
     {
      "ticker": "FICO",
@@ -258,9 +258,9 @@
   },
   {
    "as_of_date": "2026-12-16",
-   "days": 7,
+   "days": 8,
    "n": 8,
-   "avg_return_pct": 0.38,
+   "avg_return_pct": 0.72,
    "spy_return_pct": 5.84,
    "beat_spy": false,
    "winners": 4,
@@ -273,7 +273,7 @@
     {
      "ticker": "SNDK",
      "name": "Sandisk Corporation",
-     "return_pct": -6.16
+     "return_pct": -5.1
     },
     {
      "ticker": "MU",
@@ -293,7 +293,7 @@
     {
      "ticker": "ECG",
      "name": "Everus Construction Group, Inc.",
-     "return_pct": 4.89
+     "return_pct": 6.54
     },
     {
      "ticker": "VIAV",
@@ -309,9 +309,9 @@
   },
   {
    "as_of_date": "2026-12-15",
-   "days": 8,
+   "days": 9,
    "n": 8,
-   "avg_return_pct": 9.06,
+   "avg_return_pct": 9.19,
    "spy_return_pct": 7.01,
    "beat_spy": true,
    "winners": 8,
@@ -354,13 +354,13 @@
     {
      "ticker": "PTCT",
      "name": "PTC Therapeutics, Inc.",
-     "return_pct": 0.12
+     "return_pct": 1.14
     }
    ]
   },
   {
    "as_of_date": "2026-12-14",
-   "days": 9,
+   "days": 10,
    "n": 8,
    "avg_return_pct": 11.51,
    "spy_return_pct": 5.65,
@@ -411,9 +411,9 @@
   },
   {
    "as_of_date": "2026-12-12",
-   "days": 11,
+   "days": 12,
    "n": 8,
-   "avg_return_pct": 7.71,
+   "avg_return_pct": 8.04,
    "spy_return_pct": 4.47,
    "beat_spy": true,
    "winners": 6,
@@ -456,15 +456,15 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 7.24
+     "return_pct": 9.87
     }
    ]
   },
   {
    "as_of_date": "2026-12-11",
-   "days": 12,
+   "days": 13,
    "n": 8,
-   "avg_return_pct": 7.71,
+   "avg_return_pct": 8.04,
    "spy_return_pct": 4.47,
    "beat_spy": true,
    "winners": 6,
@@ -507,15 +507,15 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 7.24
+     "return_pct": 9.87
     }
    ]
   },
   {
    "as_of_date": "2026-12-10",
-   "days": 13,
+   "days": 14,
    "n": 8,
-   "avg_return_pct": 12.58,
+   "avg_return_pct": 12.79,
    "spy_return_pct": 4.74,
    "beat_spy": true,
    "winners": 6,
@@ -538,7 +538,7 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 8.58
+     "return_pct": 11.24
     },
     {
      "ticker": "HL",
@@ -548,7 +548,7 @@
     {
      "ticker": "VCYT",
      "name": "Veracyte, Inc.",
-     "return_pct": 20.76
+     "return_pct": 18.45
     },
     {
      "ticker": "RMBS",
@@ -558,13 +558,13 @@
     {
      "ticker": "RDDT",
      "name": "Reddit, Inc.",
-     "return_pct": 22.14
+     "return_pct": 23.46
     }
    ]
   },
   {
    "as_of_date": "2026-12-09",
-   "days": 14,
+   "days": 15,
    "n": 8,
    "avg_return_pct": 4.07,
    "spy_return_pct": 1.67,
@@ -615,9 +615,9 @@
   },
   {
    "as_of_date": "2026-12-08",
-   "days": 15,
+   "days": 16,
    "n": 8,
-   "avg_return_pct": 8.5,
+   "avg_return_pct": 8.83,
    "spy_return_pct": 1.72,
    "beat_spy": true,
    "winners": 5,
@@ -650,7 +650,7 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 8.36
+     "return_pct": 11.02
     },
     {
      "ticker": "HL",
@@ -666,9 +666,9 @@
   },
   {
    "as_of_date": "2026-12-07",
-   "days": 16,
+   "days": 17,
    "n": 8,
-   "avg_return_pct": 9.31,
+   "avg_return_pct": 9.61,
    "spy_return_pct": 2.18,
    "beat_spy": true,
    "winners": 6,
@@ -696,7 +696,7 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 8.39
+     "return_pct": 11.05
     },
     {
      "ticker": "HL",
@@ -711,15 +711,15 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 27.9
+     "return_pct": 27.62
     }
    ]
   },
   {
    "as_of_date": "2026-12-05",
-   "days": 18,
+   "days": 19,
    "n": 8,
-   "avg_return_pct": 4.49,
+   "avg_return_pct": 4.23,
    "spy_return_pct": 1.2,
    "beat_spy": true,
    "winners": 5,
@@ -732,7 +732,7 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 5.71
+     "return_pct": 8.31
     },
     {
      "ticker": "CELH",
@@ -742,7 +742,7 @@
     {
      "ticker": "VCYT",
      "name": "Veracyte, Inc.",
-     "return_pct": 18.04
+     "return_pct": 15.78
     },
     {
      "ticker": "CIEN",
@@ -762,13 +762,13 @@
     {
      "ticker": "MTSI",
      "name": "MACOM Technology Solutions Holdings, Inc.",
-     "return_pct": 13.02
+     "return_pct": 10.63
     }
    ]
   },
   {
    "as_of_date": "2026-12-03",
-   "days": 20,
+   "days": 21,
    "n": 8,
    "avg_return_pct": 9.27,
    "spy_return_pct": -0.32,
@@ -783,17 +783,17 @@
     {
      "ticker": "VCYT",
      "name": "Veracyte, Inc.",
-     "return_pct": 15.85
+     "return_pct": 13.63
     },
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 1.66
+     "return_pct": 4.15
     },
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 17.81
+     "return_pct": 17.55
     },
     {
      "ticker": "RRX",
@@ -819,9 +819,9 @@
   },
   {
    "as_of_date": "2026-12-02",
-   "days": 21,
+   "days": 22,
    "n": 8,
-   "avg_return_pct": 2.33,
+   "avg_return_pct": 2.7,
    "spy_return_pct": -0.27,
    "beat_spy": true,
    "winners": 4,
@@ -829,7 +829,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -7.47
+     "return_pct": -7.03
     },
     {
      "ticker": "FIX",
@@ -844,7 +844,7 @@
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": 1.66
+     "return_pct": 4.15
     },
     {
      "ticker": "CELH",
@@ -870,12 +870,12 @@
   },
   {
    "as_of_date": "2026-12-01",
-   "days": 22,
+   "days": 23,
    "n": 8,
-   "avg_return_pct": -1.62,
+   "avg_return_pct": -1.11,
    "spy_return_pct": -0.3,
    "beat_spy": false,
-   "winners": 3,
+   "winners": 4,
    "picks": [
     {
      "ticker": "MKSI",
@@ -885,7 +885,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -7.27
+     "return_pct": -6.83
     },
     {
      "ticker": "FIX",
@@ -905,12 +905,12 @@
     {
      "ticker": "ONTO",
      "name": "Onto Innovation Inc.",
-     "return_pct": -14.55
+     "return_pct": -13.32
     },
     {
      "ticker": "NVT",
      "name": "nVent Electric plc",
-     "return_pct": -0.1
+     "return_pct": 2.35
     },
     {
      "ticker": "CALX",
@@ -921,9 +921,9 @@
   },
   {
    "as_of_date": "2026-11-30",
-   "days": 23,
+   "days": 24,
    "n": 8,
-   "avg_return_pct": 4.07,
+   "avg_return_pct": 4.29,
    "spy_return_pct": 0.53,
    "beat_spy": true,
    "winners": 5,
@@ -946,7 +946,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -6.04
+     "return_pct": -5.59
     },
     {
      "ticker": "CELH",
@@ -966,15 +966,15 @@
     {
      "ticker": "ONTO",
      "name": "Onto Innovation Inc.",
-     "return_pct": -10.8
+     "return_pct": -9.52
     }
    ]
   },
   {
    "as_of_date": "2026-11-28",
-   "days": 25,
+   "days": 26,
    "n": 8,
-   "avg_return_pct": 4.38,
+   "avg_return_pct": 4.45,
    "spy_return_pct": 1.17,
    "beat_spy": true,
    "winners": 6,
@@ -982,7 +982,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -6.02
+     "return_pct": -5.57
     },
     {
      "ticker": "FIX",
@@ -997,12 +997,12 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 24.65
+     "return_pct": 24.37
     },
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -5.76
+     "return_pct": -5.42
     },
     {
      "ticker": "CALX",
@@ -1023,9 +1023,9 @@
   },
   {
    "as_of_date": "2026-11-27",
-   "days": 26,
+   "days": 27,
    "n": 8,
-   "avg_return_pct": 4.38,
+   "avg_return_pct": 4.45,
    "spy_return_pct": 1.17,
    "beat_spy": true,
    "winners": 6,
@@ -1033,7 +1033,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -6.02
+     "return_pct": -5.57
     },
     {
      "ticker": "FIX",
@@ -1048,12 +1048,12 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 24.65
+     "return_pct": 24.37
     },
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -5.76
+     "return_pct": -5.42
     },
     {
      "ticker": "CALX",
@@ -1074,17 +1074,17 @@
   },
   {
    "as_of_date": "2026-11-26",
-   "days": 27,
+   "days": 28,
    "n": 8,
-   "avg_return_pct": 2.83,
+   "avg_return_pct": 2.63,
    "spy_return_pct": 2.81,
-   "beat_spy": true,
-   "winners": 4,
+   "beat_spy": false,
+   "winners": 3,
    "picks": [
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -3.95
+     "return_pct": -3.49
     },
     {
      "ticker": "LVS",
@@ -1094,12 +1094,12 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 31.31
+     "return_pct": 31.02
     },
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -5.0
+     "return_pct": -4.65
     },
     {
      "ticker": "CALX",
@@ -1109,7 +1109,7 @@
     {
      "ticker": "AMTM",
      "name": "Amentum Holdings, Inc.",
-     "return_pct": 2.09
+     "return_pct": -0.04
     },
     {
      "ticker": "XYL",
@@ -1125,17 +1125,17 @@
   },
   {
    "as_of_date": "2026-11-25",
-   "days": 28,
+   "days": 29,
    "n": 8,
-   "avg_return_pct": 3.9,
+   "avg_return_pct": 3.43,
    "spy_return_pct": 2.81,
    "beat_spy": true,
-   "winners": 5,
+   "winners": 4,
    "picks": [
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -3.95
+     "return_pct": -3.49
     },
     {
      "ticker": "LVS",
@@ -1145,7 +1145,7 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 31.31
+     "return_pct": 31.02
     },
     {
      "ticker": "CALX",
@@ -1155,17 +1155,17 @@
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -5.0
+     "return_pct": -4.65
     },
     {
      "ticker": "PSN",
      "name": "Parsons Corporation",
-     "return_pct": 6.93
+     "return_pct": 4.77
     },
     {
      "ticker": "AMTM",
      "name": "Amentum Holdings, Inc.",
-     "return_pct": 2.09
+     "return_pct": -0.04
     },
     {
      "ticker": "XYL",
@@ -1176,9 +1176,9 @@
   },
   {
    "as_of_date": "2026-11-24",
-   "days": 29,
+   "days": 30,
    "n": 8,
-   "avg_return_pct": 7.8,
+   "avg_return_pct": 7.59,
    "spy_return_pct": 2.51,
    "beat_spy": true,
    "winners": 5,
@@ -1186,7 +1186,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -0.77
+     "return_pct": -0.3
     },
     {
      "ticker": "LVS",
@@ -1196,12 +1196,12 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 30.57
+     "return_pct": 30.27
     },
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -4.9
+     "return_pct": -4.56
     },
     {
      "ticker": "CALX",
@@ -1211,7 +1211,7 @@
     {
      "ticker": "AMTM",
      "name": "Amentum Holdings, Inc.",
-     "return_pct": 2.34
+     "return_pct": 0.2
     },
     {
      "ticker": "XYL",
@@ -1227,9 +1227,9 @@
   },
   {
    "as_of_date": "2026-11-23",
-   "days": 30,
+   "days": 31,
    "n": 8,
-   "avg_return_pct": 3.75,
+   "avg_return_pct": 3.81,
    "spy_return_pct": 2.01,
    "beat_spy": true,
    "winners": 5,
@@ -1237,7 +1237,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -2.37
+     "return_pct": -1.9
     },
     {
      "ticker": "FIX",
@@ -1252,7 +1252,7 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 33.08
+     "return_pct": 32.78
     },
     {
      "ticker": "CALX",
@@ -1267,7 +1267,7 @@
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -6.53
+     "return_pct": -6.19
     },
     {
      "ticker": "VC",
@@ -1278,17 +1278,17 @@
   },
   {
    "as_of_date": "2026-11-21",
-   "days": 32,
+   "days": 33,
    "n": 8,
-   "avg_return_pct": 5.68,
+   "avg_return_pct": 6.28,
    "spy_return_pct": 6.82,
    "beat_spy": false,
-   "winners": 3,
+   "winners": 4,
    "picks": [
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 42.87
+     "return_pct": 42.55
     },
     {
      "ticker": "LVS",
@@ -1298,7 +1298,7 @@
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -6.45
+     "return_pct": -6.11
     },
     {
      "ticker": "PATK",
@@ -1313,7 +1313,7 @@
     {
      "ticker": "WING",
      "name": "Wingstop Inc.",
-     "return_pct": -0.56
+     "return_pct": 6.55
     },
     {
      "ticker": "UFPI",
@@ -1323,15 +1323,15 @@
     {
      "ticker": "PSN",
      "name": "Parsons Corporation",
-     "return_pct": 13.79
+     "return_pct": 11.49
     }
    ]
   },
   {
    "as_of_date": "2026-11-19",
-   "days": 34,
+   "days": 35,
    "n": 8,
-   "avg_return_pct": 2.3,
+   "avg_return_pct": 2.37,
    "spy_return_pct": 2.93,
    "beat_spy": false,
    "winners": 4,
@@ -1344,7 +1344,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -2.63
+     "return_pct": -2.16
     },
     {
      "ticker": "LKQ",
@@ -1364,7 +1364,7 @@
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -11.91
+     "return_pct": -11.59
     },
     {
      "ticker": "VC",
@@ -1374,15 +1374,15 @@
     {
      "ticker": "APP",
      "name": "AppLovin Corporation",
-     "return_pct": 27.29
+     "return_pct": 27.01
     }
    ]
   },
   {
    "as_of_date": "2026-11-18",
-   "days": 35,
+   "days": 36,
    "n": 8,
-   "avg_return_pct": -3.12,
+   "avg_return_pct": -3.06,
    "spy_return_pct": 0.91,
    "beat_spy": false,
    "winners": 2,
@@ -1400,7 +1400,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -2.63
+     "return_pct": -2.16
     },
     {
      "ticker": "LKQ",
@@ -1431,9 +1431,9 @@
   },
   {
    "as_of_date": "2026-11-17",
-   "days": 36,
+   "days": 37,
    "n": 8,
-   "avg_return_pct": -1.14,
+   "avg_return_pct": -1.05,
    "spy_return_pct": 0.6,
    "beat_spy": false,
    "winners": 3,
@@ -1451,7 +1451,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -2.47
+     "return_pct": -2.0
     },
     {
      "ticker": "PATK",
@@ -1466,7 +1466,7 @@
     {
      "ticker": "PLNT",
      "name": "Planet Fitness, Inc.",
-     "return_pct": -9.86
+     "return_pct": -9.54
     },
     {
      "ticker": "WYNN",
@@ -1482,12 +1482,12 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 37,
+   "days": 38,
    "n": 8,
-   "avg_return_pct": -2.5,
+   "avg_return_pct": -1.55,
    "spy_return_pct": -0.42,
    "beat_spy": false,
-   "winners": 1,
+   "winners": 2,
    "picks": [
     {
      "ticker": "CELH",
@@ -1502,7 +1502,7 @@
     {
      "ticker": "ESAB",
      "name": "ESAB Corporation",
-     "return_pct": -2.7
+     "return_pct": -2.24
     },
     {
      "ticker": "LKQ",
@@ -1522,7 +1522,7 @@
     {
      "ticker": "WING",
      "name": "Wingstop Inc.",
-     "return_pct": -0.69
+     "return_pct": 6.41
     },
     {
      "ticker": "GPI",

@@ -1,0 +1,53 @@
+{
+ "as_of_date": "2026-12-24",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "price": 298.25
+  },
+  {
+   "rank": 2,
+   "ticker": "MU",
+   "name": "Micron Technology, Inc.",
+   "price": 771.03
+  },
+  {
+   "rank": 3,
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 12.89
+  },
+  {
+   "rank": 4,
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "price": 186.97
+  },
+  {
+   "rank": 5,
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 91.69
+  },
+  {
+   "rank": 6,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 362.62
+  },
+  {
+   "rank": 7,
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 606.11
+  },
+  {
+   "rank": 8,
+   "ticker": "PBH",
+   "name": "Prestige Consumer Healthcare Inc.",
+   "price": 48.53
+  }
+ ]
+}
