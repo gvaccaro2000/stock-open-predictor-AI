@@ -5,13 +5,13 @@
    "rank": 1,
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
-   "price": 295.22
+   "price": 298.25
   },
   {
    "rank": 2,
    "ticker": "MU",
    "name": "Micron Technology, Inc.",
-   "price": 773.92
+   "price": 771.03
   },
   {
    "rank": 3,
@@ -23,7 +23,7 @@
    "rank": 4,
    "ticker": "VIAV",
    "name": "Viavi Solutions Inc.",
-   "price": 34.11
+   "price": 34.13
   },
   {
    "rank": 5,
@@ -33,21 +33,21 @@
   },
   {
    "rank": 6,
-   "ticker": "VRT",
-   "name": "Vertiv Holdings Co",
-   "price": 181.71
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 362.62
   },
   {
    "rank": 7,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 351.5
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 606.11
   },
   {
    "rank": 8,
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings plc",
-   "price": 588.95
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "price": 181.71
   }
  ]
 }
