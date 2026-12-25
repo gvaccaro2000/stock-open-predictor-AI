@@ -1,74 +1,74 @@
 {
- "updated_at": "2026-12-24T16:36-05:00",
+ "updated_at": "2026-12-24T20:26-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-20",
    "days": 4,
    "n": 12,
-   "avg_return_pct": 2.06,
-   "spy_return_pct": 1.77,
+   "avg_return_pct": 1.14,
+   "spy_return_pct": 0.97,
    "beat_spy": true,
-   "winners": 12,
+   "winners": 9,
    "picks": [
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": 1.78
+     "return_pct": -0.19
     },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 1.33
+     "return_pct": 0.25
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": 0.36
+     "return_pct": -0.2
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": 0.35
+     "return_pct": -0.04
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": 3.79
+     "return_pct": 0.61
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": 1.35
+     "return_pct": 1.91
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": 0.38
+     "return_pct": 0.43
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": 1.71
+     "return_pct": 2.05
     },
     {
      "ticker": "GFF",
      "name": "Griffon Corporation",
-     "return_pct": 1.06
+     "return_pct": 0.93
     },
     {
      "ticker": "CHRD",
      "name": "Chord Energy Corporation",
-     "return_pct": 5.6
+     "return_pct": 3.91
     },
     {
      "ticker": "APA",
      "name": "APA Corporation",
-     "return_pct": 4.05
+     "return_pct": 3.2
     },
     {
      "ticker": "CRGY",
      "name": "Crescent Energy Company",
-     "return_pct": 2.95
+     "return_pct": 0.81
     }
    ]
   },
@@ -76,70 +76,70 @@
    "as_of_date": "2026-12-13",
    "days": 11,
    "n": 12,
-   "avg_return_pct": 1.57,
-   "spy_return_pct": 5.3,
+   "avg_return_pct": 1.43,
+   "spy_return_pct": 4.47,
    "beat_spy": false,
    "winners": 6,
    "picks": [
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 3.03
+     "return_pct": 1.93
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": 9.76
+     "return_pct": 6.39
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -0.84
+     "return_pct": -0.29
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -1.97
+     "return_pct": -1.65
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": 2.7
+     "return_pct": 2.29
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -2.25
+     "return_pct": -4.13
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": -2.19
+     "return_pct": -2.74
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": -2.17
+     "return_pct": -2.12
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": 0.42
+     "return_pct": 4.84
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": 2.9
+     "return_pct": 3.8
     },
     {
      "ticker": "GFF",
      "name": "Griffon Corporation",
-     "return_pct": -3.76
+     "return_pct": -3.88
     },
     {
      "ticker": "INSW",
      "name": "International Seaways, Inc.",
-     "return_pct": 13.16
+     "return_pct": 12.66
     }
    ]
   },
@@ -147,70 +147,70 @@
    "as_of_date": "2026-12-06",
    "days": 18,
    "n": 12,
-   "avg_return_pct": -1.97,
-   "spy_return_pct": 2.0,
+   "avg_return_pct": -2.24,
+   "spy_return_pct": 1.2,
    "beat_spy": false,
-   "winners": 4,
+   "winners": 5,
    "picks": [
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 4.26
+     "return_pct": 3.14
     },
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 5.14
+     "return_pct": 4.47
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -1.77
+     "return_pct": -1.22
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -11.09
+     "return_pct": -10.8
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -4.3
+     "return_pct": -4.67
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -4.57
+     "return_pct": -7.5
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": -7.05
+     "return_pct": -7.57
     },
     {
      "ticker": "LQDA",
      "name": "Liquidia Corporation",
-     "return_pct": 6.02
+     "return_pct": 5.53
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -2.6
+     "return_pct": -4.48
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": -7.94
+     "return_pct": -7.89
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": -3.07
+     "return_pct": 1.21
     },
     {
      "ticker": "INSW",
      "name": "International Seaways, Inc.",
-     "return_pct": 3.32
+     "return_pct": 2.86
     }
    ]
   },
@@ -218,70 +218,70 @@
    "as_of_date": "2026-11-29",
    "days": 25,
    "n": 12,
-   "avg_return_pct": 0.8,
-   "spy_return_pct": 1.97,
+   "avg_return_pct": 0.26,
+   "spy_return_pct": 1.17,
    "beat_spy": false,
    "winners": 6,
    "picks": [
     {
      "ticker": "MU",
      "name": "Micron Technology, Inc.",
-     "return_pct": 17.5
+     "return_pct": 19.18
     },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 8.95
+     "return_pct": 7.77
     },
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 2.08
+     "return_pct": 1.43
     },
     {
      "ticker": "LQDA",
      "name": "Liquidia Corporation",
-     "return_pct": 13.09
+     "return_pct": 12.57
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -12.74
+     "return_pct": -12.45
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": 2.25
+     "return_pct": 2.82
     },
     {
      "ticker": "PBI",
      "name": "Pitney Bowes Inc.",
-     "return_pct": -2.38
+     "return_pct": -3.21
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -7.17
+     "return_pct": -8.96
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -6.13
+     "return_pct": -9.01
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -1.15
+     "return_pct": -1.53
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": -6.44
+     "return_pct": -6.39
     },
     {
      "ticker": "NEM",
      "name": "Newmont Corporation",
-     "return_pct": 1.7
+     "return_pct": 0.87
     }
    ]
   },
@@ -289,70 +289,70 @@
    "as_of_date": "2026-11-22",
    "days": 32,
    "n": 12,
-   "avg_return_pct": 4.38,
-   "spy_return_pct": 7.66,
+   "avg_return_pct": 4.2,
+   "spy_return_pct": 6.82,
    "beat_spy": false,
-   "winners": 8,
+   "winners": 7,
    "picks": [
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 13.06
+     "return_pct": 11.84
     },
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 6.42
+     "return_pct": 5.74
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -0.73
+     "return_pct": -2.65
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -4.52
+     "return_pct": -4.9
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": 1.65
+     "return_pct": -1.47
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -3.5
+     "return_pct": -3.18
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": 5.57
+     "return_pct": 6.5
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": 4.78
+     "return_pct": 5.37
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 14.28
+     "return_pct": 15.87
     },
     {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
-     "return_pct": -2.81
+     "return_pct": -2.76
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": 4.33
+     "return_pct": 3.75
     },
     {
      "ticker": "IESC",
      "name": "IES Holdings, Inc.",
-     "return_pct": 14.07
+     "return_pct": 16.25
     }
    ]
   },
@@ -360,70 +360,70 @@
    "as_of_date": "2026-11-16",
    "days": 38,
    "n": 12,
-   "avg_return_pct": -0.76,
-   "spy_return_pct": 0.36,
+   "avg_return_pct": -1.09,
+   "spy_return_pct": -0.42,
    "beat_spy": false,
    "winners": 5,
    "picks": [
     {
      "ticker": "MU",
      "name": "Micron Technology, Inc.",
-     "return_pct": -2.33
+     "return_pct": -0.94
     },
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 2.64
+     "return_pct": 1.99
     },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 3.0
+     "return_pct": 1.89
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -19.69
+     "return_pct": -19.42
     },
     {
      "ticker": "PBI",
      "name": "Pitney Bowes Inc.",
-     "return_pct": -2.57
+     "return_pct": -3.4
     },
     {
      "ticker": "LQDA",
      "name": "Liquidia Corporation",
-     "return_pct": 13.48
+     "return_pct": 12.96
     },
     {
      "ticker": "IESC",
      "name": "IES Holdings, Inc.",
-     "return_pct": 4.55
+     "return_pct": 6.54
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -1.98
+     "return_pct": -3.87
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 7.09
+     "return_pct": 8.57
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": -0.54
+     "return_pct": -1.1
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -8.82
+     "return_pct": -11.62
     },
     {
      "ticker": "NEM",
      "name": "Newmont Corporation",
-     "return_pct": -3.93
+     "return_pct": -4.72
     }
    ]
   },
@@ -431,70 +431,70 @@
    "as_of_date": "2026-11-15",
    "days": 39,
    "n": 12,
-   "avg_return_pct": -2.79,
-   "spy_return_pct": -1.55,
+   "avg_return_pct": -2.6,
+   "spy_return_pct": -2.32,
    "beat_spy": false,
    "winners": 5,
    "picks": [
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 2.64
+     "return_pct": 1.99
     },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 3.0
+     "return_pct": 1.89
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -19.69
+     "return_pct": -19.42
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": -0.54
+     "return_pct": -1.1
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -1.98
+     "return_pct": -3.87
     },
     {
      "ticker": "IESC",
      "name": "IES Holdings, Inc.",
-     "return_pct": 4.55
+     "return_pct": 6.54
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 7.09
+     "return_pct": 8.57
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -13.68
+     "return_pct": -14.02
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -8.82
+     "return_pct": -11.62
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -3.6
+     "return_pct": -3.06
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": -2.5
+     "return_pct": -1.65
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": 0.1
+     "return_pct": 4.51
     }
    ]
   },
@@ -502,70 +502,70 @@
    "as_of_date": "2026-11-13",
    "days": 41,
    "n": 12,
-   "avg_return_pct": -3.34,
-   "spy_return_pct": -1.55,
+   "avg_return_pct": -3.17,
+   "spy_return_pct": -2.32,
    "beat_spy": false,
-   "winners": 4,
+   "winners": 5,
    "picks": [
     {
      "ticker": "ENVA",
      "name": "Enova International, Inc.",
-     "return_pct": 4.38
+     "return_pct": 3.72
     },
     {
      "ticker": "HALO",
      "name": "Halozyme Therapeutics, Inc.",
-     "return_pct": 2.59
+     "return_pct": 1.49
     },
     {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
-     "return_pct": -0.05
+     "return_pct": -0.61
     },
     {
      "ticker": "BGC",
      "name": "BGC Group, Inc.",
-     "return_pct": -2.33
+     "return_pct": -4.22
     },
     {
      "ticker": "CENX",
      "name": "Century Aluminum Company",
-     "return_pct": -23.04
+     "return_pct": -22.78
     },
     {
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
-     "return_pct": -8.05
+     "return_pct": -10.88
     },
     {
      "ticker": "FIX",
      "name": "Comfort Systems USA, Inc.",
-     "return_pct": 5.61
+     "return_pct": 7.07
     },
     {
      "ticker": "IESC",
      "name": "IES Holdings, Inc.",
-     "return_pct": 2.21
+     "return_pct": 4.16
     },
     {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
-     "return_pct": -12.7
+     "return_pct": -13.04
     },
     {
      "ticker": "HRB",
      "name": "H&R Block, Inc.",
-     "return_pct": -4.97
+     "return_pct": -4.44
     },
     {
      "ticker": "CVSA",
      "name": "Covista Inc.",
-     "return_pct": -3.18
+     "return_pct": -2.34
     },
     {
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
-     "return_pct": -0.57
+     "return_pct": 3.81
     }
    ]
   }
