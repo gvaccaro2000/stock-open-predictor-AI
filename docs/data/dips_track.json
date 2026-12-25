@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-25T02:44-05:00",
+ "updated_at": "2026-12-25T16:36-05:00",
  "lists": [
+  {
+   "as_of_date": "2026-12-25",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "VRT",
+     "name": "Vertiv Holdings Co",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "DY",
+     "name": "Dycom Industries, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "return_pct": 0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-24",
    "days": 1,
