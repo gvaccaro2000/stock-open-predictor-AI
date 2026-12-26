@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-25T21:41-05:00",
+ "updated_at": "2026-12-26T02:23-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-25",
-   "days": 0,
+   "days": 1,
    "n": 8,
    "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
@@ -26,13 +26,13 @@
      "return_pct": 0.0
     },
     {
-     "ticker": "ECG",
-     "name": "Everus Construction Group, Inc.",
+     "ticker": "VRT",
+     "name": "Vertiv Holdings Co",
      "return_pct": 0.0
     },
     {
-     "ticker": "VRT",
-     "name": "Vertiv Holdings Co",
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
      "return_pct": 0.0
     },
     {
@@ -54,7 +54,7 @@
   },
   {
    "as_of_date": "2026-12-24",
-   "days": 1,
+   "days": 2,
    "n": 8,
    "avg_return_pct": 0.0,
    "spy_return_pct": 0.0,
@@ -105,7 +105,7 @@
   },
   {
    "as_of_date": "2026-12-23",
-   "days": 2,
+   "days": 3,
    "n": 8,
    "avg_return_pct": -0.37,
    "spy_return_pct": 0.79,
@@ -156,7 +156,7 @@
   },
   {
    "as_of_date": "2026-12-22",
-   "days": 3,
+   "days": 4,
    "n": 8,
    "avg_return_pct": -5.24,
    "spy_return_pct": 1.58,
@@ -207,7 +207,7 @@
   },
   {
    "as_of_date": "2026-12-19",
-   "days": 6,
+   "days": 7,
    "n": 8,
    "avg_return_pct": -5.04,
    "spy_return_pct": 1.77,
@@ -258,7 +258,7 @@
   },
   {
    "as_of_date": "2026-12-18",
-   "days": 7,
+   "days": 8,
    "n": 8,
    "avg_return_pct": -6.05,
    "spy_return_pct": 1.77,
@@ -309,7 +309,7 @@
   },
   {
    "as_of_date": "2026-12-17",
-   "days": 8,
+   "days": 9,
    "n": 8,
    "avg_return_pct": -1.19,
    "spy_return_pct": 3.27,
@@ -360,7 +360,7 @@
   },
   {
    "as_of_date": "2026-12-16",
-   "days": 9,
+   "days": 10,
    "n": 8,
    "avg_return_pct": -0.38,
    "spy_return_pct": 6.68,
@@ -411,7 +411,7 @@
   },
   {
    "as_of_date": "2026-12-15",
-   "days": 10,
+   "days": 11,
    "n": 8,
    "avg_return_pct": 8.34,
    "spy_return_pct": 7.85,
@@ -462,7 +462,7 @@
   },
   {
    "as_of_date": "2026-12-14",
-   "days": 11,
+   "days": 12,
    "n": 8,
    "avg_return_pct": 10.58,
    "spy_return_pct": 6.48,
@@ -513,57 +513,6 @@
   },
   {
    "as_of_date": "2026-12-12",
-   "days": 13,
-   "n": 8,
-   "avg_return_pct": 6.95,
-   "spy_return_pct": 5.3,
-   "beat_spy": true,
-   "winners": 6,
-   "picks": [
-    {
-     "ticker": "STRL",
-     "name": "Sterling Infrastructure, Inc.",
-     "return_pct": 2.23
-    },
-    {
-     "ticker": "MU",
-     "name": "Micron Technology, Inc.",
-     "return_pct": 0.45
-    },
-    {
-     "ticker": "MKSI",
-     "name": "MKS Inc.",
-     "return_pct": -4.54
-    },
-    {
-     "ticker": "WDC",
-     "name": "Western Digital Corporation",
-     "return_pct": 18.39
-    },
-    {
-     "ticker": "CDE",
-     "name": "Coeur Mining, Inc.",
-     "return_pct": -1.74
-    },
-    {
-     "ticker": "VIAV",
-     "name": "Viavi Solutions Inc.",
-     "return_pct": 6.63
-    },
-    {
-     "ticker": "AGX",
-     "name": "Argan, Inc.",
-     "return_pct": 24.14
-    },
-    {
-     "ticker": "NVT",
-     "name": "nVent Electric plc",
-     "return_pct": 10.02
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-12-11",
    "days": 14,
    "n": 8,
    "avg_return_pct": 6.95,
@@ -614,8 +563,59 @@
    ]
   },
   {
-   "as_of_date": "2026-12-10",
+   "as_of_date": "2026-12-11",
    "days": 15,
+   "n": 8,
+   "avg_return_pct": 6.95,
+   "spy_return_pct": 5.3,
+   "beat_spy": true,
+   "winners": 6,
+   "picks": [
+    {
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": 2.23
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": 0.45
+    },
+    {
+     "ticker": "MKSI",
+     "name": "MKS Inc.",
+     "return_pct": -4.54
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": 18.39
+    },
+    {
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": -1.74
+    },
+    {
+     "ticker": "VIAV",
+     "name": "Viavi Solutions Inc.",
+     "return_pct": 6.63
+    },
+    {
+     "ticker": "AGX",
+     "name": "Argan, Inc.",
+     "return_pct": 24.14
+    },
+    {
+     "ticker": "NVT",
+     "name": "nVent Electric plc",
+     "return_pct": 10.02
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-12-10",
+   "days": 16,
    "n": 8,
    "avg_return_pct": 11.97,
    "spy_return_pct": 5.56,
@@ -666,7 +666,7 @@
   },
   {
    "as_of_date": "2026-12-09",
-   "days": 16,
+   "days": 17,
    "n": 8,
    "avg_return_pct": 3.13,
    "spy_return_pct": 2.47,
@@ -717,7 +717,7 @@
   },
   {
    "as_of_date": "2026-12-08",
-   "days": 17,
+   "days": 18,
    "n": 8,
    "avg_return_pct": 8.2,
    "spy_return_pct": 2.52,
@@ -768,7 +768,7 @@
   },
   {
    "as_of_date": "2026-12-07",
-   "days": 18,
+   "days": 19,
    "n": 8,
    "avg_return_pct": 9.99,
    "spy_return_pct": 2.98,
@@ -819,7 +819,7 @@
   },
   {
    "as_of_date": "2026-12-05",
-   "days": 20,
+   "days": 21,
    "n": 8,
    "avg_return_pct": 3.04,
    "spy_return_pct": 2.0,
@@ -870,7 +870,7 @@
   },
   {
    "as_of_date": "2026-12-03",
-   "days": 22,
+   "days": 23,
    "n": 8,
    "avg_return_pct": 9.67,
    "spy_return_pct": 0.47,
@@ -921,7 +921,7 @@
   },
   {
    "as_of_date": "2026-12-02",
-   "days": 23,
+   "days": 24,
    "n": 8,
    "avg_return_pct": 1.86,
    "spy_return_pct": 0.51,
@@ -972,7 +972,7 @@
   },
   {
    "as_of_date": "2026-12-01",
-   "days": 24,
+   "days": 25,
    "n": 8,
    "avg_return_pct": -1.35,
    "spy_return_pct": 0.49,
@@ -1023,7 +1023,7 @@
   },
   {
    "as_of_date": "2026-11-30",
-   "days": 25,
+   "days": 26,
    "n": 8,
    "avg_return_pct": 3.58,
    "spy_return_pct": 1.33,
@@ -1074,57 +1074,6 @@
   },
   {
    "as_of_date": "2026-11-28",
-   "days": 27,
-   "n": 8,
-   "avg_return_pct": 5.11,
-   "spy_return_pct": 1.97,
-   "beat_spy": true,
-   "winners": 6,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": -4.22
-    },
-    {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 5.55
-    },
-    {
-     "ticker": "VC",
-     "name": "Visteon Corporation",
-     "return_pct": 4.22
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 26.66
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -5.64
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 10.69
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": 2.76
-    },
-    {
-     "ticker": "DIOD",
-     "name": "Diodes Incorporated",
-     "return_pct": 0.86
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-27",
    "days": 28,
    "n": 8,
    "avg_return_pct": 5.11,
@@ -1175,8 +1124,59 @@
    ]
   },
   {
-   "as_of_date": "2026-11-26",
+   "as_of_date": "2026-11-27",
    "days": 29,
+   "n": 8,
+   "avg_return_pct": 5.11,
+   "spy_return_pct": 1.97,
+   "beat_spy": true,
+   "winners": 6,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": -4.22
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": 5.55
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": 4.22
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 26.66
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -5.64
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": 10.69
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": 2.76
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": 0.86
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-26",
+   "days": 30,
    "n": 8,
    "avg_return_pct": 4.13,
    "spy_return_pct": 3.62,
@@ -1227,7 +1227,7 @@
   },
   {
    "as_of_date": "2026-11-25",
-   "days": 30,
+   "days": 31,
    "n": 8,
    "avg_return_pct": 4.7,
    "spy_return_pct": 3.62,
@@ -1278,7 +1278,7 @@
   },
   {
    "as_of_date": "2026-11-24",
-   "days": 31,
+   "days": 32,
    "n": 8,
    "avg_return_pct": 9.0,
    "spy_return_pct": 3.32,
@@ -1329,7 +1329,7 @@
   },
   {
    "as_of_date": "2026-11-23",
-   "days": 32,
+   "days": 33,
    "n": 8,
    "avg_return_pct": 5.36,
    "spy_return_pct": 2.82,
@@ -1380,7 +1380,7 @@
   },
   {
    "as_of_date": "2026-11-21",
-   "days": 34,
+   "days": 35,
    "n": 8,
    "avg_return_pct": 8.29,
    "spy_return_pct": 7.66,
@@ -1431,7 +1431,7 @@
   },
   {
    "as_of_date": "2026-11-19",
-   "days": 36,
+   "days": 37,
    "n": 8,
    "avg_return_pct": 3.55,
    "spy_return_pct": 3.74,
@@ -1482,7 +1482,7 @@
   },
   {
    "as_of_date": "2026-11-18",
-   "days": 37,
+   "days": 38,
    "n": 8,
    "avg_return_pct": -1.76,
    "spy_return_pct": 1.7,
@@ -1533,7 +1533,7 @@
   },
   {
    "as_of_date": "2026-11-17",
-   "days": 38,
+   "days": 39,
    "n": 8,
    "avg_return_pct": -0.02,
    "spy_return_pct": 1.39,
@@ -1584,7 +1584,7 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 39,
+   "days": 40,
    "n": 8,
    "avg_return_pct": -0.38,
    "spy_return_pct": 0.36,
