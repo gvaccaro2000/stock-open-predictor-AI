@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:36-05:00",
+ "updated_at": "2026-12-25T20:18-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-25",
@@ -26,13 +26,13 @@
      "return_pct": 0.0
     },
     {
-     "ticker": "VRT",
-     "name": "Vertiv Holdings Co",
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
      "return_pct": 0.0
     },
     {
-     "ticker": "ECG",
-     "name": "Everus Construction Group, Inc.",
+     "ticker": "VRT",
+     "name": "Vertiv Holdings Co",
      "return_pct": 0.0
     },
     {
