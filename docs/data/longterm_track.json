@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:18-05:00",
+ "updated_at": "2026-12-25T21:41-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-20",
@@ -288,11 +288,11 @@
   {
    "as_of_date": "2026-11-22",
    "days": 33,
-   "n": 12,
-   "avg_return_pct": 4.38,
+   "n": 11,
+   "avg_return_pct": 3.48,
    "spy_return_pct": 7.66,
    "beat_spy": false,
-   "winners": 8,
+   "winners": 7,
    "picks": [
     {
      "ticker": "HALO",
@@ -335,11 +335,6 @@
      "return_pct": 4.78
     },
     {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 14.28
-    },
-    {
      "ticker": "ETSY",
      "name": "Etsy, Inc.",
      "return_pct": -2.81
@@ -359,11 +354,11 @@
   {
    "as_of_date": "2026-11-16",
    "days": 39,
-   "n": 12,
-   "avg_return_pct": -0.76,
+   "n": 11,
+   "avg_return_pct": -1.47,
    "spy_return_pct": 0.36,
    "beat_spy": false,
-   "winners": 5,
+   "winners": 4,
    "picks": [
     {
      "ticker": "MU",
@@ -406,11 +401,6 @@
      "return_pct": -1.98
     },
     {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 7.09
-    },
-    {
      "ticker": "JAZZ",
      "name": "Jazz Pharmaceuticals plc",
      "return_pct": -0.54
@@ -430,11 +420,11 @@
   {
    "as_of_date": "2026-11-15",
    "days": 40,
-   "n": 12,
-   "avg_return_pct": -2.79,
+   "n": 11,
+   "avg_return_pct": -3.68,
    "spy_return_pct": -1.55,
    "beat_spy": false,
-   "winners": 5,
+   "winners": 4,
    "picks": [
     {
      "ticker": "ENVA",
@@ -467,11 +457,6 @@
      "return_pct": 4.55
     },
     {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 7.09
-    },
-    {
      "ticker": "DAR",
      "name": "Darling Ingredients Inc.",
      "return_pct": -13.68
@@ -501,11 +486,11 @@
   {
    "as_of_date": "2026-11-13",
    "days": 42,
-   "n": 12,
-   "avg_return_pct": -3.34,
+   "n": 11,
+   "avg_return_pct": -4.16,
    "spy_return_pct": -1.55,
    "beat_spy": false,
-   "winners": 4,
+   "winners": 3,
    "picks": [
     {
      "ticker": "ENVA",
@@ -536,11 +521,6 @@
      "ticker": "EQH",
      "name": "Equitable Holdings, Inc.",
      "return_pct": -8.05
-    },
-    {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 5.61
     },
     {
      "ticker": "IESC",
