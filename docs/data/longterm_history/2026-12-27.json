@@ -1,0 +1,77 @@
+{
+ "as_of_date": "2026-12-27",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 87.46
+  },
+  {
+   "rank": 2,
+   "ticker": "SUPN",
+   "name": "Supernus, Inc.",
+   "price": 33.99
+  },
+  {
+   "rank": 3,
+   "ticker": "HALO",
+   "name": "Halozyme Therapeutics, Inc.",
+   "price": 103.28
+  },
+  {
+   "rank": 4,
+   "ticker": "LQDA",
+   "name": "Liquidia Corporation",
+   "price": 65.15
+  },
+  {
+   "rank": 5,
+   "ticker": "BGC",
+   "name": "BGC Group, Inc.",
+   "price": 10.88
+  },
+  {
+   "rank": 6,
+   "ticker": "JAZZ",
+   "name": "Jazz Pharmaceuticals plc",
+   "price": 240.24
+  },
+  {
+   "rank": 7,
+   "ticker": "VIRT",
+   "name": "Virtu Financial, Inc.",
+   "price": 52.27
+  },
+  {
+   "rank": 8,
+   "ticker": "HRB",
+   "name": "H&R Block, Inc.",
+   "price": 48.21
+  },
+  {
+   "rank": 9,
+   "ticker": "EQH",
+   "name": "Equitable Holdings, Inc.",
+   "price": 51.15
+  },
+  {
+   "rank": 10,
+   "ticker": "MBIN",
+   "name": "Merchants Bancorp",
+   "price": 43.8
+  },
+  {
+   "rank": 11,
+   "ticker": "DAR",
+   "name": "Darling Ingredients Inc.",
+   "price": 48.33
+  },
+  {
+   "rank": 12,
+   "ticker": "ETSY",
+   "name": "Etsy, Inc.",
+   "price": 74.37
+  }
+ ]
+}
