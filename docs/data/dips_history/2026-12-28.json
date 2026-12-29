@@ -27,15 +27,15 @@
   },
   {
    "rank": 5,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 358.47
-  },
-  {
-   "rank": 6,
    "ticker": "DY",
    "name": "Dycom Industries, Inc.",
    "price": 176.66
+  },
+  {
+   "rank": 6,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 358.47
   },
   {
    "rank": 7,
