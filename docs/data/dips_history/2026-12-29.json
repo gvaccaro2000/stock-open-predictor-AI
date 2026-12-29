@@ -3,51 +3,51 @@
  "picks": [
   {
    "rank": 1,
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "price": 746.26
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 13.0
   },
   {
    "rank": 2,
-   "ticker": "RSI",
-   "name": "Rush Street Interactive, Inc.",
-   "price": 12.79
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 92.39
   },
   {
    "rank": 3,
-   "ticker": "ECG",
-   "name": "Everus Construction Group, Inc.",
-   "price": 92.99
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 350.88
   },
   {
    "rank": 4,
    "ticker": "VRT",
    "name": "Vertiv Holdings Co",
-   "price": 187.58
+   "price": 183.45
   },
   {
    "rank": 5,
-   "ticker": "WDC",
-   "name": "Western Digital Corporation",
-   "price": 358.47
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 602.76
   },
   {
    "rank": 6,
    "ticker": "DY",
    "name": "Dycom Industries, Inc.",
-   "price": 176.66
+   "price": 176.29
   },
   {
    "rank": 7,
-   "ticker": "STX",
-   "name": "Seagate Technology Holdings plc",
-   "price": 606.51
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "price": 1183.71
   },
   {
    "rank": 8,
-   "ticker": "FIX",
-   "name": "Comfort Systems USA, Inc.",
-   "price": 1186.03
+   "ticker": "NXT",
+   "name": "Nextpower Inc.",
+   "price": 77.51
   }
  ]
 }
