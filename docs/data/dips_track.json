@@ -1,6 +1,57 @@
 {
- "updated_at": "2026-12-28T16:36-05:00",
+ "updated_at": "2026-12-28T22:45-05:00",
  "lists": [
+  {
+   "as_of_date": "2026-12-28",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "VRT",
+     "name": "Vertiv Holdings Co",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "DY",
+     "name": "Dycom Industries, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "PTCT",
+     "name": "PTC Therapeutics, Inc.",
+     "return_pct": 0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-26",
    "days": 2,
@@ -821,7 +872,7 @@
    "as_of_date": "2026-12-07",
    "days": 21,
    "n": 8,
-   "avg_return_pct": 8.38,
+   "avg_return_pct": 8.39,
    "spy_return_pct": 2.75,
    "beat_spy": true,
    "winners": 6,
@@ -859,7 +910,7 @@
     {
      "ticker": "TRMB",
      "name": "Trimble Inc.",
-     "return_pct": 5.37
+     "return_pct": 5.38
     },
     {
      "ticker": "APP",
