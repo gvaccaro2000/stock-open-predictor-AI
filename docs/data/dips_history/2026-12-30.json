@@ -1,4 +1,53 @@
 {
  "as_of_date": "2026-12-30",
- "picks": []
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "RSI",
+   "name": "Rush Street Interactive, Inc.",
+   "price": 13.0
+  },
+  {
+   "rank": 2,
+   "ticker": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "price": 92.39
+  },
+  {
+   "rank": 3,
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "price": 183.45
+  },
+  {
+   "rank": 4,
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 350.88
+  },
+  {
+   "rank": 5,
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 602.76
+  },
+  {
+   "rank": 6,
+   "ticker": "NXT",
+   "name": "Nextpower Inc.",
+   "price": 77.51
+  },
+  {
+   "rank": 7,
+   "ticker": "AGX",
+   "name": "Argan, Inc.",
+   "price": 362.41
+  },
+  {
+   "rank": 8,
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "price": 119.76
+  }
+ ]
 }
