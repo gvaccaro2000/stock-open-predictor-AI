@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:32-05:00",
+ "generated_at": "2027-01-01T16:36-05:00",
  "as_of_date": "2027-01-01",
  "checked": 1481,
  "big_drops": 175,
@@ -1836,6 +1836,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+     "summary": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/",
+     "published": "2027-01-01T16:07:44+00:00"
+    },
+    {
      "title": "These Were the Hottest S&P 500 Stocks of 2026",
      "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
      "source": "Kiplinger",
@@ -1862,13 +1869,6 @@
      "source": "24/7 Wall St.",
      "url": "https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/",
      "published": "2026-12-31T15:03:52+00:00"
-    },
-    {
-     "title": "RAM & DRAM: Memory & Storage Sectors Are Fully Discounted For A Bust That May Not Occur",
-     "summary": "The Roundhill Memory ETF and Roundhill T-REX 2X Long DRAM Daily Target ETF are a Buy, as AI compute and data creation support secular memory and storage demand.",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=f430fad578bc7427fe82a21584c30bd000abdc9b5fa7399844072e351e088de8",
-     "published": "2026-12-31T09:42:53+00:00"
     }
    ],
    "history": {
@@ -2648,11 +2648,11 @@
    "industry": "Engineering & Construction",
    "price": 91.58,
    "market_cap_bn": 4.7,
-   "composite": 67.0,
+   "composite": 66.0,
    "scores": {
     "value": 71.0,
     "quality": 57.0,
-    "outlook": 58.0,
+    "outlook": 57.0,
     "stabilising": 91.0,
     "dip": 61.0
    },
@@ -3584,6 +3584,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
+     "summary": "Insatiable storage demand underscores\u00c2\u00a0Seagate's ability to hike prices, the mostly booked exabyte capacity through 2028, and the growing bookings through...",
+     "source": "SeekingAlpha",
+     "url": "https://finnhub.io/api/news?id=1739772c62b23dbd3c7dfe0e6235ad17d63e9f040833681b71c89d5c109f0974",
+     "published": "2027-01-01T14:10:31+00:00"
+    },
+    {
      "title": "These Were the Hottest S&P 500 Stocks of 2026",
      "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
      "source": "Kiplinger",
@@ -3610,13 +3617,6 @@
      "source": "Trefis",
      "url": "https://www.trefis.com/stock/sndk/articles/640626/how-has-sandisk-s-story-changed-in-a-year/2026-12-31",
      "published": "2026-12-31T11:50:27+00:00"
-    },
-    {
-     "title": "RAM & DRAM: Memory & Storage Sectors Are Fully Discounted For A Bust That May Not Occur",
-     "summary": "The Roundhill Memory ETF and Roundhill T-REX 2X Long DRAM Daily Target ETF are a Buy, as AI compute and data creation support secular memory and storage demand.",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=f430fad578bc7427fe82a21584c30bd000abdc9b5fa7399844072e351e088de8",
-     "published": "2026-12-31T09:42:53+00:00"
     }
    ],
    "history": {
@@ -4458,39 +4458,39 @@
    "analysis": null,
    "news": [
     {
-     "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
-     "summary": "Bitcoin just had its worst year since 2022, and Coinbase stock fell even harder.",
+     "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
+     "summary": "IonQ and Quantinuum are chasing the same quantum prize from two different directions, and owning both could be a smart way to spread the risk.",
      "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2027/01/01/bitcoin-fell-44-in-2026-here-s-what-a-crypto-winter-means-for-coinbase-in-2027/",
-     "published": "2027-01-01T07:53:01+00:00"
+     "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/",
+     "published": "2027-01-01T19:50:02+00:00"
     },
     {
-     "title": "Our five-step guide to smart investing in 2027",
-     "summary": "After a steady period of market gains, 2026 tested investors\u2019 nerves.",
-     "source": "The Telegraph",
-     "url": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html",
-     "published": "2027-01-01T06:00:00+00:00"
-    },
-    {
-     "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
-     "summary": "IonQ is the quantum computing stock most investors know by name, but I think Infleqtion offers a different and intriguing way to bet on the technology.",
+     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+     "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
      "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2027/01/01/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-instead/",
-     "published": "2027-01-01T05:20:03+00:00"
+     "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+     "published": "2027-01-01T19:15:01+00:00"
     },
     {
-     "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
-     "summary": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major...",
+     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+     "summary": "The leading uranium miner survived a decade-long downturn.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/",
+     "published": "2027-01-01T19:05:01+00:00"
+    },
+    {
+     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+     "summary": "China's rare-earth dominance has come into focus amid Congress's recent passage of the Export Controls Modernization Act of 2026.",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/",
+     "published": "2027-01-01T19:05:01+00:00"
+    },
+    {
+     "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+     "summary": "Quick Read Some AI cloud customers are beginning to explore alternatives to Nvidia GPUs, according to Axe Compute CEO Chris Miglino, who said the company started hearing requests for other chips in the second half of 2026. AMD is gaining...",
      "source": "Benzinga",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
-     "published": "2027-01-01T02:30:05+00:00"
-    },
-    {
-     "title": "Quanta Services' $63.7 Billion Backlog, Explained",
-     "summary": "This AI power play still has a bright future.",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
-     "published": "2027-01-01T01:57:01+00:00"
+     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
+     "published": "2027-01-01T19:00:08+00:00"
     }
    ],
    "history": {
@@ -6206,6 +6206,13 @@
    "analysis": null,
    "news": [
     {
+     "title": "Battery Stocks Split as Lithium Producers Firm Up, Startups Lag",
+     "summary": "Lithium and battery stocks show sharp divergence by earnings and cash flow, with SQM, ALB and LTHM facing weak momentum despite recovery potential.",
+     "source": "ChartMill",
+     "url": "https://finnhub.io/api/news?id=d4ae9464a41c788936a01d5949f66778f46a7b5b6d101aca6cd4c2b77c32f0ec",
+     "published": "2027-01-01T13:05:38+00:00"
+    },
+    {
      "title": "Is Albemarle (ALB) a Buy as Wall Street Analysts Look Optimistic?",
      "summary": "According to the average brokerage recommendation (ABR), one should invest in Albemarle (ALB). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
      "source": "Zacks",
@@ -6232,13 +6239,6 @@
      "source": "Zacks",
      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-albemarle-corporation-130004785.html",
      "published": "2026-12-29T13:00:04+00:00"
-    },
-    {
-     "title": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",
-     "summary": "Dividend activity for Champions, Contenders and Challengers in the week of December 27 includes dividend changes and upcoming ex-dividend and pay dates.",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=f12449888cf1bd62202bb06dac677d511d51ca12e0c5d1b493e9ae603444ddc5",
-     "published": "2026-12-25T06:03:19+00:00"
     }
    ],
    "history": {

@@ -1,6 +1,57 @@
 {
- "updated_at": "2027-01-01T03:32-05:00",
+ "updated_at": "2027-01-01T16:36-05:00",
  "lists": [
+  {
+   "as_of_date": "2027-01-01",
+   "days": 0,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "CENX",
+     "name": "Century Aluminum Company",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA Corporation",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "NXT",
+     "name": "Nextpower Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "ALB",
+     "name": "Albemarle Corporation",
+     "return_pct": 0.0
+    }
+   ]
+  },
   {
    "as_of_date": "2026-12-31",
    "days": 1,
