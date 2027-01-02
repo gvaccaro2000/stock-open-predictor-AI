@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:36-05:00",
+ "updated_at": "2027-01-01T21:01-05:00",
  "lists": [
   {
    "as_of_date": "2026-12-27",
@@ -146,11 +146,11 @@
   {
    "as_of_date": "2026-12-13",
    "days": 19,
-   "n": 11,
-   "avg_return_pct": -1.45,
+   "n": 12,
+   "avg_return_pct": 0.5,
    "spy_return_pct": 2.9,
    "beat_spy": false,
-   "winners": 5,
+   "winners": 6,
    "picks": [
     {
      "ticker": "HALO",
@@ -206,17 +206,22 @@
      "ticker": "GFF",
      "name": "Griffon Corporation",
      "return_pct": -7.06
+    },
+    {
+     "ticker": "INSW",
+     "name": "International Seaways, Inc.",
+     "return_pct": 21.9
     }
    ]
   },
   {
    "as_of_date": "2026-12-06",
    "days": 26,
-   "n": 11,
-   "avg_return_pct": -4.79,
+   "n": 12,
+   "avg_return_pct": -3.45,
    "spy_return_pct": -0.32,
    "beat_spy": false,
-   "winners": 3,
+   "winners": 4,
    "picks": [
     {
      "ticker": "HALO",
@@ -272,6 +277,11 @@
      "ticker": "CXW",
      "name": "CoreCivic, Inc.",
      "return_pct": -3.13
+    },
+    {
+     "ticker": "INSW",
+     "name": "International Seaways, Inc.",
+     "return_pct": 11.3
     }
    ]
   },
