@@ -1,59 +1,8 @@
 {
- "updated_at": "2027-01-01T21:59-05:00",
+ "updated_at": "2027-01-02T02:51-05:00",
  "lists": [
   {
    "as_of_date": "2027-01-01",
-   "days": 0,
-   "n": 8,
-   "avg_return_pct": 0.0,
-   "spy_return_pct": 0.0,
-   "beat_spy": false,
-   "winners": 0,
-   "picks": [
-    {
-     "ticker": "CENX",
-     "name": "Century Aluminum Company",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "RSI",
-     "name": "Rush Street Interactive, Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "WDC",
-     "name": "Western Digital Corporation",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "STX",
-     "name": "Seagate Technology Holdings plc",
-     "return_pct": -0.0
-    },
-    {
-     "ticker": "ECG",
-     "name": "Everus Construction Group, Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "NVDA",
-     "name": "NVIDIA Corporation",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "NXT",
-     "name": "Nextpower Inc.",
-     "return_pct": 0.0
-    },
-    {
-     "ticker": "ALB",
-     "name": "Albemarle Corporation",
-     "return_pct": 0.0
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-12-31",
    "days": 1,
    "n": 8,
    "avg_return_pct": 0.0,
@@ -104,8 +53,59 @@
    ]
   },
   {
-   "as_of_date": "2026-12-30",
+   "as_of_date": "2026-12-31",
    "days": 2,
+   "n": 8,
+   "avg_return_pct": 0.0,
+   "spy_return_pct": 0.0,
+   "beat_spy": false,
+   "winners": 0,
+   "picks": [
+    {
+     "ticker": "CENX",
+     "name": "Century Aluminum Company",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "RSI",
+     "name": "Rush Street Interactive, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "STX",
+     "name": "Seagate Technology Holdings plc",
+     "return_pct": -0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVIDIA Corporation",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "NXT",
+     "name": "Nextpower Inc.",
+     "return_pct": 0.0
+    },
+    {
+     "ticker": "ALB",
+     "name": "Albemarle Corporation",
+     "return_pct": 0.0
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-12-30",
+   "days": 3,
    "n": 8,
    "avg_return_pct": -1.0,
    "spy_return_pct": -0.85,
@@ -156,7 +156,7 @@
   },
   {
    "as_of_date": "2026-12-29",
-   "days": 3,
+   "days": 4,
    "n": 8,
    "avg_return_pct": -1.91,
    "spy_return_pct": -1.75,
@@ -207,7 +207,7 @@
   },
   {
    "as_of_date": "2026-12-28",
-   "days": 4,
+   "days": 5,
    "n": 8,
    "avg_return_pct": -3.08,
    "spy_return_pct": -2.05,
@@ -258,7 +258,7 @@
   },
   {
    "as_of_date": "2026-12-26",
-   "days": 6,
+   "days": 7,
    "n": 8,
    "avg_return_pct": -3.54,
    "spy_return_pct": -2.27,
@@ -309,7 +309,7 @@
   },
   {
    "as_of_date": "2026-12-25",
-   "days": 7,
+   "days": 8,
    "n": 8,
    "avg_return_pct": -3.53,
    "spy_return_pct": -2.27,
@@ -360,7 +360,7 @@
   },
   {
    "as_of_date": "2026-12-24",
-   "days": 8,
+   "days": 9,
    "n": 8,
    "avg_return_pct": -3.53,
    "spy_return_pct": -2.27,
@@ -411,7 +411,7 @@
   },
   {
    "as_of_date": "2026-12-23",
-   "days": 9,
+   "days": 10,
    "n": 8,
    "avg_return_pct": -4.07,
    "spy_return_pct": -1.5,
@@ -462,7 +462,7 @@
   },
   {
    "as_of_date": "2026-12-22",
-   "days": 10,
+   "days": 11,
    "n": 8,
    "avg_return_pct": -9.68,
    "spy_return_pct": -0.73,
@@ -513,7 +513,7 @@
   },
   {
    "as_of_date": "2026-12-19",
-   "days": 13,
+   "days": 14,
    "n": 8,
    "avg_return_pct": -8.89,
    "spy_return_pct": -0.55,
@@ -564,7 +564,7 @@
   },
   {
    "as_of_date": "2026-12-18",
-   "days": 14,
+   "days": 15,
    "n": 8,
    "avg_return_pct": -9.08,
    "spy_return_pct": -0.55,
@@ -615,7 +615,7 @@
   },
   {
    "as_of_date": "2026-12-17",
-   "days": 15,
+   "days": 16,
    "n": 8,
    "avg_return_pct": -4.64,
    "spy_return_pct": 0.92,
@@ -666,7 +666,7 @@
   },
   {
    "as_of_date": "2026-12-16",
-   "days": 16,
+   "days": 17,
    "n": 8,
    "avg_return_pct": -4.07,
    "spy_return_pct": 4.25,
@@ -717,7 +717,7 @@
   },
   {
    "as_of_date": "2026-12-15",
-   "days": 17,
+   "days": 18,
    "n": 8,
    "avg_return_pct": 3.26,
    "spy_return_pct": 5.4,
@@ -768,7 +768,7 @@
   },
   {
    "as_of_date": "2026-12-14",
-   "days": 18,
+   "days": 19,
    "n": 8,
    "avg_return_pct": 5.78,
    "spy_return_pct": 4.06,
@@ -819,57 +819,6 @@
   },
   {
    "as_of_date": "2026-12-12",
-   "days": 20,
-   "n": 8,
-   "avg_return_pct": 1.11,
-   "spy_return_pct": 2.9,
-   "beat_spy": false,
-   "winners": 4,
-   "picks": [
-    {
-     "ticker": "STRL",
-     "name": "Sterling Infrastructure, Inc.",
-     "return_pct": -1.35
-    },
-    {
-     "ticker": "MU",
-     "name": "Micron Technology, Inc.",
-     "return_pct": -10.14
-    },
-    {
-     "ticker": "MKSI",
-     "name": "MKS Inc.",
-     "return_pct": -7.26
-    },
-    {
-     "ticker": "WDC",
-     "name": "Western Digital Corporation",
-     "return_pct": 13.87
-    },
-    {
-     "ticker": "CDE",
-     "name": "Coeur Mining, Inc.",
-     "return_pct": -8.68
-    },
-    {
-     "ticker": "VIAV",
-     "name": "Viavi Solutions Inc.",
-     "return_pct": 1.47
-    },
-    {
-     "ticker": "AGX",
-     "name": "Argan, Inc.",
-     "return_pct": 16.04
-    },
-    {
-     "ticker": "NVT",
-     "name": "nVent Electric plc",
-     "return_pct": 4.94
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-12-11",
    "days": 21,
    "n": 8,
    "avg_return_pct": 1.11,
@@ -920,8 +869,59 @@
    ]
   },
   {
-   "as_of_date": "2026-12-10",
+   "as_of_date": "2026-12-11",
    "days": 22,
+   "n": 8,
+   "avg_return_pct": 1.11,
+   "spy_return_pct": 2.9,
+   "beat_spy": false,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "STRL",
+     "name": "Sterling Infrastructure, Inc.",
+     "return_pct": -1.35
+    },
+    {
+     "ticker": "MU",
+     "name": "Micron Technology, Inc.",
+     "return_pct": -10.14
+    },
+    {
+     "ticker": "MKSI",
+     "name": "MKS Inc.",
+     "return_pct": -7.26
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital Corporation",
+     "return_pct": 13.87
+    },
+    {
+     "ticker": "CDE",
+     "name": "Coeur Mining, Inc.",
+     "return_pct": -8.68
+    },
+    {
+     "ticker": "VIAV",
+     "name": "Viavi Solutions Inc.",
+     "return_pct": 1.47
+    },
+    {
+     "ticker": "AGX",
+     "name": "Argan, Inc.",
+     "return_pct": 16.04
+    },
+    {
+     "ticker": "NVT",
+     "name": "nVent Electric plc",
+     "return_pct": 4.94
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-12-10",
+   "days": 23,
    "n": 8,
    "avg_return_pct": 5.81,
    "spy_return_pct": 3.17,
@@ -972,7 +972,7 @@
   },
   {
    "as_of_date": "2026-12-09",
-   "days": 23,
+   "days": 24,
    "n": 8,
    "avg_return_pct": -1.64,
    "spy_return_pct": 0.14,
@@ -1023,7 +1023,7 @@
   },
   {
    "as_of_date": "2026-12-08",
-   "days": 24,
+   "days": 25,
    "n": 8,
    "avg_return_pct": 3.09,
    "spy_return_pct": 0.19,
@@ -1074,7 +1074,7 @@
   },
   {
    "as_of_date": "2026-12-07",
-   "days": 25,
+   "days": 26,
    "n": 8,
    "avg_return_pct": 5.54,
    "spy_return_pct": 0.64,
@@ -1125,7 +1125,7 @@
   },
   {
    "as_of_date": "2026-12-05",
-   "days": 27,
+   "days": 28,
    "n": 8,
    "avg_return_pct": -1.88,
    "spy_return_pct": -0.32,
@@ -1176,7 +1176,7 @@
   },
   {
    "as_of_date": "2026-12-03",
-   "days": 29,
+   "days": 30,
    "n": 8,
    "avg_return_pct": 4.4,
    "spy_return_pct": -1.81,
@@ -1227,7 +1227,7 @@
   },
   {
    "as_of_date": "2026-12-02",
-   "days": 30,
+   "days": 31,
    "n": 8,
    "avg_return_pct": -3.77,
    "spy_return_pct": -1.77,
@@ -1278,7 +1278,7 @@
   },
   {
    "as_of_date": "2026-12-01",
-   "days": 31,
+   "days": 32,
    "n": 8,
    "avg_return_pct": -5.92,
    "spy_return_pct": -1.8,
@@ -1329,7 +1329,7 @@
   },
   {
    "as_of_date": "2026-11-30",
-   "days": 32,
+   "days": 33,
    "n": 8,
    "avg_return_pct": -1.31,
    "spy_return_pct": -0.98,
@@ -1380,57 +1380,6 @@
   },
   {
    "as_of_date": "2026-11-28",
-   "days": 34,
-   "n": 8,
-   "avg_return_pct": 1.33,
-   "spy_return_pct": -0.35,
-   "beat_spy": true,
-   "winners": 4,
-   "picks": [
-    {
-     "ticker": "ESAB",
-     "name": "ESAB Corporation",
-     "return_pct": -11.4
-    },
-    {
-     "ticker": "FIX",
-     "name": "Comfort Systems USA, Inc.",
-     "return_pct": 2.22
-    },
-    {
-     "ticker": "VC",
-     "name": "Visteon Corporation",
-     "return_pct": 0.22
-    },
-    {
-     "ticker": "APP",
-     "name": "AppLovin Corporation",
-     "return_pct": 23.55
-    },
-    {
-     "ticker": "PLNT",
-     "name": "Planet Fitness, Inc.",
-     "return_pct": -7.27
-    },
-    {
-     "ticker": "CALX",
-     "name": "Calix, Inc.",
-     "return_pct": 5.24
-    },
-    {
-     "ticker": "XYL",
-     "name": "Xylem Inc.",
-     "return_pct": -0.59
-    },
-    {
-     "ticker": "DIOD",
-     "name": "Diodes Incorporated",
-     "return_pct": -1.32
-    }
-   ]
-  },
-  {
-   "as_of_date": "2026-11-27",
    "days": 35,
    "n": 8,
    "avg_return_pct": 1.33,
@@ -1481,8 +1430,59 @@
    ]
   },
   {
-   "as_of_date": "2026-11-26",
+   "as_of_date": "2026-11-27",
    "days": 36,
+   "n": 8,
+   "avg_return_pct": 1.33,
+   "spy_return_pct": -0.35,
+   "beat_spy": true,
+   "winners": 4,
+   "picks": [
+    {
+     "ticker": "ESAB",
+     "name": "ESAB Corporation",
+     "return_pct": -11.4
+    },
+    {
+     "ticker": "FIX",
+     "name": "Comfort Systems USA, Inc.",
+     "return_pct": 2.22
+    },
+    {
+     "ticker": "VC",
+     "name": "Visteon Corporation",
+     "return_pct": 0.22
+    },
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "return_pct": 23.55
+    },
+    {
+     "ticker": "PLNT",
+     "name": "Planet Fitness, Inc.",
+     "return_pct": -7.27
+    },
+    {
+     "ticker": "CALX",
+     "name": "Calix, Inc.",
+     "return_pct": 5.24
+    },
+    {
+     "ticker": "XYL",
+     "name": "Xylem Inc.",
+     "return_pct": -0.59
+    },
+    {
+     "ticker": "DIOD",
+     "name": "Diodes Incorporated",
+     "return_pct": -1.32
+    }
+   ]
+  },
+  {
+   "as_of_date": "2026-11-26",
+   "days": 37,
    "n": 8,
    "avg_return_pct": 0.2,
    "spy_return_pct": 1.27,
@@ -1533,7 +1533,7 @@
   },
   {
    "as_of_date": "2026-11-25",
-   "days": 37,
+   "days": 38,
    "n": 8,
    "avg_return_pct": 1.17,
    "spy_return_pct": 1.27,
@@ -1584,7 +1584,7 @@
   },
   {
    "as_of_date": "2026-11-24",
-   "days": 38,
+   "days": 39,
    "n": 8,
    "avg_return_pct": 6.11,
    "spy_return_pct": 0.97,
@@ -1635,7 +1635,7 @@
   },
   {
    "as_of_date": "2026-11-23",
-   "days": 39,
+   "days": 40,
    "n": 8,
    "avg_return_pct": 1.45,
    "spy_return_pct": 0.48,
@@ -1686,7 +1686,7 @@
   },
   {
    "as_of_date": "2026-11-21",
-   "days": 41,
+   "days": 42,
    "n": 8,
    "avg_return_pct": 6.29,
    "spy_return_pct": 5.21,
@@ -1737,7 +1737,7 @@
   },
   {
    "as_of_date": "2026-11-19",
-   "days": 43,
+   "days": 44,
    "n": 8,
    "avg_return_pct": -0.45,
    "spy_return_pct": 1.38,
@@ -1788,7 +1788,7 @@
   },
   {
    "as_of_date": "2026-11-18",
-   "days": 44,
+   "days": 45,
    "n": 8,
    "avg_return_pct": -5.37,
    "spy_return_pct": -0.61,
@@ -1839,7 +1839,7 @@
   },
   {
    "as_of_date": "2026-11-17",
-   "days": 45,
+   "days": 46,
    "n": 8,
    "avg_return_pct": -3.59,
    "spy_return_pct": -0.91,
@@ -1890,7 +1890,7 @@
   },
   {
    "as_of_date": "2026-11-16",
-   "days": 46,
+   "days": 47,
    "n": 8,
    "avg_return_pct": -4.53,
    "spy_return_pct": -1.92,
