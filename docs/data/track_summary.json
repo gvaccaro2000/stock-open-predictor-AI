@@ -254,7 +254,7 @@
    "model": "lgbm-v2-news"
   }
  ],
- "updated_at": "2027-01-01T21:01-05:00",
+ "updated_at": "2027-01-01T21:59-05:00",
  "latest": {
   "date": "2026-12-31",
   "model": "lgbm-v2",

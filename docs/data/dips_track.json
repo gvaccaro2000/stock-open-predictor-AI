@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T21:01-05:00",
+ "updated_at": "2027-01-01T21:59-05:00",
  "lists": [
   {
    "as_of_date": "2027-01-01",
@@ -26,14 +26,14 @@
      "return_pct": -0.0
     },
     {
-     "ticker": "ECG",
-     "name": "Everus Construction Group, Inc.",
-     "return_pct": 0.0
-    },
-    {
      "ticker": "STX",
      "name": "Seagate Technology Holdings plc",
      "return_pct": -0.0
+    },
+    {
+     "ticker": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "return_pct": 0.0
     },
     {
      "ticker": "NVDA",
